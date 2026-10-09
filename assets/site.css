@@ -1,0 +1,123 @@
+/*
+ * Site additions for the The Art of Documentary-styled static clone.
+ * Everything else (tokens, nav, buttons, text, courses, editorial, grid,
+ * footer, slider, ani_*) comes verbatim from the original CSS in main.css.
+ */
+
+/* ---- Grid view switcher (original was JS-rendered) ---- */
+.view_grid {
+  display: none;
+}
+body.is-grid-view .view_editorial {
+  display: none;
+}
+body.is-grid-view .view_grid {
+  display: grid;
+}
+.grid_grid__4swZ5 {
+  grid-template-columns: repeat(12, 1fr);
+  grid-column-gap: 24rem;
+  column-gap: 24rem;
+}
+.grid_course__1_aY7 {
+  grid-column: 1 / -1;
+}
+@media screen and (max-width: 480px) {
+  body.is-grid-view .view_grid {
+    display: flex;
+    flex-direction: column;
+  }
+  .grid_grid__4swZ5 {
+    padding: 0 12rem;
+  }
+  .grid_course__1_aY7 {
+    grid-column: auto;
+  }
+}
+
+/* ---- Editorial poster fit ---- */
+.editorial_image__44AAZ img {
+  object-fit: cover;
+}
+
+/* ---- Navigation drawer (original animated with GSAP) ---- */
+.nav_nav__Eu8Uu {
+  --scrolled: 0;
+}
+.nav_menu___JiiA {
+  display: none;
+}
+.nav_open__Shjje .nav_menu___JiiA {
+  display: block;
+  height: 100dvh;
+}
+.nav_bg____uM6 {
+  transition: transform 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.nav_open__Shjje .nav_bg____uM6 {
+  transform: translate3d(0, 0, 0);
+}
+.nav_imageContainer__xQBI2 {
+  transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.nav_open__Shjje .nav_imageContainer__xQBI2 {
+  transform: translate3d(0, 0, 0);
+}
+.nav_open__Shjje .nav_imageContainer__xQBI2:nth-child(2) {
+  transition-delay: 0.05s;
+}
+.nav_open__Shjje .nav_imageContainer__xQBI2:nth-child(3) {
+  transition-delay: 0.1s;
+}
+.nav_open__Shjje .nav_imageContainer__xQBI2:nth-child(4) {
+  transition-delay: 0.15s;
+}
+.nav_open__Shjje .nav_imageContainer__xQBI2:nth-child(5) {
+  transition-delay: 0.2s;
+}
+.nav_open__Shjje .nav_imageContainer__xQBI2:nth-child(6) {
+  transition-delay: 0.25s;
+}
+body.nav-locked {
+  overflow: hidden;
+}
+
+/* ---- Editorial "New course" marquee (original slider was JS driven) ---- */
+.editorial_sliderContainer__4k_Lu {
+  animation: site_marquee 24s linear infinite;
+}
+.editorial_slider__fQhYj:hover .editorial_sliderContainer__4k_Lu {
+  animation-play-state: paused;
+}
+@keyframes site_marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* ---- Newsletter / contact toast ---- */
+.toast_msg {
+  position: fixed;
+  bottom: 24rem;
+  right: 24rem;
+  background: #ffa200;
+  color: #000;
+  padding: 12rem 20rem;
+  font-family: "Founders Grotesk Mono", monospace;
+  font-size: 13rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-radius: 2rem;
+  z-index: 10000;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10rem);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.toast_msg.show {
+  opacity: 1;
+  transform: translateY(0);
+}
