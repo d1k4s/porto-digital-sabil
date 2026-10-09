@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Courses | The Art of Documentary</title>
-  <meta name="description" content="The most comprehensive online filmmaking academy. Master documentary storytelling, cinematography, and career growth.">
+  <title>Portofolio | Satrya Sabil Wicaksono</title>
+  <meta name="description" content="Memiliki pengalaman sebagai DIT & Video Editor selama 2 tahun dengan berbagai macam jenis video yang sudah dikerjakan, mulai dari Film Fiksi, video klip, konten harian, hingga iklan layanan masyarakat. Master documentary storytelling, cinematography, and career growth.">
   <link rel="icon" href="assets/images/theartofdocumentary.com/favicon-d8b58fb9cf.ico">
   <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="assets/main.css">
@@ -91,7 +91,10 @@
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      transition: background 0.3s ease;
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #nav { transition: background 0.3s ease; }
     }
     .nav_btn {
       background: transparent;
@@ -131,6 +134,19 @@
       padding-top: 140px;
       padding-bottom: 60px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      position: relative;
+      background: url('assets/images/header.webp') center/cover no-repeat;
+    }
+    .courses_header__nn113::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(18,18,18,0.3) 0%, rgba(18,18,18,0.85) 100%);
+      pointer-events: none;
+    }
+    .courses_header__nn113 .courses_headerGrid__X_7gx {
+      position: relative;
+      z-index: 1;
     }
     .courses_headerGrid__X_7gx {
       display: grid;
@@ -458,6 +474,30 @@
       padding-bottom: 60px;
       background: #0c0c0c;
       border-top: 1px solid rgba(255, 255, 255, 0.1);
+      position: relative;
+    }
+    .footer_footer__3kcQj::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('assets/images/about-me.webp') center/cover no-repeat;
+      opacity: 0.25;
+      pointer-events: none;
+    }
+    .footer_footer__3kcQj::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(12, 12, 12, 0.75);
+      pointer-events: none;
+    }
+    .footer_footer__3kcQj > * {
+      position: relative;
+      z-index: 1;
+    }
+    body.is-grid-view .footer_footer__3kcQj::before,
+    body.is-grid-view .footer_footer__3kcQj::after {
+      display: none;
     }
     .footer_grid__mGC_Z {
       display: grid;
@@ -553,8 +593,8 @@
   <!-- Promo Top Announcement Bar -->
   <aside class="top_banner" id="promo-banner" data-od-id="promo-banner">
     <div>
-      <span>Get 20% off when doors open.</span>
-      <a href="#email-signup" onclick="document.getElementById('email-input').focus()">Join VIP Waitlist &rarr;</a>
+      <span>Available for Freelance Projects.</span>
+      <a href="#email-signup" onclick="document.getElementById('email-input').focus()">Get In Touch &rarr;</a>
     </div>
     <button class="close_btn" onclick="document.getElementById('promo-banner').style.display='none'" aria-label="Dismiss banner">&times;</button>
   </aside>
@@ -567,8 +607,8 @@
     <a href="/" class="nav_logo" data-od-id="nav-logo" aria-label="The Art of Documentary Home">
       <svg width="66" height="24" viewBox="0 0 66 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12.4993 0.202816L20.2819 22.0394L21.8654 23.831H14.0154L15.5652 22.0394L13.2742 15.6169H5.22209L3.63862 20.2141L7.91737 23.831H0L3.3354 20.2479L8.96179 3.5831V0.169014H12.4993V0.202816ZM13.1732 15.3465L9.13024 3.95493L5.28948 15.3465H13.1732Z" fill="#fff"></path><path d="M20.5949 12C20.5949 5.37465 26.0191 0 32.5889 0C39.1586 0 44.5828 5.37465 44.5828 12C44.5828 18.6254 39.1586 24 32.5889 24C26.0191 24 20.5949 18.6254 20.5949 12ZM23.5597 7.90986C23.5597 14.4338 29.8936 22.5127 36.1601 22.5127C38.9228 22.5127 41.618 20.4507 41.618 16.0901C41.618 9.5662 35.2841 1.48732 29.0176 1.48732C26.255 1.48732 23.5597 3.5493 23.5597 7.90986Z" fill="#fff"></path><path d="M45.6507 23.831L47.47 21.769V2.23099L45.6507 0.169014H53.905C60.879 0.236621 66 5.30704 66 12.0338C66 18.8958 60.4747 23.831 53.8713 23.831H45.6507ZM51.8498 23.5606H53.7365C58.9249 23.5606 61.1148 18.1183 61.1148 12.0338C61.1148 5.67887 59.0597 0.439437 53.7702 0.439437H51.8498V23.5606Z" fill="#fff"></path></svg>
     </a>
-    <a href="#join" class="nav_cta" data-od-id="nav-join-btn">
-      JOIN NOW
+    <a href="#contact" class="nav_cta" data-od-id="nav-join-btn">
+      GET IN TOUCH
     </a>
   </nav>
 
@@ -579,33 +619,32 @@
         &times; CLOSE
       </button>
       <div><svg width="66" height="24" viewBox="0 0 66 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12.4993 0.202816L20.2819 22.0394L21.8654 23.831H14.0154L15.5652 22.0394L13.2742 15.6169H5.22209L3.63862 20.2141L7.91737 23.831H0L3.3354 20.2479L8.96179 3.5831V0.169014H12.4993V0.202816ZM13.1732 15.3465L9.13024 3.95493L5.28948 15.3465H13.1732Z" fill="#fff"></path><path d="M20.5949 12C20.5949 5.37465 26.0191 0 32.5889 0C39.1586 0 44.5828 5.37465 44.5828 12C44.5828 18.6254 39.1586 24 32.5889 24C26.0191 24 20.5949 18.6254 20.5949 12ZM23.5597 7.90986C23.5597 14.4338 29.8936 22.5127 36.1601 22.5127C38.9228 22.5127 41.618 20.4507 41.618 16.0901C41.618 9.5662 35.2841 1.48732 29.0176 1.48732C26.255 1.48732 23.5597 3.5493 23.5597 7.90986Z" fill="#fff"></path><path d="M45.6507 23.831L47.47 21.769V2.23099L45.6507 0.169014H53.905C60.879 0.236621 66 5.30704 66 12.0338C66 18.8958 60.4747 23.831 53.8713 23.831H45.6507ZM51.8498 23.5606H53.7365C58.9249 23.5606 61.1148 18.1183 61.1148 12.0338C61.1148 5.67887 59.0597 0.439437 53.7702 0.439437H51.8498V23.5606Z" fill="#fff"></path></svg></div>
-      <a href="#join" class="nav_cta" onclick="toggleMenu()">JOIN NOW</a>
+      <a href="#contact" class="nav_cta" onclick="toggleMenu()">GET IN TOUCH</a>
     </div>
     <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;padding:60px 0;gap:40px;overflow-y:auto;">
       <div>
         <div class="text_monoS__oNkh6" style="color:#888;margin-bottom:20px;letter-spacing:0.1em;">PAGES</div>
         <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:18px;font-size:28px;">
           <li><a href="/" style="color:#fff;text-decoration:none;">Home</a></li>
-          <li><a href="/courses" style="color:#ffa200;text-decoration:none;">Courses</a></li>
-          <li><a href="/certification" style="color:#fff;text-decoration:none;">Certification</a></li>
-          <li><a href="/funding" style="color:#fff;text-decoration:none;">Funding</a></li>
-          <li><a href="/competition" style="color:#fff;text-decoration:none;">Competition</a></li>
-          <li><a href="/enterprise" style="color:#fff;text-decoration:none;">Enterprise</a></li>
-          <li><a href="/about" style="color:#fff;text-decoration:none;">About</a></li>
-          <li><a href="/faq" style="color:#fff;text-decoration:none;">FAQ</a></li>
-          <li><a href="/contact" style="color:#fff;text-decoration:none;">Contact</a></li>
+          <li><a href="#about" style="color:#fff;text-decoration:none;">About</a></li>
+          <li><a href="#projects" style="color:#ffa200;text-decoration:none;">Projects</a></li>
+          <li><a href="#contact" style="color:#fff;text-decoration:none;">Contact</a></li>
         </ul>
       </div>
       <div>
-        <div class="text_monoS__oNkh6" style="color:#888;margin-bottom:20px;letter-spacing:0.1em;">ALL COURSES</div>
+        <div class="text_monoS__oNkh6" style="color:#888;margin-bottom:20px;letter-spacing:0.1em;">ALL PROJECTS</div>
         <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px;font-size:18px;">
-          <li><a href="#documentary-foundations" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Course 01 — Documentary Foundations</a></li>
-          <li><a href="#advanced-documentary" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Course 02 — Advanced Documentary</a></li>
-          <li><a href="#create-and-earn" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Course 03 — Create & Earn</a></li>
-          <li><a href="#perfect-cut" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Course 04 — The Perfect Cut</a></li>
-          <li><a href="#the-cinematic-eye" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Course 05 — The Cinematic Eye</a></li>
-          <li><a href="#cinepath-pro" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Course 06 — CinePath Pro</a></li>
-          <li><a href="#producing-foundations" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Course 07 — Producing Foundations</a></li>
+          <li><a href="#proyek-01" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Proyek 01 — ILM KPUD Jateng 2024</a></li>
+          <li><a href="#proyek-02" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Proyek 02 — MV Nona Jelita 2024</a></li>
+          <li><a href="#proyek-03" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Proyek 03 — Film Kado Hari Jadi</a></li>
+          <li><a href="#proyek-04" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Proyek 04 — Konten Sosial Media Hompimpa</a></li>
+          <li><a href="#proyek-05" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Proyek 05 — Film Tepatilah Janji</a></li>
+          <li><a href="#proyek-06" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Proyek 06 — Beyond the Drapes</a></li>
+          <li><a href="#proyek-07" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Proyek 07 — Film Pulasara 2026</a></li>
+          <li><a href="#proyek-08" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Proyek 08 — Freelance Project 08</a></li>
+          <li><a href="#proyek-09" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Proyek 09 — Freelance Project 09</a></li>
+          <li><a href="#proyek-10" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Proyek 10 — Freelance Project 10</a></li>
+          <li><a href="#proyek-11" onclick="toggleMenu()" style="color:#ccc;text-decoration:none;">Proyek 11 — Freelance Project 11</a></li>
         </ul>
         <div style="margin-top:40px;">
           <div class="text_monoS__oNkh6" style="color:#888;margin-bottom:12px;letter-spacing:0.1em;">SOCIALS</div>
@@ -623,8 +662,8 @@
     <header class="courses_header__nn113 global_padding__wOgxT" data-od-id="courses-header">
       <div class="courses_headerGrid__X_7gx">
         <div>
-          <p class="courses_tag__nwY7p text_mono__fUGxY">Courses</p>
-          <h1 class="courses_heading__O_rGM">The AOD Courses</h1>
+          <p class="courses_tag__nwY7p text_mono__fUGxY">POST PRODUCTION</p>
+          <h1 class="courses_heading__O_rGM">PORTOFOLIO<br>SATRYA SABIL W.</h1>
         </div>
         <div class="courses_toggle__LE9rq text_monoS__oNkh6" data-od-id="view-toggle">
           <button id="toggle-editorial" class="active" onclick="setView('editorial')" data-od-id="toggle-editorial">
@@ -635,7 +674,7 @@
           </button>
         </div>
         <p class="courses_subheading__bA37X">
-          The most comprehensive online filmmaking academy.
+          Memiliki pengalaman sebagai DIT & Video Editor selama 2 tahun dengan berbagai macam jenis video yang sudah dikerjakan, mulai dari Film Fiksi, video klip, konten harian, hingga iklan layanan masyarakat.
         </p>
       </div>
     </header>
@@ -643,39 +682,33 @@
     <!-- Editorial View Section -->
     <section class="view_editorial editorial_editorial__n1sRa" id="editorial-view" data-od-id="editorial-view">
       
-    <article class="editorial_course__b3oo8" data-od-id="course-editorial-documentary-foundations">
+    <article class="editorial_course__b3oo8" id="proyek-01" data-od-id="course-editorial-documentary-foundations">
       <div class="editorial_inner__S92BH">
         <div class="editorial_tag__qdZtK text_monoS__oNkh6">
-          <span>Course 01</span>
+          <span>Proyek 01</span>
           
         </div>
         <div class="editorial_heading__EAdXn">
           <h2 class="global_hidden__bfff0">Documentary Foundations</h2>
-          <picture class="editorial_logo__IdPrA">
-            <img src="assets/images/courses/logo-01-documentary-foundations.svg" width="281" height="37" alt="Documentary Foundations" loading="lazy">
-          </picture>
+          <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 36px; margin: 0; font-weight: 500; color: #fff; line-height: 1;">ILM KPUD Jateng 2024</h2>
         </div>
         <div class="editorial_overview__Wrbuh">
           <div class="text_monoS__oNkh6">Overview</div>
-          <p class="text_P__cHz05">A step-by-step guide to finishing a film. From finding a story to getting into film festivals.</p>
+          <p class="text_P__cHz05">Pada produksi video iklan layanan masyarakat untuk KPUD Jateng, saya bertugas sebagai Assistant Editor. Menyusun serta adjusting file dalam software editing sesuai photoboard.</p>
         </div>
         <div class="editorial_includedWrap__ywRpq">
           <div class="text_monoS__oNkh6">What's Included</div>
           <ul class="editorial_included__p7Urg text_monoS__oNkh6">
-            <li>60+ Videos</li>
-            <li>Monthly Industry Calls</li>
-            <li>Savings On Gear & Software</li>
-            <li>Exclusive Facebook Group</li>
-            <li>Access to private job postings</li>
+            <li>Kategori: Iklan Layanan Masyarakat</li><li>Klien: KPU Provinsi Jawa Tengah</li><li>Peran: Assistant Editor</li><li>Tahun: 2024</li>
           </ul>
         </div>
         <div class="editorial_lower__rkAOg">
           <div class="editorial_cost__zKzKn text_P__cHz05">
-            <div>$529</div>
+            <div>Internship</div>
           </div>
           <div class="editorial_buttons__oLQac">
             <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-join-documentary-foundations">
-              <span class="text_monoS__oNkh6">JOIN NOW</span>
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
             <a class="button_wrap__9UfgY button_border__YrsJu" href="#documentary-foundations" data-od-id="btn-explore-documentary-foundations">
@@ -688,46 +721,39 @@
       <div class="editorial_imageWrap__8kX_a">
         
         <div class="editorial_image__44AAZ">
-          <img src="assets/images/courses/course-01-documentary-foundations.jpg" alt="Documentary Foundations Poster" loading="lazy" width="1320" height="1840">
+          <img src="assets/images/KPUD-intern.webp" alt="ILM KPUD Jateng 2024" loading="lazy">
         </div>
       </div>
     </article>
   
 
-    <article class="editorial_course__b3oo8" data-od-id="course-editorial-advanced-documentary">
+    <article class="editorial_course__b3oo8" id="proyek-02" data-od-id="course-editorial-advanced-documentary">
       <div class="editorial_inner__S92BH">
         <div class="editorial_tag__qdZtK text_monoS__oNkh6">
-          <span>Course 02</span>
+          <span>Proyek 02</span>
           
         </div>
         <div class="editorial_heading__EAdXn">
           <h2 class="global_hidden__bfff0">Advanced Documentary</h2>
-          <picture class="editorial_logo__IdPrA">
-            <img src="assets/images/courses/logo-02-advanced-documentary.svg" width="253" height="37" alt="Advanced Documentary" loading="lazy">
-          </picture>
+          <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 36px; margin: 0; font-weight: 500; color: #fff; line-height: 1;">MV Nona Jelita 2024</h2>
         </div>
         <div class="editorial_overview__Wrbuh">
           <div class="text_monoS__oNkh6">Overview</div>
-          <p class="text_P__cHz05">Get insider access to making acclaimed films and mastering filmmaking.</p>
+          <p class="text_P__cHz05">Pada produksi video klip NONA JELITA untuk Ndarboy Genk, saya bertugas sebagai Assistant Editor. Menyusun serta adjusting file sesuai photoboard.</p>
         </div>
         <div class="editorial_includedWrap__ywRpq">
           <div class="text_monoS__oNkh6">What's Included</div>
           <ul class="editorial_included__p7Urg text_monoS__oNkh6">
-            <li>60+ Videos</li>
-            <li>Monthly Industry Calls</li>
-            <li>Savings On Gear & Software</li>
-            <li>Exclusive Facebook Group</li>
-            <li>Bi-Weekly Feedback Calls</li>
-            <li>Access to private job postings</li>
+            <li>Kategori: Video Klip</li><li>Klien: Ndarboy Genk</li><li>Peran: Assistant Editor</li><li>Tahun: 2024</li>
           </ul>
         </div>
         <div class="editorial_lower__rkAOg">
           <div class="editorial_cost__zKzKn text_P__cHz05">
-            <div>$779</div>
+            <div>Internship</div>
           </div>
           <div class="editorial_buttons__oLQac">
             <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-join-advanced-documentary">
-              <span class="text_monoS__oNkh6">JOIN NOW</span>
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
             <a class="button_wrap__9UfgY button_border__YrsJu" href="#advanced-documentary" data-od-id="btn-explore-advanced-documentary">
@@ -740,45 +766,39 @@
       <div class="editorial_imageWrap__8kX_a">
         
         <div class="editorial_image__44AAZ">
-          <img src="assets/images/courses/course-02-advanced-documentary.jpg" alt="Advanced Documentary Poster" loading="lazy" width="1320" height="1840">
+          <img src="assets/images/ndarboy-intern.webp" alt="MV Nona Jelita 2024" loading="lazy">
         </div>
       </div>
     </article>
   
 
-    <article class="editorial_course__b3oo8" data-od-id="course-editorial-create-and-earn">
+    <article class="editorial_course__b3oo8" id="proyek-03" data-od-id="course-editorial-create-and-earn">
       <div class="editorial_inner__S92BH">
         <div class="editorial_tag__qdZtK text_monoS__oNkh6">
-          <span>Course 03</span>
+          <span>Proyek 03</span>
           
         </div>
         <div class="editorial_heading__EAdXn">
           <h2 class="global_hidden__bfff0">Create & Earn</h2>
-          <picture class="editorial_logo__IdPrA">
-            <img src="assets/images/courses/logo-03-create-and-earn.svg" width="225" height="37" alt="Create & Earn" loading="lazy">
-          </picture>
+          <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 36px; margin: 0; font-weight: 500; color: #fff; line-height: 1;">Film Kado Hari Jadi</h2>
         </div>
         <div class="editorial_overview__Wrbuh">
           <div class="text_monoS__oNkh6">Overview</div>
-          <p class="text_P__cHz05">The complete guide to building a profitable and thriving film career.</p>
+          <p class="text_P__cHz05">Pada produksi Film Fiksi Kado Hari Jadi, saya bertugas sebagai DIT dan Editor Offline. Diproduksi oleh agency aktor di Jogja & PH Hompimpa Sinema Nusantara.</p>
         </div>
         <div class="editorial_includedWrap__ywRpq">
           <div class="text_monoS__oNkh6">What's Included</div>
           <ul class="editorial_included__p7Urg text_monoS__oNkh6">
-            <li>60+ Videos</li>
-            <li>Monthly Industry Calls</li>
-            <li>Savings On Gear & Software</li>
-            <li>Exclusive Facebook Group</li>
-            <li>Access to private job postings</li>
+            <li>Kategori: Film Fiksi</li><li>Klien: Hompimpa Sinema</li><li>Peran: DIT & Editor Offline</li><li>Tahun: 2024</li>
           </ul>
         </div>
         <div class="editorial_lower__rkAOg">
           <div class="editorial_cost__zKzKn text_P__cHz05">
-            <div>$679</div>
+            <div>Internship</div>
           </div>
           <div class="editorial_buttons__oLQac">
             <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-join-create-and-earn">
-              <span class="text_monoS__oNkh6">JOIN NOW</span>
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
             <a class="button_wrap__9UfgY button_border__YrsJu" href="#create-and-earn" data-od-id="btn-explore-create-and-earn">
@@ -791,45 +811,39 @@
       <div class="editorial_imageWrap__8kX_a">
         
         <div class="editorial_image__44AAZ">
-          <img src="assets/images/courses/course-03-create-and-earn.jpg" alt="Create & Earn Poster" loading="lazy" width="1320" height="1840">
+          <img src="assets/images/kado-intern.webp" alt="Create & Earn Poster" loading="lazy">
         </div>
       </div>
     </article>
   
 
-    <article class="editorial_course__b3oo8" data-od-id="course-editorial-perfect-cut">
+    <article class="editorial_course__b3oo8" id="proyek-04" data-od-id="course-editorial-perfect-cut">
       <div class="editorial_inner__S92BH">
         <div class="editorial_tag__qdZtK text_monoS__oNkh6">
-          <span>Course 04</span>
+          <span>Proyek 04</span>
           
         </div>
         <div class="editorial_heading__EAdXn">
           <h2 class="global_hidden__bfff0">The Perfect Cut</h2>
-          <picture class="editorial_logo__IdPrA">
-            <img src="assets/images/courses/logo-04-the-perfect-cut.svg" width="198" height="37" alt="The Perfect Cut" loading="lazy">
-          </picture>
+          <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 36px; margin: 0; font-weight: 500; color: #fff; line-height: 1;">Konten Sosial Media</h2>
         </div>
         <div class="editorial_overview__Wrbuh">
           <div class="text_monoS__oNkh6">Overview</div>
-          <p class="text_P__cHz05">An expert’s guide to fast, flawless, and captivating editing.</p>
+          <p class="text_P__cHz05">Pada produksi konten social media, saya bertugas menjadi editor konten. Dibuatnya konten ini memiliki goals untuk meningkatkan brand awareness. Berhasil ditonton hingga 135 ribu penonton.</p>
         </div>
         <div class="editorial_includedWrap__ywRpq">
           <div class="text_monoS__oNkh6">What's Included</div>
           <ul class="editorial_included__p7Urg text_monoS__oNkh6">
-            <li>50+ Videos</li>
-            <li>Monthly Industry Calls</li>
-            <li>Savings On Gear & Software</li>
-            <li>Exclusive Facebook Group</li>
-            <li>Access to private job postings</li>
+            <li>Kategori: Konten Sosial Media</li><li>Klien: Hompimpa Sinema</li><li>Peran: Editor Konten</li><li>Pencapaian: 135K+ Views</li>
           </ul>
         </div>
         <div class="editorial_lower__rkAOg">
           <div class="editorial_cost__zKzKn text_P__cHz05">
-            <div>$679</div>
+            <div>Internship</div>
           </div>
           <div class="editorial_buttons__oLQac">
             <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-join-perfect-cut">
-              <span class="text_monoS__oNkh6">JOIN NOW</span>
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
             <a class="button_wrap__9UfgY button_border__YrsJu" href="#perfect-cut" data-od-id="btn-explore-perfect-cut">
@@ -842,45 +856,39 @@
       <div class="editorial_imageWrap__8kX_a">
         
         <div class="editorial_image__44AAZ">
-          <img src="assets/images/courses/course-04-the-perfect-cut.jpg" alt="The Perfect Cut Poster" loading="lazy" width="1320" height="1840">
+          <img src="assets/images/sosmed.webp" alt="Konten Sosial Media Hompimpa" loading="lazy">
         </div>
       </div>
     </article>
   
 
-    <article class="editorial_course__b3oo8" data-od-id="course-editorial-the-cinematic-eye">
+    <article class="editorial_course__b3oo8" id="proyek-05" data-od-id="course-editorial-the-cinematic-eye">
       <div class="editorial_inner__S92BH">
         <div class="editorial_tag__qdZtK text_monoS__oNkh6">
-          <span>Course 05</span>
+          <span>Proyek 05</span>
           
         </div>
         <div class="editorial_heading__EAdXn">
           <h2 class="global_hidden__bfff0">The Cinematic Eye</h2>
-          <picture class="editorial_logo__IdPrA">
-            <img src="assets/images/courses/logo-05-the-cinematic-eye.svg" width="370" height="37" alt="The Cinematic Eye" loading="lazy">
-          </picture>
+          <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 36px; margin: 0; font-weight: 500; color: #fff; line-height: 1;">Film Tepatilah Janji</h2>
         </div>
         <div class="editorial_overview__Wrbuh">
           <div class="text_monoS__oNkh6">Overview</div>
-          <p class="text_P__cHz05">The complete guide to crafting stunning visuals and impactful stories.</p>
+          <p class="text_P__cHz05">Pada project Film Tepatilah Janji karya Garin Nugroho, saya berkesempatan bertugas sebagai Assistant DIT. Supporting kerja DIT utama.</p>
         </div>
         <div class="editorial_includedWrap__ywRpq">
           <div class="text_monoS__oNkh6">What's Included</div>
           <ul class="editorial_included__p7Urg text_monoS__oNkh6">
-            <li>80 Videos</li>
-            <li>Monthly Industry Calls</li>
-            <li>Savings On Gear & Software</li>
-            <li>Exclusive Facebook Group</li>
-            <li>Access to private job postings</li>
+            <li>Kategori: Film Layar Lebar</li><li>Karya: Garin Nugroho</li><li>Peran: Assistant DIT</li><li>Tahun: 2024</li>
           </ul>
         </div>
         <div class="editorial_lower__rkAOg">
           <div class="editorial_cost__zKzKn text_P__cHz05">
-            <div>$779</div>
+            <div>Internship</div>
           </div>
           <div class="editorial_buttons__oLQac">
             <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-join-the-cinematic-eye">
-              <span class="text_monoS__oNkh6">JOIN NOW</span>
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
             <a class="button_wrap__9UfgY button_border__YrsJu" href="#the-cinematic-eye" data-od-id="btn-explore-the-cinematic-eye">
@@ -893,47 +901,39 @@
       <div class="editorial_imageWrap__8kX_a">
         
         <div class="editorial_image__44AAZ">
-          <img src="assets/images/courses/course-05-the-cinematic-eye.jpg" alt="The Cinematic Eye Poster" loading="lazy" width="1320" height="1840">
+          <img src="assets/images/tepatilah-intern.webp" alt="Film Tepatilah Janji" loading="lazy">
         </div>
       </div>
     </article>
   
 
-    <article class="editorial_course__b3oo8" data-od-id="course-editorial-cinepath-pro">
+    <article class="editorial_course__b3oo8" id="proyek-06" data-od-id="course-editorial-cinepath-pro">
       <div class="editorial_inner__S92BH">
         <div class="editorial_tag__qdZtK text_monoS__oNkh6">
-          <span>Course 06</span>
+          <span>Proyek 06</span>
           <span class="editorial_pill__cOwrN">NEW</span>
         </div>
         <div class="editorial_heading__EAdXn">
           <h2 class="global_hidden__bfff0">CinePath Pro</h2>
-          <picture class="editorial_logo__IdPrA">
-            <img src="assets/images/courses/logo-06-cinepath-pro.svg" width="393" height="80" alt="CinePath Pro" loading="lazy">
-          </picture>
+          <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 36px; margin: 0; font-weight: 500; color: #fff; line-height: 1;">Beyond the Drapes</h2>
         </div>
         <div class="editorial_overview__Wrbuh">
           <div class="text_monoS__oNkh6">Overview</div>
-          <p class="text_P__cHz05">Your guide to becoming a top-tier, in-demand DP/ Cinematographer.</p>
+          <p class="text_P__cHz05">Film Tugas Akhir yang mengangkat isu adiksi. Pada produksi Film Fiksi ini, saya bertugas sebagai Editor On Loc dan Editor Offline.</p>
         </div>
         <div class="editorial_includedWrap__ywRpq">
           <div class="text_monoS__oNkh6">What's Included</div>
           <ul class="editorial_included__p7Urg text_monoS__oNkh6">
-            <li>55+ Videos</li>
-            <li>Monthly Industry Calls</li>
-            <li>8 Feedback Sessions with Nik Poleki</li>
-            <li>Savings On Gear & Software</li>
-            <li>Cash Prize Contests</li>
-            <li>Exclusive Facebook Group</li>
-            <li>Access to private job postings</li>
+            <li>Kategori: Film Fiksi</li><li>Peran: Editor On Loc & Offline</li><li>Tahun: 2025</li>
           </ul>
         </div>
         <div class="editorial_lower__rkAOg">
           <div class="editorial_cost__zKzKn text_P__cHz05">
-            <div>$779</div>
+            <div>TA / Karya</div>
           </div>
           <div class="editorial_buttons__oLQac">
             <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-join-cinepath-pro">
-              <span class="text_monoS__oNkh6">JOIN NOW</span>
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
             <a class="button_wrap__9UfgY button_border__YrsJu" href="#cinepath-pro" data-od-id="btn-explore-cinepath-pro">
@@ -947,54 +947,46 @@
         
         <div class="ticker_track__wrap marquee_marquee__wrap" style="background:#ffa200;color:#000;padding:8px 0;font-family:'Founders Grotesk Mono',monospace;font-size:11px;letter-spacing:0.1em;font-weight:700;">
           <div class="ticker_track">
-            <span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span>
+            <span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span>
           </div>
           <div class="ticker_track">
-            <span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span>
+            <span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span>
           </div>
         </div>
         <div class="editorial_image__44AAZ">
-          <img src="assets/images/courses/course-06-cinepath-pro.jpg" alt="CinePath Pro Poster" loading="lazy" width="1320" height="1840">
+          <img src="assets/images/beyond-intern.webp" alt="Beyond the Drapes" loading="lazy">
         </div>
       </div>
     </article>
   
 
-    <article class="editorial_course__b3oo8" data-od-id="course-editorial-producing-foundations">
+    <article class="editorial_course__b3oo8" id="proyek-07" data-od-id="course-editorial-producing-foundations">
       <div class="editorial_inner__S92BH">
         <div class="editorial_tag__qdZtK text_monoS__oNkh6">
-          <span>Course 07</span>
+          <span>Proyek 07</span>
           <span class="editorial_pill__cOwrN">NEW</span>
         </div>
         <div class="editorial_heading__EAdXn">
           <h2 class="global_hidden__bfff0">Producing Foundations</h2>
-          <picture class="editorial_logo__IdPrA">
-            <img src="assets/images/courses/logo-07-producing-foundations.svg" width="372" height="55" alt="Producing Foundations" loading="lazy">
-          </picture>
+          <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 36px; margin: 0; font-weight: 500; color: #fff; line-height: 1;">Film Pulasara</h2>
         </div>
         <div class="editorial_overview__Wrbuh">
           <div class="text_monoS__oNkh6">Overview</div>
-          <p class="text_P__cHz05">The complete guide to start, fund, manage, and deliver commercial, documentaries and short film projects.</p>
+          <p class="text_P__cHz05">Film Experimental pengkaryaan oleh Lailatul Mukjizah. Mengambil Point of View mayat. Saya bertugas menjadi DIT & Editor Offline.</p>
         </div>
         <div class="editorial_includedWrap__ywRpq">
           <div class="text_monoS__oNkh6">What's Included</div>
           <ul class="editorial_included__p7Urg text_monoS__oNkh6">
-            <li>45+ Videos</li>
-            <li>Monthly Industry Calls</li>
-            <li>3 Two-Hour Workshops</li>
-            <li>Savings On Gear & Software</li>
-            <li>Cash Prize Contests</li>
-            <li>Exclusive Facebook Group</li>
-            <li>Access to private job postings</li>
+            <li>Kategori: Film Fiksi Eksperimental</li><li>Peran: DIT & Editor Offline</li><li>Penghargaan: Film & Skenario Terbaik</li><li>Tahun: 2026</li>
           </ul>
         </div>
         <div class="editorial_lower__rkAOg">
           <div class="editorial_cost__zKzKn text_P__cHz05">
-            <div>$679</div>
+            <div>Pengkaryaan</div>
           </div>
           <div class="editorial_buttons__oLQac">
             <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-join-producing-foundations">
-              <span class="text_monoS__oNkh6">JOIN NOW</span>
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
             <a class="button_wrap__9UfgY button_border__YrsJu" href="#producing-foundations" data-od-id="btn-explore-producing-foundations">
@@ -1008,14 +1000,190 @@
         
         <div class="ticker_track__wrap marquee_marquee__wrap" style="background:#ffa200;color:#000;padding:8px 0;font-family:'Founders Grotesk Mono',monospace;font-size:11px;letter-spacing:0.1em;font-weight:700;">
           <div class="ticker_track">
-            <span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span>
+            <span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span>
           </div>
           <div class="ticker_track">
-            <span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span><span>NEW COURSE &bull;&nbsp;</span>
+            <span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span><span>NEW PROJECT &bull;&nbsp;</span>
           </div>
         </div>
         <div class="editorial_image__44AAZ">
-          <img src="assets/images/courses/course-07-producing-foundations.jpg" alt="Producing Foundations Poster" loading="lazy" width="1320" height="1840">
+          <img src="assets/images/pulasara.webp" alt="Film Pulasara" loading="lazy">
+        </div>
+      </div>
+    </article>
+  
+
+    <article class="editorial_course__b3oo8" id="proyek-08" data-od-id="course-editorial-proyek-08">
+      <div class="editorial_inner__S92BH">
+        <div class="editorial_tag__qdZtK text_monoS__oNkh6">
+          <span>Proyek 08</span>
+          
+        </div>
+        <div class="editorial_heading__EAdXn">
+          <h2 class="global_hidden__bfff0">Proyek 08</h2>
+          <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 36px; margin: 0; font-weight: 500; color: #fff; line-height: 1;">Freelance Project 08</h2>
+        </div>
+        <div class="editorial_overview__Wrbuh">
+          <div class="text_monoS__oNkh6">Overview</div>
+          <p class="text_P__cHz05">Detail proyek freelance akan diisi. Silakan hubungi saya untuk informasi lebih lanjut.</p>
+        </div>
+        <div class="editorial_includedWrap__ywRpq">
+          <div class="text_monoS__oNkh6">What's Included</div>
+          <ul class="editorial_included__p7Urg text_monoS__oNkh6">
+            <li>Kategori: Freelance</li><li>Peran: Editor / DIT</li>
+          </ul>
+        </div>
+        <div class="editorial_lower__rkAOg">
+          <div class="editorial_cost__zKzKn text_P__cHz05">
+            <div>Freelance</div>
+          </div>
+          <div class="editorial_buttons__oLQac">
+            <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-join-proyek-08">
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+            <a class="button_wrap__9UfgY button_border__YrsJu" href="#proyek-08" data-od-id="btn-explore-proyek-08">
+              <span class="text_monoS__oNkh6">Explore</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="editorial_imageWrap__8kX_a">
+        <div class="editorial_image__44AAZ">
+          <img src="assets/images/ukm-freelance.webp" alt="Freelance Project 08" loading="lazy">
+        </div>
+      </div>
+    </article>
+  
+
+    <article class="editorial_course__b3oo8" id="proyek-09" data-od-id="course-editorial-proyek-09">
+      <div class="editorial_inner__S92BH">
+        <div class="editorial_tag__qdZtK text_monoS__oNkh6">
+          <span>Proyek 09</span>
+          
+        </div>
+        <div class="editorial_heading__EAdXn">
+          <h2 class="global_hidden__bfff0">Proyek 09</h2>
+          <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 36px; margin: 0; font-weight: 500; color: #fff; line-height: 1;">Freelance Project 09</h2>
+        </div>
+        <div class="editorial_overview__Wrbuh">
+          <div class="text_monoS__oNkh6">Overview</div>
+          <p class="text_P__cHz05">Detail proyek freelance akan diisi. Silakan hubungi saya untuk informasi lebih lanjut.</p>
+        </div>
+        <div class="editorial_includedWrap__ywRpq">
+          <div class="text_monoS__oNkh6">What's Included</div>
+          <ul class="editorial_included__p7Urg text_monoS__oNkh6">
+            <li>Kategori: Freelance</li><li>Peran: Editor / DIT</li>
+          </ul>
+        </div>
+        <div class="editorial_lower__rkAOg">
+          <div class="editorial_cost__zKzKn text_P__cHz05">
+            <div>Freelance</div>
+          </div>
+          <div class="editorial_buttons__oLQac">
+            <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-join-proyek-09">
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+            <a class="button_wrap__9UfgY button_border__YrsJu" href="#proyek-09" data-od-id="btn-explore-proyek-09">
+              <span class="text_monoS__oNkh6">Explore</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="editorial_imageWrap__8kX_a">
+        <div class="editorial_image__44AAZ">
+          <img src="assets/images/perpisahan-freelance.webp" alt="Freelance Project 09" loading="lazy">
+        </div>
+      </div>
+    </article>
+  
+
+    <article class="editorial_course__b3oo8" id="proyek-10" data-od-id="course-editorial-proyek-10">
+      <div class="editorial_inner__S92BH">
+        <div class="editorial_tag__qdZtK text_monoS__oNkh6">
+          <span>Proyek 10</span>
+          
+        </div>
+        <div class="editorial_heading__EAdXn">
+          <h2 class="global_hidden__bfff0">Proyek 10</h2>
+          <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 36px; margin: 0; font-weight: 500; color: #fff; line-height: 1;">Freelance Project 10</h2>
+        </div>
+        <div class="editorial_overview__Wrbuh">
+          <div class="text_monoS__oNkh6">Overview</div>
+          <p class="text_P__cHz05">Detail proyek freelance akan diisi. Silakan hubungi saya untuk informasi lebih lanjut.</p>
+        </div>
+        <div class="editorial_includedWrap__ywRpq">
+          <div class="text_monoS__oNkh6">What's Included</div>
+          <ul class="editorial_included__p7Urg text_monoS__oNkh6">
+            <li>Kategori: Freelance</li><li>Peran: Editor / DIT</li>
+          </ul>
+        </div>
+        <div class="editorial_lower__rkAOg">
+          <div class="editorial_cost__zKzKn text_P__cHz05">
+            <div>Freelance</div>
+          </div>
+          <div class="editorial_buttons__oLQac">
+            <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-join-proyek-10">
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+            <a class="button_wrap__9UfgY button_border__YrsJu" href="#proyek-10" data-od-id="btn-explore-proyek-10">
+              <span class="text_monoS__oNkh6">Explore</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="editorial_imageWrap__8kX_a">
+        <div class="editorial_image__44AAZ">
+          <img src="assets/images/purnawiyati-freelance.webp" alt="Freelance Project 10" loading="lazy">
+        </div>
+      </div>
+    </article>
+  
+
+    <article class="editorial_course__b3oo8" id="proyek-11" data-od-id="course-editorial-proyek-11">
+      <div class="editorial_inner__S92BH">
+        <div class="editorial_tag__qdZtK text_monoS__oNkh6">
+          <span>Proyek 11</span>
+          
+        </div>
+        <div class="editorial_heading__EAdXn">
+          <h2 class="global_hidden__bfff0">Proyek 11</h2>
+          <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 36px; margin: 0; font-weight: 500; color: #fff; line-height: 1;">Freelance Project 11</h2>
+        </div>
+        <div class="editorial_overview__Wrbuh">
+          <div class="text_monoS__oNkh6">Overview</div>
+          <p class="text_P__cHz05">Detail proyek freelance akan diisi. Silakan hubungi saya untuk informasi lebih lanjut.</p>
+        </div>
+        <div class="editorial_includedWrap__ywRpq">
+          <div class="text_monoS__oNkh6">What's Included</div>
+          <ul class="editorial_included__p7Urg text_monoS__oNkh6">
+            <li>Kategori: Freelance</li><li>Peran: Editor / DIT</li>
+          </ul>
+        </div>
+        <div class="editorial_lower__rkAOg">
+          <div class="editorial_cost__zKzKn text_P__cHz05">
+            <div>Freelance</div>
+          </div>
+          <div class="editorial_buttons__oLQac">
+            <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-join-proyek-11">
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+            <a class="button_wrap__9UfgY button_border__YrsJu" href="#proyek-11" data-od-id="btn-explore-proyek-11">
+              <span class="text_monoS__oNkh6">Explore</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="editorial_imageWrap__8kX_a">
+        <div class="editorial_image__44AAZ">
+          <img src="assets/images/kanvas-freelance.png" alt="Freelance Project 11" loading="lazy">
         </div>
       </div>
     </article>
@@ -1029,32 +1197,28 @@
       <div class="grid_innerWrap__h9Hav">
         <div class="grid_upper__tbnwb">
           <div class="grid_tag__WvzNc text_monoS__oNkh6">
-            <span>Course 01</span>
+            <span>Proyek 01</span>
             
           </div>
           <div class="grid_logo__epDvt">
-            <h2 class="global_hidden__bfff0">Documentary Foundations</h2>
-            <img src="assets/images/courses/logo-01-documentary-foundations.svg" width="281" height="37" alt="Documentary Foundations" loading="lazy">
+            <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 28px; margin: 0; font-weight: 500; color: #fff; line-height: 1.1; margin-bottom: 8px;">ILM KPUD Jateng 2024</h2>
           </div>
           <div class="grid_includedWrap__PB_Xu">
             <ul class="grid_included__LzMRo text_monoS__oNkh6">
-              <li class="grid_item___GUG9">60+ Videos</li>
-              <li class="grid_item___GUG9">Monthly Industry Calls</li>
-              <li class="grid_item___GUG9">Savings On Gear & Software</li>
-              <li class="grid_item___GUG9">Exclusive Facebook Group</li>
+              <li class="grid_item___GUG9">Kategori: Iklan Layanan Masyarakat</li><li class="grid_item___GUG9">Klien: KPU Provinsi Jawa Tengah</li><li class="grid_item___GUG9">Peran: Assistant Editor</li><li class="grid_item___GUG9">Tahun: 2024</li>
             </ul>
           </div>
         </div>
         <div class="grid_imageWrap__cRJQL">
           <div class="grid_image__uM8UN">
-            <img src="assets/images/courses/course-01-documentary-foundations.jpg" alt="Documentary Foundations Poster" loading="lazy" width="1320" height="1840">
+            <img src="assets/images/KPUD-intern.webp" alt="ILM KPUD Jateng 2024" loading="lazy">
           </div>
         </div>
         <div class="grid_lower__sAf5c">
-          <div class="grid_cost__psbx1 text_P__cHz05">$529</div>
+          <div class="grid_cost__psbx1 text_P__cHz05">Internship</div>
           <div class="grid_buttons__HLW3s">
             <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-grid-join-documentary-foundations">
-              <span class="text_monoS__oNkh6">JOIN NOW</span>
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
             <a class="button_wrap__9UfgY button_border__YrsJu" href="#documentary-foundations" data-od-id="btn-grid-explore-documentary-foundations">
@@ -1071,32 +1235,28 @@
       <div class="grid_innerWrap__h9Hav">
         <div class="grid_upper__tbnwb">
           <div class="grid_tag__WvzNc text_monoS__oNkh6">
-            <span>Course 02</span>
+            <span>Proyek 02</span>
             
           </div>
           <div class="grid_logo__epDvt">
-            <h2 class="global_hidden__bfff0">Advanced Documentary</h2>
-            <img src="assets/images/courses/logo-02-advanced-documentary.svg" width="253" height="37" alt="Advanced Documentary" loading="lazy">
+            <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 28px; margin: 0; font-weight: 500; color: #fff; line-height: 1.1; margin-bottom: 8px;">MV Nona Jelita 2024</h2>
           </div>
           <div class="grid_includedWrap__PB_Xu">
             <ul class="grid_included__LzMRo text_monoS__oNkh6">
-              <li class="grid_item___GUG9">60+ Videos</li>
-              <li class="grid_item___GUG9">Monthly Industry Calls</li>
-              <li class="grid_item___GUG9">Savings On Gear & Software</li>
-              <li class="grid_item___GUG9">Exclusive Facebook Group</li>
+              <li class="grid_item___GUG9">Kategori: Video Klip</li><li class="grid_item___GUG9">Klien: Ndarboy Genk</li><li class="grid_item___GUG9">Peran: Assistant Editor</li><li class="grid_item___GUG9">Tahun: 2024</li>
             </ul>
           </div>
         </div>
         <div class="grid_imageWrap__cRJQL">
           <div class="grid_image__uM8UN">
-            <img src="assets/images/courses/course-02-advanced-documentary.jpg" alt="Advanced Documentary Poster" loading="lazy" width="1320" height="1840">
+            <img src="assets/images/ndarboy-intern.webp" alt="MV Nona Jelita 2024" loading="lazy">
           </div>
         </div>
         <div class="grid_lower__sAf5c">
-          <div class="grid_cost__psbx1 text_P__cHz05">$779</div>
+          <div class="grid_cost__psbx1 text_P__cHz05">Internship</div>
           <div class="grid_buttons__HLW3s">
             <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-grid-join-advanced-documentary">
-              <span class="text_monoS__oNkh6">JOIN NOW</span>
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
             <a class="button_wrap__9UfgY button_border__YrsJu" href="#advanced-documentary" data-od-id="btn-grid-explore-advanced-documentary">
@@ -1113,32 +1273,28 @@
       <div class="grid_innerWrap__h9Hav">
         <div class="grid_upper__tbnwb">
           <div class="grid_tag__WvzNc text_monoS__oNkh6">
-            <span>Course 03</span>
+            <span>Proyek 03</span>
             
           </div>
           <div class="grid_logo__epDvt">
-            <h2 class="global_hidden__bfff0">Create & Earn</h2>
-            <img src="assets/images/courses/logo-03-create-and-earn.svg" width="225" height="37" alt="Create & Earn" loading="lazy">
+            <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 28px; margin: 0; font-weight: 500; color: #fff; line-height: 1.1; margin-bottom: 8px;">Film Kado Hari Jadi</h2>
           </div>
           <div class="grid_includedWrap__PB_Xu">
             <ul class="grid_included__LzMRo text_monoS__oNkh6">
-              <li class="grid_item___GUG9">60+ Videos</li>
-              <li class="grid_item___GUG9">Monthly Industry Calls</li>
-              <li class="grid_item___GUG9">Savings On Gear & Software</li>
-              <li class="grid_item___GUG9">Exclusive Facebook Group</li>
+              <li class="grid_item___GUG9">Kategori: Film Fiksi</li><li class="grid_item___GUG9">Klien: Hompimpa Sinema</li><li class="grid_item___GUG9">Peran: DIT & Editor Offline</li><li class="grid_item___GUG9">Tahun: 2024</li>
             </ul>
           </div>
         </div>
         <div class="grid_imageWrap__cRJQL">
           <div class="grid_image__uM8UN">
-            <img src="assets/images/courses/course-03-create-and-earn.jpg" alt="Create & Earn Poster" loading="lazy" width="1320" height="1840">
+            <img src="assets/images/kado-intern.webp" alt="Create & Earn Poster" loading="lazy">
           </div>
         </div>
         <div class="grid_lower__sAf5c">
-          <div class="grid_cost__psbx1 text_P__cHz05">$679</div>
+          <div class="grid_cost__psbx1 text_P__cHz05">Internship</div>
           <div class="grid_buttons__HLW3s">
             <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-grid-join-create-and-earn">
-              <span class="text_monoS__oNkh6">JOIN NOW</span>
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
             <a class="button_wrap__9UfgY button_border__YrsJu" href="#create-and-earn" data-od-id="btn-grid-explore-create-and-earn">
@@ -1155,32 +1311,28 @@
       <div class="grid_innerWrap__h9Hav">
         <div class="grid_upper__tbnwb">
           <div class="grid_tag__WvzNc text_monoS__oNkh6">
-            <span>Course 04</span>
+            <span>Proyek 04</span>
             
           </div>
           <div class="grid_logo__epDvt">
-            <h2 class="global_hidden__bfff0">The Perfect Cut</h2>
-            <img src="assets/images/courses/logo-04-the-perfect-cut.svg" width="198" height="37" alt="The Perfect Cut" loading="lazy">
+            <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 28px; margin: 0; font-weight: 500; color: #fff; line-height: 1.1; margin-bottom: 8px;">Konten Sosial Media</h2>
           </div>
           <div class="grid_includedWrap__PB_Xu">
             <ul class="grid_included__LzMRo text_monoS__oNkh6">
-              <li class="grid_item___GUG9">50+ Videos</li>
-              <li class="grid_item___GUG9">Monthly Industry Calls</li>
-              <li class="grid_item___GUG9">Savings On Gear & Software</li>
-              <li class="grid_item___GUG9">Exclusive Facebook Group</li>
+              <li class="grid_item___GUG9">Kategori: Konten Sosial Media</li><li class="grid_item___GUG9">Klien: Hompimpa Sinema</li><li class="grid_item___GUG9">Peran: Editor Konten</li><li class="grid_item___GUG9">Pencapaian: 135K+ Views</li>
             </ul>
           </div>
         </div>
         <div class="grid_imageWrap__cRJQL">
           <div class="grid_image__uM8UN">
-            <img src="assets/images/courses/course-04-the-perfect-cut.jpg" alt="The Perfect Cut Poster" loading="lazy" width="1320" height="1840">
+            <img src="assets/images/sosmed.webp" alt="Konten Sosial Media Hompimpa" loading="lazy">
           </div>
         </div>
         <div class="grid_lower__sAf5c">
-          <div class="grid_cost__psbx1 text_P__cHz05">$679</div>
+          <div class="grid_cost__psbx1 text_P__cHz05">Internship</div>
           <div class="grid_buttons__HLW3s">
             <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-grid-join-perfect-cut">
-              <span class="text_monoS__oNkh6">JOIN NOW</span>
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
             <a class="button_wrap__9UfgY button_border__YrsJu" href="#perfect-cut" data-od-id="btn-grid-explore-perfect-cut">
@@ -1197,32 +1349,28 @@
       <div class="grid_innerWrap__h9Hav">
         <div class="grid_upper__tbnwb">
           <div class="grid_tag__WvzNc text_monoS__oNkh6">
-            <span>Course 05</span>
+            <span>Proyek 05</span>
             
           </div>
           <div class="grid_logo__epDvt">
-            <h2 class="global_hidden__bfff0">The Cinematic Eye</h2>
-            <img src="assets/images/courses/logo-05-the-cinematic-eye.svg" width="370" height="37" alt="The Cinematic Eye" loading="lazy">
+            <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 28px; margin: 0; font-weight: 500; color: #fff; line-height: 1.1; margin-bottom: 8px;">Film Tepatilah Janji</h2>
           </div>
           <div class="grid_includedWrap__PB_Xu">
             <ul class="grid_included__LzMRo text_monoS__oNkh6">
-              <li class="grid_item___GUG9">80 Videos</li>
-              <li class="grid_item___GUG9">Monthly Industry Calls</li>
-              <li class="grid_item___GUG9">Savings On Gear & Software</li>
-              <li class="grid_item___GUG9">Exclusive Facebook Group</li>
+              <li class="grid_item___GUG9">Kategori: Film Layar Lebar</li><li class="grid_item___GUG9">Karya: Garin Nugroho</li><li class="grid_item___GUG9">Peran: Assistant DIT</li><li class="grid_item___GUG9">Tahun: 2024</li>
             </ul>
           </div>
         </div>
         <div class="grid_imageWrap__cRJQL">
           <div class="grid_image__uM8UN">
-            <img src="assets/images/courses/course-05-the-cinematic-eye.jpg" alt="The Cinematic Eye Poster" loading="lazy" width="1320" height="1840">
+            <img src="assets/images/tepatilah-intern.webp" alt="Film Tepatilah Janji" loading="lazy">
           </div>
         </div>
         <div class="grid_lower__sAf5c">
-          <div class="grid_cost__psbx1 text_P__cHz05">$779</div>
+          <div class="grid_cost__psbx1 text_P__cHz05">Internship</div>
           <div class="grid_buttons__HLW3s">
             <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-grid-join-the-cinematic-eye">
-              <span class="text_monoS__oNkh6">JOIN NOW</span>
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
             <a class="button_wrap__9UfgY button_border__YrsJu" href="#the-cinematic-eye" data-od-id="btn-grid-explore-the-cinematic-eye">
@@ -1239,32 +1387,28 @@
       <div class="grid_innerWrap__h9Hav">
         <div class="grid_upper__tbnwb">
           <div class="grid_tag__WvzNc text_monoS__oNkh6">
-            <span>Course 06</span>
+            <span>Proyek 06</span>
             <span class="grid_isNew__FI8He">NEW</span>
           </div>
           <div class="grid_logo__epDvt">
-            <h2 class="global_hidden__bfff0">CinePath Pro</h2>
-            <img src="assets/images/courses/logo-06-cinepath-pro.svg" width="393" height="80" alt="CinePath Pro" loading="lazy">
+            <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 28px; margin: 0; font-weight: 500; color: #fff; line-height: 1.1; margin-bottom: 8px;">Beyond the Drapes</h2>
           </div>
           <div class="grid_includedWrap__PB_Xu">
             <ul class="grid_included__LzMRo text_monoS__oNkh6">
-              <li class="grid_item___GUG9">55+ Videos</li>
-              <li class="grid_item___GUG9">Monthly Industry Calls</li>
-              <li class="grid_item___GUG9">8 Feedback Sessions with Nik Poleki</li>
-              <li class="grid_item___GUG9">Savings On Gear & Software</li>
+              <li class="grid_item___GUG9">Kategori: Film Fiksi</li><li class="grid_item___GUG9">Peran: Editor On Loc & Offline</li><li class="grid_item___GUG9">Tahun: 2025</li><li class="grid_item___GUG9"></li>
             </ul>
           </div>
         </div>
         <div class="grid_imageWrap__cRJQL">
           <div class="grid_image__uM8UN">
-            <img src="assets/images/courses/course-06-cinepath-pro.jpg" alt="CinePath Pro Poster" loading="lazy" width="1320" height="1840">
+            <img src="assets/images/beyond-intern.webp" alt="Beyond the Drapes" loading="lazy">
           </div>
         </div>
         <div class="grid_lower__sAf5c">
-          <div class="grid_cost__psbx1 text_P__cHz05">$779</div>
+          <div class="grid_cost__psbx1 text_P__cHz05">Internship</div>
           <div class="grid_buttons__HLW3s">
             <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-grid-join-cinepath-pro">
-              <span class="text_monoS__oNkh6">JOIN NOW</span>
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
             <a class="button_wrap__9UfgY button_border__YrsJu" href="#cinepath-pro" data-od-id="btn-grid-explore-cinepath-pro">
@@ -1281,35 +1425,183 @@
       <div class="grid_innerWrap__h9Hav">
         <div class="grid_upper__tbnwb">
           <div class="grid_tag__WvzNc text_monoS__oNkh6">
-            <span>Course 07</span>
+            <span>Proyek 07</span>
             <span class="grid_isNew__FI8He">NEW</span>
           </div>
           <div class="grid_logo__epDvt">
-            <h2 class="global_hidden__bfff0">Producing Foundations</h2>
-            <img src="assets/images/courses/logo-07-producing-foundations.svg" width="372" height="55" alt="Producing Foundations" loading="lazy">
+            <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 28px; margin: 0; font-weight: 500; color: #fff; line-height: 1.1; margin-bottom: 8px;">Film Pulasara</h2>
           </div>
           <div class="grid_includedWrap__PB_Xu">
             <ul class="grid_included__LzMRo text_monoS__oNkh6">
-              <li class="grid_item___GUG9">45+ Videos</li>
-              <li class="grid_item___GUG9">Monthly Industry Calls</li>
-              <li class="grid_item___GUG9">3 Two-Hour Workshops</li>
-              <li class="grid_item___GUG9">Savings On Gear & Software</li>
+              <li class="grid_item___GUG9">Kategori: Film Fiksi Eksperimental</li><li class="grid_item___GUG9">Peran: DIT & Editor Offline</li><li class="grid_item___GUG9">Penghargaan: Film & Skenario Terbaik</li><li class="grid_item___GUG9">Tahun: 2026</li>
             </ul>
           </div>
         </div>
         <div class="grid_imageWrap__cRJQL">
           <div class="grid_image__uM8UN">
-            <img src="assets/images/courses/course-07-producing-foundations.jpg" alt="Producing Foundations Poster" loading="lazy" width="1320" height="1840">
+            <img src="assets/images/pulasara.webp" alt="Film Pulasara" loading="lazy">
           </div>
         </div>
         <div class="grid_lower__sAf5c">
-          <div class="grid_cost__psbx1 text_P__cHz05">$679</div>
+          <div class="grid_cost__psbx1 text_P__cHz05">Internship</div>
           <div class="grid_buttons__HLW3s">
             <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-grid-join-producing-foundations">
-              <span class="text_monoS__oNkh6">JOIN NOW</span>
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
             <a class="button_wrap__9UfgY button_border__YrsJu" href="#producing-foundations" data-od-id="btn-grid-explore-producing-foundations">
+              <span class="text_monoS__oNkh6">Explore</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+  
+
+    <article class="grid_course__1_aY7" data-od-id="course-grid-proyek-08">
+      <div class="grid_innerWrap__h9Hav">
+        <div class="grid_upper__tbnwb">
+          <div class="grid_tag__WvzNc text_monoS__oNkh6">
+            <span>Proyek 08</span>
+            
+          </div>
+          <div class="grid_logo__epDvt">
+            <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 28px; margin: 0; font-weight: 500; color: #fff; line-height: 1.1; margin-bottom: 8px;">Freelance Project 08</h2>
+          </div>
+          <div class="grid_includedWrap__PB_Xu">
+            <ul class="grid_included__LzMRo text_monoS__oNkh6">
+              <li class="grid_item___GUG9">Kategori: Freelance</li><li class="grid_item___GUG9">Peran: Editor / DIT</li>
+            </ul>
+          </div>
+        </div>
+        <div class="grid_imageWrap__cRJQL">
+          <div class="grid_image__uM8UN">
+            <img src="assets/images/ukm-freelance.webp" alt="Freelance Project 08" loading="lazy">
+          </div>
+        </div>
+        <div class="grid_lower__sAf5c">
+          <div class="grid_cost__psbx1 text_P__cHz05">Freelance</div>
+          <div class="grid_buttons__HLW3s">
+            <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-grid-join-proyek-08">
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+            <a class="button_wrap__9UfgY button_border__YrsJu" href="#proyek-08" data-od-id="btn-grid-explore-proyek-08">
+              <span class="text_monoS__oNkh6">Explore</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+  
+
+    <article class="grid_course__1_aY7" data-od-id="course-grid-proyek-09">
+      <div class="grid_innerWrap__h9Hav">
+        <div class="grid_upper__tbnwb">
+          <div class="grid_tag__WvzNc text_monoS__oNkh6">
+            <span>Proyek 09</span>
+            
+          </div>
+          <div class="grid_logo__epDvt">
+            <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 28px; margin: 0; font-weight: 500; color: #fff; line-height: 1.1; margin-bottom: 8px;">Freelance Project 09</h2>
+          </div>
+          <div class="grid_includedWrap__PB_Xu">
+            <ul class="grid_included__LzMRo text_monoS__oNkh6">
+              <li class="grid_item___GUG9">Kategori: Freelance</li><li class="grid_item___GUG9">Peran: Editor / DIT</li>
+            </ul>
+          </div>
+        </div>
+        <div class="grid_imageWrap__cRJQL">
+          <div class="grid_image__uM8UN">
+            <img src="assets/images/perpisahan-freelance.webp" alt="Freelance Project 09" loading="lazy">
+          </div>
+        </div>
+        <div class="grid_lower__sAf5c">
+          <div class="grid_cost__psbx1 text_P__cHz05">Freelance</div>
+          <div class="grid_buttons__HLW3s">
+            <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-grid-join-proyek-09">
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+            <a class="button_wrap__9UfgY button_border__YrsJu" href="#proyek-09" data-od-id="btn-grid-explore-proyek-09">
+              <span class="text_monoS__oNkh6">Explore</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+  
+
+    <article class="grid_course__1_aY7" data-od-id="course-grid-proyek-10">
+      <div class="grid_innerWrap__h9Hav">
+        <div class="grid_upper__tbnwb">
+          <div class="grid_tag__WvzNc text_monoS__oNkh6">
+            <span>Proyek 10</span>
+            
+          </div>
+          <div class="grid_logo__epDvt">
+            <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 28px; margin: 0; font-weight: 500; color: #fff; line-height: 1.1; margin-bottom: 8px;">Freelance Project 10</h2>
+          </div>
+          <div class="grid_includedWrap__PB_Xu">
+            <ul class="grid_included__LzMRo text_monoS__oNkh6">
+              <li class="grid_item___GUG9">Kategori: Freelance</li><li class="grid_item___GUG9">Peran: Editor / DIT</li>
+            </ul>
+          </div>
+        </div>
+        <div class="grid_imageWrap__cRJQL">
+          <div class="grid_image__uM8UN">
+            <img src="assets/images/purnawiyati-freelance.webp" alt="Freelance Project 10" loading="lazy">
+          </div>
+        </div>
+        <div class="grid_lower__sAf5c">
+          <div class="grid_cost__psbx1 text_P__cHz05">Freelance</div>
+          <div class="grid_buttons__HLW3s">
+            <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-grid-join-proyek-10">
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+            <a class="button_wrap__9UfgY button_border__YrsJu" href="#proyek-10" data-od-id="btn-grid-explore-proyek-10">
+              <span class="text_monoS__oNkh6">Explore</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+  
+
+    <article class="grid_course__1_aY7" data-od-id="course-grid-proyek-11">
+      <div class="grid_innerWrap__h9Hav">
+        <div class="grid_upper__tbnwb">
+          <div class="grid_tag__WvzNc text_monoS__oNkh6">
+            <span>Proyek 11</span>
+            
+          </div>
+          <div class="grid_logo__epDvt">
+            <h2 style="font-family: 'Founders Grotesk', sans-serif; font-size: 28px; margin: 0; font-weight: 500; color: #fff; line-height: 1.1; margin-bottom: 8px;">Freelance Project 11</h2>
+          </div>
+          <div class="grid_includedWrap__PB_Xu">
+            <ul class="grid_included__LzMRo text_monoS__oNkh6">
+              <li class="grid_item___GUG9">Kategori: Freelance</li><li class="grid_item___GUG9">Peran: Editor / DIT</li>
+            </ul>
+          </div>
+        </div>
+        <div class="grid_imageWrap__cRJQL">
+          <div class="grid_image__uM8UN">
+            <img src="assets/images/kanvas-freelance.png" alt="Freelance Project 11" loading="lazy">
+          </div>
+        </div>
+        <div class="grid_lower__sAf5c">
+          <div class="grid_cost__psbx1 text_P__cHz05">Freelance</div>
+          <div class="grid_buttons__HLW3s">
+            <a class="button_wrap__9UfgY button_orange__poVp_" href="#join" data-od-id="btn-grid-join-proyek-11">
+              <span class="text_monoS__oNkh6">LIHAT VIDEO</span>
+              <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
+            </a>
+            <a class="button_wrap__9UfgY button_border__YrsJu" href="#proyek-11" data-od-id="btn-grid-explore-proyek-11">
               <span class="text_monoS__oNkh6">Explore</span>
               <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
             </a>
@@ -1325,10 +1617,10 @@
   <footer class="footer_footer__3kcQj global_padding__wOgxT" data-od-id="footer">
     <div class="footer_grid__mGC_Z">
       <div>
-        <h2 class="footer_title">Join the AOD community now</h2>
-        <p class="text_monoS__oNkh6" style="color:#888;margin-bottom:20px;letter-spacing:0.08em;">JOIN OUR EMAIL LIST</p>
+        <h2 class="footer_title">Tertarik Bekerja Sama?</h2>
+        <p class="text_monoS__oNkh6" style="color:#888;margin-bottom:20px;letter-spacing:0.08em;">HUBUNGI SAYA</p>
         <form class="footer_email_form" id="email-signup" onsubmit="handleSubscribe(event)">
-          <input type="email" id="email-input" class="footer_input" placeholder="Enter your email address" required>
+          <input type="email" id="email-input" class="footer_input" placeholder="REDACTED_EMAIL" required>
           <button type="submit" class="footer_submit" aria-label="Submit email">
             <svg class="button_arrow__e89hI" fill="none" height="10" viewBox="0 0 9 10" width="9" xmlns="http://www.w3.org/2000/svg"><path d="m4 1 4 4m0 0-4 4m4-4h-8" stroke="currentColor" stroke-linejoin="round"></path></svg>
           </button>
@@ -1338,26 +1630,25 @@
         <h3>Pages</h3>
         <ul>
           <li><a href="/">Home</a></li>
-          <li><a href="/courses">Courses</a></li>
-          <li><a href="/certification">Certification</a></li>
-          <li><a href="/funding">Funding</a></li>
-          <li><a href="/competition">Competition</a></li>
-          <li><a href="/enterprise">Enterprise</a></li>
-          <li><a href="/about">About</a></li>
-          <li><a href="/faq">FAQ</a></li>
-          <li><a href="/contact">Contact</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
       <div class="footer_col">
-        <h3>Courses</h3>
+        <h3>Projects</h3>
         <ul>
-          <li><a href="#documentary-foundations">Documentary Foundations</a></li>
-          <li><a href="#advanced-documentary">Advanced Documentary</a></li>
-          <li><a href="#create-and-earn">Create & Earn</a></li>
-          <li><a href="#perfect-cut">The Perfect Cut</a></li>
-          <li><a href="#the-cinematic-eye">The Cinematic Eye</a></li>
-          <li><a href="#cinepath-pro">CinePath Pro</a></li>
-          <li><a href="#producing-foundations">Producing Foundations</a></li>
+          <li><a href="#proyek-01">ILM KPUD Jateng</a></li>
+          <li><a href="#proyek-02">MV Nona Jelita</a></li>
+          <li><a href="#proyek-03">Film Kado Hari Jadi</a></li>
+          <li><a href="#proyek-04">Konten Hompimpa</a></li>
+          <li><a href="#proyek-05">Film Tepatilah Janji</a></li>
+          <li><a href="#proyek-06">Beyond the Drapes</a></li>
+          <li><a href="#proyek-07">Film Pulasara</a></li>
+          <li><a href="#proyek-08">Freelance Project 08</a></li>
+          <li><a href="#proyek-09">Freelance Project 09</a></li>
+          <li><a href="#proyek-10">Freelance Project 10</a></li>
+          <li><a href="#proyek-11">Freelance Project 11</a></li>
         </ul>
       </div>
       <div class="footer_col">
@@ -1369,7 +1660,7 @@
       </div>
     </div>
     <div class="footer_bottom">
-      <div>&copy; 2026 The Art of Documentary. All rights reserved.</div>
+      <div>&copy; 2026 Satrya Sabil Wicaksono. All rights reserved.</div>
       <div>Built with high fidelity.</div>
     </div>
   </footer>
@@ -1419,6 +1710,19 @@
     if (savedView) {
       setView(savedView);
     }
+
+    // Hide header on scroll down, reveal on scroll up
+    let lastScroll = 0;
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      const curr = window.scrollY;
+      if (curr > lastScroll && curr > 100) {
+        nav.style.transform = 'translateY(-100%)';
+      } else {
+        nav.style.transform = 'translateY(0)';
+      }
+      lastScroll = curr;
+    }, { passive: true });
   </script>
 </body>
 </html>
