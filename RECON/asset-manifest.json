@@ -1,0 +1,1629 @@
+{
+  "url": "https://theartofdocumentary.com/courses",
+  "capturedVia": "browser-network+recon",
+  "total": 205,
+  "ok": 184,
+  "error": 21,
+  "fontsCss": "fonts/fonts.css",
+  "assets": [
+    {
+      "url": "https://theartofdocumentary.com/_next/static/css/b3140100e0a39120.css",
+      "kind": "stylesheet",
+      "via": "network",
+      "status": "ok",
+      "bytes": 66881,
+      "localPath": "css/theartofdocumentary.com/b3140100e0a39120-d171c48e57.css"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/static/css/cf5a227fa3aecc67.css",
+      "kind": "stylesheet",
+      "via": "network",
+      "status": "ok",
+      "bytes": 10396,
+      "localPath": "css/theartofdocumentary.com/cf5a227fa3aecc67-2c2ae05a2c.css"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F658013b32d6b8aa179c0f8f0f213bb57e763e8a3-5760x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "network",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=%2F_next%2Fimage%3Furl%3Dhttps%253A%252F%252Fcdn.sanity.io%252Fimages%252F0v9eq93x%252Fproduction%252F9981aed0ffc2f8b655673200a64c69387bcde883-1500x3240.jpg%253Fq%253D75%2526fit%253Dclip%2526auto%253Dformat%26w%3D4480%26q%3D80&w=3072&q=80",
+      "kind": "image",
+      "via": "network",
+      "status": "error",
+      "error": "HTTP 400"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb938f8433f79a63d2bca0520a343a776015cfd3e-5760x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "network",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/fonts/FGM-R.woff2",
+      "kind": "font",
+      "via": "network",
+      "status": "ok",
+      "bytes": 25374,
+      "localPath": "fonts/theartofdocumentary.com/FGM-R-cf294911cb.woff2"
+    },
+    {
+      "url": "https://cdn.sanity.io/images/0v9eq93x/production/29d23aa37ba0bdae1f12e4cbbf3e5d58bb22316f-370x37.svg?q=75&fit=clip&auto=format",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 9405,
+      "localPath": "images/cdn.sanity.io/29d23aa37ba0bdae1f12e4cbbf3e5d58bb22316f-370x37-62ec765c09.svg"
+    },
+    {
+      "url": "https://cdn.sanity.io/images/0v9eq93x/production/be07bfd747c0dd4dc86f85a0db747078f081119c-281x37.svg?q=75&fit=clip&auto=format",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 5223,
+      "localPath": "images/cdn.sanity.io/be07bfd747c0dd4dc86f85a0db747078f081119c-281x37-3c024dcd3e.svg"
+    },
+    {
+      "url": "https://theartofdocumentary.com/fonts/FG-R.woff2",
+      "kind": "font",
+      "via": "network",
+      "status": "ok",
+      "bytes": 43818,
+      "localPath": "fonts/theartofdocumentary.com/FG-R-6142356b65.woff2"
+    },
+    {
+      "url": "https://theartofdocumentary.com/favicon.ico",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 15406,
+      "localPath": "images/theartofdocumentary.com/favicon-d8b58fb9cf.ico"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F98473f9a7ba937e5b5c7e140408e1272a6d0daef-1680x754.png%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 339847,
+      "localPath": "images/theartofdocumentary.com/image-1d49ebe895.bin"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f1.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 12429,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e6-1f1f1-45daee49ca.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ff.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 629,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e9-1f1ff-6d8900ef50.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f2.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 272,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e6-1f1f2-5d88df1236.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f7.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 2333,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e6-1f1f7-fdc4addaea.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1e9.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 4594,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e6-1f1e9-b8e9b5f659.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1e6.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 910,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1e6-bbd3c41abe.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f4.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 1761,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e6-1f1f4-65bdb6cacc.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1ec.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 942,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e6-1f1ec-f609c80e3b.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1eb.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 24130,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e6-1f1eb-c3f1dd4b0a.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1fc.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 794,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e6-1f1fc-910532c3d9.svg"
+    },
+    {
+      "url": "https://theartofdocumentary.com/fonts/FG-B.woff2",
+      "kind": "font",
+      "via": "network",
+      "status": "ok",
+      "bytes": 43528,
+      "localPath": "fonts/theartofdocumentary.com/FG-B-60d984a8fd.woff2"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f9.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 242,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e6-1f1f9-e0282bfbdb.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1fa.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 1669,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e6-1f1fa-80b5c72eb0.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1ff.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 740,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e6-1f1ff-ff2bafbcfd.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f8.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 478,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1f8-f47607df4d.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1fe.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 1921,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1fe-b5f5c60652.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ff.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 13637,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1ff-c46f8568f7.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e9.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 239,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1e9-57ec62129e.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e7.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 716,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1e7-df3b6bdf17.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ef.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 279,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1ef-021ac7e96f.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ea.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 269,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1ea-969dba93c4.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ed.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 316,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1ed-afafa83f00.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f9.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 6062,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1f9-1cb8c7afff.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f4.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 5913,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1f4-e9cec0f5ab.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e6.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 1210,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1e6-779894a493.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f7.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 682,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1f7-f69e603c0c.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f4.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 9060,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ee-1f1f4-f3ec71612d.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1fc.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 282,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1fc-63f9421df0.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f3.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 3112,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1f3-2ba6499591.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1eb.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 518,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1eb-6e0e3fdc45.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ec.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 268,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1ec-d117995919.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ee.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 1910,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1ee-8d1ef30c45.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ed.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 1576,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f0-1f1ed-e50501fdcf.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fb.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 1240,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1fb-32222b9bc2.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f2.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 500,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1f2-8e8874f710.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1fe.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 6994,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f0-1f1fe-70c5ae3c9a.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f6.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 948,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e7-1f1f6-9b8b28c46f.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1eb.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 494,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1eb-8265d0ac68.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f9-1f1e9.svg",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 272,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f9-1f1e9-31b51d085e.svg"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F012fb2fbc1eec95fad050f2f2b834290f7a38e72-4096x2304.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "network",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://cdn.sanity.io/images/0v9eq93x/production/8cdb9bc322b72d2d0c822f68df008afc70441efc-198x37.svg?q=75&fit=clip&auto=format",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 4293,
+      "localPath": "images/cdn.sanity.io/8cdb9bc322b72d2d0c822f68df008afc70441efc-198x37-0aa5582a79.svg"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fefe3e4aeaf931edc1d83caa765ecb763e3dd544a-5760x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "network",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F5f10f613d5aab4c4203d21f60045c9afc4349700-5760x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "network",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://cdn.sanity.io/images/0v9eq93x/production/d46d7f6adea5ef00cde939d6ba905dd210adcb5f-253x37.svg?q=75&fit=clip&auto=format",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 1616,
+      "localPath": "images/cdn.sanity.io/d46d7f6adea5ef00cde939d6ba905dd210adcb5f-253x37-f4a264fe7d.svg"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/static/css/d527236d3a98bfa2.css",
+      "kind": "stylesheet",
+      "via": "network",
+      "status": "ok",
+      "bytes": 14488,
+      "localPath": "css/theartofdocumentary.com/d527236d3a98bfa2-9fb58133b7.css"
+    },
+    {
+      "url": "https://cdn.sanity.io/images/0v9eq93x/production/3408feae389ea7d1b600f61317a2a14e29504e27-372x55.svg?q=75&fit=clip&auto=format",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 25009,
+      "localPath": "images/cdn.sanity.io/3408feae389ea7d1b600f61317a2a14e29504e27-372x55-5ddf3b7c75.svg"
+    },
+    {
+      "url": "https://cdn.sanity.io/images/0v9eq93x/production/6095157ab57caf1469cfc397b950a238a23b2e39-225x37.svg?q=75&fit=clip&auto=format",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 2532,
+      "localPath": "images/cdn.sanity.io/6095157ab57caf1469cfc397b950a238a23b2e39-225x37-4142b97ac9.svg"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F4bccba44e0d04b423b2b9c095a537aa7b0ad73c4-5760x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "network",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://cdn.sanity.io/images/0v9eq93x/production/84c60e8fdca7b811a311cf1d63346adac68f2b6a-393x80.svg?q=75&fit=clip&auto=format",
+      "kind": "image",
+      "via": "network",
+      "status": "ok",
+      "bytes": 43386,
+      "localPath": "images/cdn.sanity.io/84c60e8fdca7b811a311cf1d63346adac68f2b6a-393x80-714459377f.svg"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fe57cad95d56536ebc4da841268c5fb80baf632f2-5760x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "network",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/static/css/80edc26d2ad78456.css",
+      "kind": "stylesheet",
+      "via": "network",
+      "status": "ok",
+      "bytes": 1720,
+      "localPath": "css/theartofdocumentary.com/80edc26d2ad78456-a8e24dea2c.css"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/static/css/add76cc1426bbc05.css",
+      "kind": "stylesheet",
+      "via": "network",
+      "status": "ok",
+      "bytes": 3433,
+      "localPath": "css/theartofdocumentary.com/add76cc1426bbc05-3cec450e88.css"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 16279,
+      "localPath": "images/theartofdocumentary.com/image-0051eaa02b.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 48232,
+      "localPath": "images/theartofdocumentary.com/image-e2bba45001.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 158472,
+      "localPath": "images/theartofdocumentary.com/image-cf19973032.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 211663,
+      "localPath": "images/theartofdocumentary.com/image-4394ee4b2e.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 211663,
+      "localPath": "images/theartofdocumentary.com/image-f8b09a0943.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 215717,
+      "localPath": "images/theartofdocumentary.com/image-cc0929e5a9.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 10287,
+      "localPath": "images/theartofdocumentary.com/image-52b1568623.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 31725,
+      "localPath": "images/theartofdocumentary.com/image-da4b35cc47.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 80471,
+      "localPath": "images/theartofdocumentary.com/image-6f07bbf634.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 230825,
+      "localPath": "images/theartofdocumentary.com/image-437ef19cea.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 215717,
+      "localPath": "images/theartofdocumentary.com/image-ccdee9b976.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 215717,
+      "localPath": "images/theartofdocumentary.com/image-69a1a72c22.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 298976,
+      "localPath": "images/theartofdocumentary.com/image-41d54a382a.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 16837,
+      "localPath": "images/theartofdocumentary.com/image-b3a96c5c74.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 60087,
+      "localPath": "images/theartofdocumentary.com/image-2f09add9d6.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 135034,
+      "localPath": "images/theartofdocumentary.com/image-f7cb93f6a9.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 298976,
+      "localPath": "images/theartofdocumentary.com/image-a0955a1904.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 298976,
+      "localPath": "images/theartofdocumentary.com/image-18f2a7b1e3.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 10681,
+      "localPath": "images/theartofdocumentary.com/image-8b14bb2940.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 31910,
+      "localPath": "images/theartofdocumentary.com/image-705585e9aa.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 71316,
+      "localPath": "images/theartofdocumentary.com/image-eba09cf1c5.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 121647,
+      "localPath": "images/theartofdocumentary.com/image-eec6397c4d.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 180519,
+      "localPath": "images/theartofdocumentary.com/image-074560f7be.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 167605,
+      "localPath": "images/theartofdocumentary.com/image-7e33366481.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 282918,
+      "localPath": "images/theartofdocumentary.com/image-ae6d2da978.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 16118,
+      "localPath": "images/theartofdocumentary.com/image-d5b5f92832.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 49698,
+      "localPath": "images/theartofdocumentary.com/image-771c72f25f.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 115048,
+      "localPath": "images/theartofdocumentary.com/image-9bf65cbb1a.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 198227,
+      "localPath": "images/theartofdocumentary.com/image-32a1cfa052.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 282918,
+      "localPath": "images/theartofdocumentary.com/image-36020ef19e.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 189564,
+      "localPath": "images/theartofdocumentary.com/image-f7d7eda36f.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 11911,
+      "localPath": "images/theartofdocumentary.com/image-4ddb65b071.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 36272,
+      "localPath": "images/theartofdocumentary.com/image-a270d62ea3.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 84534,
+      "localPath": "images/theartofdocumentary.com/image-a60e1b6ec2.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 142240,
+      "localPath": "images/theartofdocumentary.com/image-12593cf6d1.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 205472,
+      "localPath": "images/theartofdocumentary.com/image-92da9d307d.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 189564,
+      "localPath": "images/theartofdocumentary.com/image-4914d0ce3c.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 189564,
+      "localPath": "images/theartofdocumentary.com/image-749d33a8ac.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 329514,
+      "localPath": "images/theartofdocumentary.com/image-9868ea3233.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 16344,
+      "localPath": "images/theartofdocumentary.com/image-de3f5478d8.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 47545,
+      "localPath": "images/theartofdocumentary.com/image-dc43fea295.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 101384,
+      "localPath": "images/theartofdocumentary.com/image-e0d5bb7b03.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 163391,
+      "localPath": "images/theartofdocumentary.com/image-a37aa2012a.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 231910,
+      "localPath": "images/theartofdocumentary.com/image-b40b1ba8ad.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f1.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 521,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1f1-0dab5c3b71.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f3.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 696,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1f3-c1979a670a.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f4.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 271,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1f4-b1442dcd8b.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1f2.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 1009,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f0-1f1f2-e9716c6a00.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1e9.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 720,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1e9-ab3a6c07e6.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1ec.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 372,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1ec-bcf59f942a.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f7.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 873,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1f7-76f79ff1be.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1ee.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 269,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1ee-84077d72c8.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f7.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 1495,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ed-1f1f7-0cd9b025ce.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fa.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 532,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1fa-00b047149c.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fc.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 704,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1fc-4b906bc7bc.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fe.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 7597,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1fe-817814f236.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1ff.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 393,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e8-1f1ff-b791a974cb.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1f0.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 306,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e9-1f1f0-a91153a0c4.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ef.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 511,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e9-1f1ef-157c31bf81.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1f2.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 4023,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e9-1f1f2-e870ffc703.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1f4.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 11369,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e9-1f1f4-172569f378.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1e8.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 1963,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ea-1f1e8-0a0fadf99e.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1ec.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 3081,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ea-1f1ec-2ed486ca66.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f8-1f1fb.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 3976,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f8-1f1fb-682f25c5a1.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f6.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 4105,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1f6-48822ea374.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1f7.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 3422,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ea-1f1f7-e8a2b8dd43.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1ea.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 270,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ea-1f1ea-9e8e0f2222.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1f9.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 1034,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ea-1f1f9-2c2d12d516.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1f4.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 503,
+      "localPath": "images/cdnjs.cloudflare.com/1f1eb-1f1f4-c9bd370b83.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1ef.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 6039,
+      "localPath": "images/cdnjs.cloudflare.com/1f1eb-1f1ef-3a1f69eb76.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1ee.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 356,
+      "localPath": "images/cdnjs.cloudflare.com/1f1eb-1f1ee-3999416344.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1f7.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 270,
+      "localPath": "images/cdnjs.cloudflare.com/1f1eb-1f1f7-37eaa456a4.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1eb.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 603,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1eb-5eec13f677.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f5-1f1eb.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 5224,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f5-1f1eb-5642bfc9cb.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1e6.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 271,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1e6-415756a35b.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f2.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 320,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1f2-42540d112a.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1ea.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 1918,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1ea-96fb20d89b.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ea.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 271,
+      "localPath": "images/cdnjs.cloudflare.com/1f1e9-1f1ea-3b82fc494c.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1ed.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 618,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1ed-c17df6dc70.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1ee.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 2461,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1ee-cc1a9c670c.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f7.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 747,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1f7-98960c5cd2.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f1.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 353,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1f1-4cd27c5f07.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1e9.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 1392,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1e9-f48863d94d.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f5.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 5625,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1f5-bae107cd6d.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1fa.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 7679,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1fa-d6d72b7670.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f9.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 9114,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1f9-c305f48c09.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f3.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 272,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1f3-f00498eed2.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1fc.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 500,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1fc-db5eefebdf.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1fe.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 634,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ec-1f1fe-c4ca9897df.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f9.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 4544,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ed-1f1f9-27d0c61112.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f3.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 722,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ed-1f1f3-751de7140a.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f0.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 5461,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ed-1f1f0-70a9fae273.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1fa.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 268,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ed-1f1fa-38a43944e4.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f8.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 459,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ee-1f1f8-ed59c5ca63.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f3.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 2301,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ee-1f1f3-49473021eb.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1e9.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 230,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ee-1f1e9-695cb46e2a.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f7.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 1084,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ee-1f1f7-a68df97cb4.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f6.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 1472,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ee-1f1f6-7b7ea11b2d.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1ea.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 269,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ee-1f1ea-7aeea37489.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f1.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 1186,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ee-1f1f1-bf6eb2cd80.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f9.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 270,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ee-1f1f9-e4511e7af5.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ef-1f1f2.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 707,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ef-1f1f2-6659b14a87.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ef-1f1f5.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 234,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ef-1f1f5-450218963d.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ef-1f1f4.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 570,
+      "localPath": "images/cdnjs.cloudflare.com/1f1ef-1f1f4-c543da430a.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ff.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 26578,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f0-1f1ff-08917e2b13.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ea.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 2615,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f0-1f1ea-cc5c018137.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ee.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 4766,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f0-1f1ee-e4a40b0243.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1fd-1f1f0.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 5075,
+      "localPath": "images/cdnjs.cloudflare.com/1f1fd-1f1f0-2ef8370a11.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1fc.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 393,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f0-1f1fc-cdb9546680.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ec.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 4981,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f0-1f1ec-7f6c338d83.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1e6.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 355,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f1-1f1e6-2ac8d010d5.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1fb.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 242,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f1-1f1fb-c80b59f4ce.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1e7.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 6185,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f1-1f1e7-adf0724f0d.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1f8.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 1171,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f1-1f1f8-478564c729.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1f7.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 759,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f1-1f1f7-76c3a19fa2.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1fe.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 988,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f1-1f1fe-ea82ed927e.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1ee.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 2412,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f1-1f1ee-efd1747684.svg"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1f9.svg",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 271,
+      "localPath": "images/cdnjs.cloudflare.com/1f1f1-1f1f9-71333da791.svg"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F658013b32d6b8aa179c0f8f0f213bb57e763e8a3-5760x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 204806,
+      "localPath": "images/theartofdocumentary.com/image-74b6ddc5d5.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb938f8433f79a63d2bca0520a343a776015cfd3e-5760x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "error",
+      "error": "download timed out after 10000ms"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F98473f9a7ba937e5b5c7e140408e1272a6d0daef-1680x754.png%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 339847,
+      "localPath": "images/theartofdocumentary.com/image-e5e513620d.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F658013b32d6b8aa179c0f8f0f213bb57e763e8a3-5760x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 49680,
+      "localPath": "images/theartofdocumentary.com/image-77033e27e8.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9981aed0ffc2f8b655673200a64c69387bcde883-1500x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 62582,
+      "localPath": "images/theartofdocumentary.com/image-94166433bd.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F2e3e1edb20bac82c024d6dd5bc8e2244f583c996-1500x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 43535,
+      "localPath": "images/theartofdocumentary.com/image-1a38882aea.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fe77e19f9011c0292a391f5d4e4c80d2952d9b7a4-1500x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 78525,
+      "localPath": "images/theartofdocumentary.com/image-433619ca83.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F8c98cb1aa76c7e4d2ea0f1383f7e922aa0cd36f7-1500x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 39503,
+      "localPath": "images/theartofdocumentary.com/image-773fd01854.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F731b27f41eed8ba4cc0592dabbc1f114bdb0731b-1500x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 61045,
+      "localPath": "images/theartofdocumentary.com/image-ad80fb75f7.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F88926b953c9c1ee8ff3f2db3be28ab0e475ec085-1500x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 53078,
+      "localPath": "images/theartofdocumentary.com/image-c7c996d405.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fba95c0ac7b1f6839f366399710c62ab671a08656-1500x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 58903,
+      "localPath": "images/theartofdocumentary.com/image-1ddc1749f5.bin"
+    },
+    {
+      "url": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F29b70da6c7bbfd93aaf366376d2de33bf8f40a25-1920x1080.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+      "kind": "image",
+      "via": "recon",
+      "status": "ok",
+      "bytes": 23989,
+      "localPath": "images/theartofdocumentary.com/image-d9196885d8.bin"
+    }
+  ]
+}

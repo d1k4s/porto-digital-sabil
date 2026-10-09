@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "RECON/rendered-dom.html",
+  "entry": "RECON/rendered-dom.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "createdAt": "2026-10-09T07:32:17.025Z",
+  "updatedAt": "2026-10-09T07:32:17.025Z",
+  "metadata": {
+    "inferred": true,
+    "reconciled": true
+  }
+}

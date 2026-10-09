@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "RECON/grid-view-main.html",
+  "entry": "RECON/grid-view-main.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "createdAt": "2026-10-09T07:37:27.548Z",
+  "updatedAt": "2026-10-09T07:37:27.548Z",
+  "metadata": {
+    "inferred": true,
+    "reconciled": true
+  }
+}

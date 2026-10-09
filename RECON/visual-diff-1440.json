@@ -1,0 +1,26 @@
+{
+  "original": {
+    "width": 1440,
+    "height": 7432
+  },
+  "clone": {
+    "width": 1440,
+    "height": 9373
+  },
+  "comparedCanvas": {
+    "width": 1440,
+    "height": 9373
+  },
+  "threshold": 0.08,
+  "changedPixels": 3054178,
+  "totalPixels": 13497120,
+  "diffPixelRatio": 0.22628368125940942,
+  "meanAbsDiff": 0.14245716580758702,
+  "rmse": 0.30429098340428956,
+  "visualScore": 1,
+  "files": {
+    "original": "C:\\Users\\Hp\\AppData\\Roaming\\Open Design\\namespaces\\release-stable-win\\data\\projects\\80f2fec3-a712-4dfd-a309-929a51acc3ed\\RECON\\screenshots\\original-1440.png",
+    "clone": "C:\\Users\\Hp\\AppData\\Roaming\\Open Design\\namespaces\\release-stable-win\\data\\projects\\80f2fec3-a712-4dfd-a309-929a51acc3ed\\RECON\\screenshots\\clone-1440.png",
+    "diff": "C:\\Users\\Hp\\AppData\\Roaming\\Open Design\\namespaces\\release-stable-win\\data\\projects\\80f2fec3-a712-4dfd-a309-929a51acc3ed\\RECON\\screenshots\\visual-diff-1440.png"
+  }
+}

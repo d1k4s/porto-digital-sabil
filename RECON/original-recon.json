@@ -1,0 +1,3857 @@
+{
+  "label": "original",
+  "url": "https://theartofdocumentary.com/courses",
+  "capturedAt": "2026-10-09T07:19:38.629Z",
+  "console": {
+    "errors": [],
+    "warnings": [
+      {
+        "type": "warning",
+        "text": "You have configured Sanity client to use a token, but also provided `withCredentials: true`. This is no longer supported - only token will be used - remove `withCredentials: true`.",
+        "viewport": 1440
+      },
+      {
+        "type": "warning",
+        "text": "GSAP target null not found. https://gsap.com",
+        "viewport": 1440
+      },
+      {
+        "type": "warning",
+        "text": "You have configured Sanity client to use a token, but also provided `withCredentials: true`. This is no longer supported - only token will be used - remove `withCredentials: true`.",
+        "viewport": 768
+      },
+      {
+        "type": "warning",
+        "text": "GSAP target null not found. https://gsap.com",
+        "viewport": 768
+      },
+      {
+        "type": "warning",
+        "text": "You have configured Sanity client to use a token, but also provided `withCredentials: true`. This is no longer supported - only token will be used - remove `withCredentials: true`.",
+        "viewport": 390
+      },
+      {
+        "type": "warning",
+        "text": "GSAP target null not found. https://gsap.com",
+        "viewport": 390
+      }
+    ],
+    "pageErrors": []
+  },
+  "navigation": [
+    {
+      "viewport": 1440,
+      "recovered": false,
+      "url": "https://theartofdocumentary.com/courses",
+      "readyState": "interactive"
+    },
+    {
+      "viewport": 768,
+      "recovered": false,
+      "url": "https://theartofdocumentary.com/courses",
+      "readyState": "complete"
+    },
+    {
+      "viewport": 390,
+      "recovered": false,
+      "url": "https://theartofdocumentary.com/courses",
+      "readyState": "interactive"
+    }
+  ],
+  "captures": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "screenshot": "screenshots\\original-1440.png",
+      "signals": {
+        "href": "https://theartofdocumentary.com/courses",
+        "title": "Courses | The Art of Documentary",
+        "lang": "en",
+        "bodyTextChars": 6512,
+        "scrollHeight": 7432,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "h1": [
+          "Courses"
+        ],
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Get 20% off when doors open."
+          },
+          {
+            "tag": "h1",
+            "text": "Courses"
+          },
+          {
+            "tag": "h2",
+            "text": "The AOD Courses"
+          },
+          {
+            "tag": "h2",
+            "text": "Documentary Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Advanced Documentary"
+          },
+          {
+            "tag": "h2",
+            "text": "Create & Earn"
+          },
+          {
+            "tag": "h2",
+            "text": "Perfect Cut"
+          },
+          {
+            "tag": "h2",
+            "text": "The Cinematic Eye"
+          },
+          {
+            "tag": "h2",
+            "text": "CinePath Pro"
+          },
+          {
+            "tag": "h2",
+            "text": "Producing Foundations"
+          }
+        ],
+        "metaDescription": "",
+        "counts": {
+          "links": 51,
+          "images": 241,
+          "video": 0,
+          "canvas": 0,
+          "sections": 4,
+          "forms": 1,
+          "buttons": 17,
+          "inputs": 6,
+          "interactive": 293,
+          "scripts": 9,
+          "stylesheets": 2
+        },
+        "frameworks": {
+          "react": true,
+          "next": true,
+          "vue": false,
+          "nuxt": false,
+          "svelte": false,
+          "astro": false,
+          "three": false,
+          "gsap": false,
+          "lenis": false
+        },
+        "scripts": [
+          "https://theartofdocumentary.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://theartofdocumentary.com/_next/static/chunks/webpack-da74dde223d30599.js",
+          "https://theartofdocumentary.com/_next/static/chunks/framework-840cff9d6bb95703.js",
+          "https://theartofdocumentary.com/_next/static/chunks/main-2f02939e98a47ec1.js",
+          "https://theartofdocumentary.com/_next/static/chunks/pages/_app-699dc76eb830e5b2.js",
+          "https://theartofdocumentary.com/_next/static/chunks/pages/courses-740125f9aa1b2c06.js",
+          "https://theartofdocumentary.com/_next/static/PgPezkoK7SZqUdJMdpkpU/_buildManifest.js",
+          "https://theartofdocumentary.com/_next/static/PgPezkoK7SZqUdJMdpkpU/_ssgManifest.js",
+          "https://www.googletagmanager.com/gtag/js?id=G-F1DG8YBJFW"
+        ],
+        "stylesheets": [
+          "https://theartofdocumentary.com/_next/static/css/b3140100e0a39120.css",
+          "https://theartofdocumentary.com/_next/static/css/cf5a227fa3aecc67.css"
+        ],
+        "sections": [
+          {
+            "tag": "nav",
+            "id": "nav",
+            "className": "nav_nav__Eu8Uu global_padding__wOgxT",
+            "text": "MenuJOIN NOWPagesHomeCoursesCertificationFundingCompetitionEnterpriseAboutFAQContactSocialsYouTube[]Instagram[]CoursesDocumentary FoundationsAdvanced DocumentaryCreate & EarnThe Perfect CutThe Cinematic EyeCinePath ProNewProducing Foundatio",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 81
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "main",
+            "id": "",
+            "className": "",
+            "text": "CoursesThe AOD CoursesEditorialGridThe most comprehensive online filmmaking academy.Course 01Documentary FoundationsOverviewA step-by-step guide to finishing a film. From finding a story to getting into film festivals.What's Included60+ Vid",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 7432
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "header",
+            "id": "",
+            "className": "courses_header__nn113 global_padding__wOgxT",
+            "text": "CoursesThe AOD CoursesEditorialGridThe most comprehensive online filmmaking academy.",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 648
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "footer",
+            "id": "",
+            "className": "footer_footer__3kcQj global_padding__wOgxT",
+            "text": "Join the AOD community nowJOIN OUR EMAIL LISTPagesHomeCoursesCertificationFundingCompetitionEnterpriseAboutFAQContactCoursesDocumentary FoundationsAdvanced DocumentaryCreate & EarnThe Perfect CutThe Cinematic EyeCinePath ProProducing Founda",
+            "rect": {
+              "x": 0,
+              "y": 6948,
+              "width": 1440,
+              "height": 484
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          }
+        ],
+        "cssVariables": [
+          [
+            "--gfs",
+            "14.4"
+          ],
+          [
+            "--dw",
+            "1440"
+          ]
+        ],
+        "rootVariables": [
+          [
+            "--gfs",
+            "14.4"
+          ],
+          [
+            "--dw",
+            "1440"
+          ]
+        ],
+        "palette": {
+          "body": {
+            "backgroundColor": "rgb(18, 18, 18)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "header": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "nav": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "main": {
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "footer": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "buttons": [
+            {
+              "text": "Manage",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.62)",
+              "borderColor": "rgba(0, 0, 0, 0.62)",
+              "fontFamily": "\"Founders Grotesk Mono\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Accept",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Menu",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Login",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Close",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Subscribe",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Reset form",
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Editorial",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk Mono\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Grid",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(179, 179, 179)",
+              "borderColor": "rgb(179, 179, 179)",
+              "fontFamily": "\"Founders Grotesk Mono\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Explore",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            }
+          ]
+        },
+        "motion": {
+          "htmlScrollBehavior": "auto",
+          "scrollSnapRules": 0,
+          "smoothScrollRules": 3,
+          "stickyOrFixedCount": 15
+        },
+        "fonts": [
+          "Founders Grotesk",
+          "Founders Grotesk",
+          "Founders Grotesk Mono"
+        ],
+        "fontFaces": [
+          {
+            "family": "Founders Grotesk",
+            "weight": "400",
+            "style": "normal",
+            "srcUrls": [
+              "/fonts/FG-R.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk\"; src: url(\"/fonts/FG-R.woff2\") format(\"woff2\"); font-weight: 400; font-style: normal; font-display: swap; }",
+            "sheetHref": "https://theartofdocumentary.com/_next/static/css/b3140100e0a39120.css"
+          },
+          {
+            "family": "Founders Grotesk",
+            "weight": "700",
+            "style": "normal",
+            "srcUrls": [
+              "/fonts/FG-B.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk\"; src: url(\"/fonts/FG-B.woff2\") format(\"woff2\"); font-weight: 700; font-style: normal; font-display: swap; }",
+            "sheetHref": "https://theartofdocumentary.com/_next/static/css/b3140100e0a39120.css"
+          },
+          {
+            "family": "Founders Grotesk Mono",
+            "weight": "",
+            "style": "normal",
+            "srcUrls": [
+              "/fonts/FGM-R.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk Mono\"; src: url(\"/fonts/FGM-R.woff2\") format(\"woff2\"); font-style: normal; font-display: swap; }",
+            "sheetHref": "https://theartofdocumentary.com/_next/static/css/b3140100e0a39120.css"
+          }
+        ],
+        "resources": {
+          "images": [
+            "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F658013b32d6b8aa179c0f8f0f213bb57e763e8a3-5760x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80",
+            "https://cdn.sanity.io/images/0v9eq93x/production/be07bfd747c0dd4dc86f85a0db747078f081119c-281x37.svg?q=75&fit=clip&auto=format",
+            "https://cdn.sanity.io/images/0v9eq93x/production/29d23aa37ba0bdae1f12e4cbbf3e5d58bb22316f-370x37.svg?q=75&fit=clip&auto=format",
+            "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb938f8433f79a63d2bca0520a343a776015cfd3e-5760x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f1.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1e9.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1ec.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f7.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1fc.svg",
+            "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F98473f9a7ba937e5b5c7e140408e1272a6d0daef-1680x754.png%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80",
+            "https://cdn.sanity.io/images/0v9eq93x/production/8cdb9bc322b72d2d0c822f68df008afc70441efc-198x37.svg?q=75&fit=clip&auto=format",
+            "https://cdn.sanity.io/images/0v9eq93x/production/d46d7f6adea5ef00cde939d6ba905dd210adcb5f-253x37.svg?q=75&fit=clip&auto=format",
+            "https://cdn.sanity.io/images/0v9eq93x/production/6095157ab57caf1469cfc397b950a238a23b2e39-225x37.svg?q=75&fit=clip&auto=format",
+            "https://cdn.sanity.io/images/0v9eq93x/production/3408feae389ea7d1b600f61317a2a14e29504e27-372x55.svg?q=75&fit=clip&auto=format",
+            "https://cdn.sanity.io/images/0v9eq93x/production/84c60e8fdca7b811a311cf1d63346adac68f2b6a-393x80.svg?q=75&fit=clip&auto=format"
+          ],
+          "fonts": [
+            "https://theartofdocumentary.com/fonts/FG-R.woff2",
+            "https://theartofdocumentary.com/fonts/FGM-R.woff2",
+            "https://theartofdocumentary.com/fonts/FG-B.woff2"
+          ],
+          "media": []
+        },
+        "images": [
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 330,
+            "height": 460
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 330,
+            "height": 460
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 330,
+            "height": 460
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 330,
+            "height": 460
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 330,
+            "height": 460
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 330,
+            "height": 460
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 330,
+            "height": 460
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1fa.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f8.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ed.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ef.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ed.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f9-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fa.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1f0.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ef.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1e8.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f8-1f1fb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1ef.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f5-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1ed.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f5.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1fa.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f0.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1fa.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f8.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ef-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ef-1f1f5.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ef-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1fd-1f1f0.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1fb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1e7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1f8.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 16
+          }
+        ],
+        "canvases": []
+      }
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "screenshot": "screenshots\\original-768.png",
+      "signals": {
+        "href": "https://theartofdocumentary.com/courses",
+        "title": "Courses | The Art of Documentary",
+        "lang": "en",
+        "bodyTextChars": 6470,
+        "scrollHeight": 7206,
+        "viewport": {
+          "width": 768,
+          "height": 900
+        },
+        "h1": [
+          "Courses"
+        ],
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Get 20% off when doors open."
+          },
+          {
+            "tag": "h1",
+            "text": "Courses"
+          },
+          {
+            "tag": "h2",
+            "text": "The AOD Courses"
+          },
+          {
+            "tag": "h2",
+            "text": "Documentary Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Advanced Documentary"
+          },
+          {
+            "tag": "h2",
+            "text": "Create & Earn"
+          },
+          {
+            "tag": "h2",
+            "text": "Perfect Cut"
+          },
+          {
+            "tag": "h2",
+            "text": "The Cinematic Eye"
+          },
+          {
+            "tag": "h2",
+            "text": "CinePath Pro"
+          },
+          {
+            "tag": "h2",
+            "text": "Producing Foundations"
+          }
+        ],
+        "metaDescription": "",
+        "counts": {
+          "links": 51,
+          "images": 241,
+          "video": 0,
+          "canvas": 0,
+          "sections": 4,
+          "forms": 1,
+          "buttons": 17,
+          "inputs": 6,
+          "interactive": 293,
+          "scripts": 9,
+          "stylesheets": 2
+        },
+        "frameworks": {
+          "react": true,
+          "next": true,
+          "vue": false,
+          "nuxt": false,
+          "svelte": false,
+          "astro": false,
+          "three": false,
+          "gsap": false,
+          "lenis": false
+        },
+        "scripts": [
+          "https://theartofdocumentary.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://theartofdocumentary.com/_next/static/chunks/webpack-da74dde223d30599.js",
+          "https://theartofdocumentary.com/_next/static/chunks/framework-840cff9d6bb95703.js",
+          "https://theartofdocumentary.com/_next/static/chunks/main-2f02939e98a47ec1.js",
+          "https://theartofdocumentary.com/_next/static/chunks/pages/_app-699dc76eb830e5b2.js",
+          "https://theartofdocumentary.com/_next/static/chunks/pages/courses-740125f9aa1b2c06.js",
+          "https://theartofdocumentary.com/_next/static/PgPezkoK7SZqUdJMdpkpU/_buildManifest.js",
+          "https://theartofdocumentary.com/_next/static/PgPezkoK7SZqUdJMdpkpU/_ssgManifest.js",
+          "https://www.googletagmanager.com/gtag/js?id=G-F1DG8YBJFW"
+        ],
+        "stylesheets": [
+          "https://theartofdocumentary.com/_next/static/css/b3140100e0a39120.css",
+          "https://theartofdocumentary.com/_next/static/css/cf5a227fa3aecc67.css"
+        ],
+        "sections": [
+          {
+            "tag": "nav",
+            "id": "nav",
+            "className": "nav_nav__Eu8Uu global_padding__wOgxT",
+            "text": "MenuJOIN NOWPagesHomeCoursesCertificationFundingCompetitionEnterpriseAboutFAQContactSocialsYouTube[]Instagram[]CoursesDocumentary FoundationsAdvanced DocumentaryCreate & EarnThe Perfect CutThe Cinematic EyeCinePath ProNewProducing Foundatio",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 768,
+              "height": 43
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "main",
+            "id": "",
+            "className": "",
+            "text": "CoursesThe AOD CoursesEditorialGridThe most comprehensive online filmmaking academy.Course 01Documentary FoundationsOverviewA step-by-step guide to finishing a film. From finding a story to getting into film festivals.What's Included60+ Vid",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 768,
+              "height": 7206
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "header",
+            "id": "",
+            "className": "courses_header__nn113 global_padding__wOgxT",
+            "text": "CoursesThe AOD CoursesEditorialGridThe most comprehensive online filmmaking academy.",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 768,
+              "height": 648
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "footer",
+            "id": "",
+            "className": "footer_footer__3kcQj global_padding__wOgxT",
+            "text": "Join the AOD community nowJOIN OUR EMAIL LISTPagesHomeCoursesCertificationFundingCompetitionEnterpriseAboutFAQContactCoursesDocumentary FoundationsAdvanced DocumentaryCreate & EarnThe Perfect CutThe Cinematic EyeCinePath ProProducing Founda",
+            "rect": {
+              "x": 0,
+              "y": 6948,
+              "width": 768,
+              "height": 258
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          }
+        ],
+        "cssVariables": [
+          [
+            "--gfs",
+            "14.4"
+          ],
+          [
+            "--dw",
+            "1440"
+          ]
+        ],
+        "rootVariables": [
+          [
+            "--gfs",
+            "14.4"
+          ],
+          [
+            "--dw",
+            "1440"
+          ]
+        ],
+        "palette": {
+          "body": {
+            "backgroundColor": "rgb(18, 18, 18)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "header": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "nav": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "main": {
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "footer": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "buttons": [
+            {
+              "text": "Manage",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.62)",
+              "borderColor": "rgba(0, 0, 0, 0.62)",
+              "fontFamily": "\"Founders Grotesk Mono\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Accept",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Menu",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Login",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Close",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Subscribe",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Reset form",
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Editorial",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk Mono\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Grid",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(179, 179, 179)",
+              "borderColor": "rgb(179, 179, 179)",
+              "fontFamily": "\"Founders Grotesk Mono\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Explore",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            }
+          ]
+        },
+        "motion": {
+          "htmlScrollBehavior": "auto",
+          "scrollSnapRules": 0,
+          "smoothScrollRules": 3,
+          "stickyOrFixedCount": 13
+        },
+        "fonts": [
+          "Founders Grotesk",
+          "Founders Grotesk",
+          "Founders Grotesk Mono"
+        ],
+        "fontFaces": [
+          {
+            "family": "Founders Grotesk",
+            "weight": "400",
+            "style": "normal",
+            "srcUrls": [
+              "/fonts/FG-R.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk\"; src: url(\"/fonts/FG-R.woff2\") format(\"woff2\"); font-weight: 400; font-style: normal; font-display: swap; }",
+            "sheetHref": "https://theartofdocumentary.com/_next/static/css/b3140100e0a39120.css"
+          },
+          {
+            "family": "Founders Grotesk",
+            "weight": "700",
+            "style": "normal",
+            "srcUrls": [
+              "/fonts/FG-B.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk\"; src: url(\"/fonts/FG-B.woff2\") format(\"woff2\"); font-weight: 700; font-style: normal; font-display: swap; }",
+            "sheetHref": "https://theartofdocumentary.com/_next/static/css/b3140100e0a39120.css"
+          },
+          {
+            "family": "Founders Grotesk Mono",
+            "weight": "",
+            "style": "normal",
+            "srcUrls": [
+              "/fonts/FGM-R.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk Mono\"; src: url(\"/fonts/FGM-R.woff2\") format(\"woff2\"); font-style: normal; font-display: swap; }",
+            "sheetHref": "https://theartofdocumentary.com/_next/static/css/b3140100e0a39120.css"
+          }
+        ],
+        "resources": {
+          "images": [
+            "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F658013b32d6b8aa179c0f8f0f213bb57e763e8a3-5760x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80",
+            "https://cdn.sanity.io/images/0v9eq93x/production/be07bfd747c0dd4dc86f85a0db747078f081119c-281x37.svg?q=75&fit=clip&auto=format",
+            "https://cdn.sanity.io/images/0v9eq93x/production/29d23aa37ba0bdae1f12e4cbbf3e5d58bb22316f-370x37.svg?q=75&fit=clip&auto=format",
+            "https://cdn.sanity.io/images/0v9eq93x/production/8cdb9bc322b72d2d0c822f68df008afc70441efc-198x37.svg?q=75&fit=clip&auto=format",
+            "https://theartofdocumentary.com/favicon.ico",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1e6.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1eb.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f1.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ff.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1e9.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f4.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1ec.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f7.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f2.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1fc.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1fa.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f9.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1ff.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f8.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ed.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e9.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e7.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1fe.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ea.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ff.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ef.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f9.svg",
+            "https://cdn.sanity.io/images/0v9eq93x/production/d46d7f6adea5ef00cde939d6ba905dd210adcb5f-253x37.svg?q=75&fit=clip&auto=format",
+            "https://cdn.sanity.io/images/0v9eq93x/production/6095157ab57caf1469cfc397b950a238a23b2e39-225x37.svg?q=75&fit=clip&auto=format",
+            "https://cdn.sanity.io/images/0v9eq93x/production/3408feae389ea7d1b600f61317a2a14e29504e27-372x55.svg?q=75&fit=clip&auto=format",
+            "https://cdn.sanity.io/images/0v9eq93x/production/84c60e8fdca7b811a311cf1d63346adac68f2b6a-393x80.svg?q=75&fit=clip&auto=format"
+          ],
+          "fonts": [
+            "https://theartofdocumentary.com/fonts/FG-R.woff2",
+            "https://theartofdocumentary.com/fonts/FGM-R.woff2"
+          ],
+          "media": []
+        },
+        "images": [
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 176,
+            "height": 245
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 176,
+            "height": 245
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 176,
+            "height": 245
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 176,
+            "height": 245
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 176,
+            "height": 245
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 176,
+            "height": 245
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 176,
+            "height": 245
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1fa.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f8.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ed.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ef.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ed.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f9-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fa.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1f0.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ef.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1e8.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f8-1f1fb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1ef.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f5-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1ed.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f5.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1fa.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f0.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1fa.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f8.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ef-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ef-1f1f5.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ef-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1fd-1f1f0.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1fb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1e7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1f8.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 9
+          }
+        ],
+        "canvases": []
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "screenshot": "screenshots\\original-390.png",
+      "signals": {
+        "href": "https://theartofdocumentary.com/courses",
+        "title": "Courses | The Art of Documentary",
+        "lang": "en",
+        "bodyTextChars": 6391,
+        "scrollHeight": 8021,
+        "viewport": {
+          "width": 390,
+          "height": 900
+        },
+        "h1": [
+          "Courses"
+        ],
+        "headings": [
+          {
+            "tag": "h2",
+            "text": "Get 20% off when doors open."
+          },
+          {
+            "tag": "h1",
+            "text": "Courses"
+          },
+          {
+            "tag": "h2",
+            "text": "The AOD Courses"
+          },
+          {
+            "tag": "h2",
+            "text": "Documentary Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Advanced Documentary"
+          },
+          {
+            "tag": "h2",
+            "text": "Create & Earn"
+          },
+          {
+            "tag": "h2",
+            "text": "Perfect Cut"
+          },
+          {
+            "tag": "h2",
+            "text": "The Cinematic Eye"
+          },
+          {
+            "tag": "h2",
+            "text": "CinePath Pro"
+          },
+          {
+            "tag": "h2",
+            "text": "Producing Foundations"
+          }
+        ],
+        "metaDescription": "",
+        "counts": {
+          "links": 51,
+          "images": 241,
+          "video": 0,
+          "canvas": 0,
+          "sections": 4,
+          "forms": 1,
+          "buttons": 17,
+          "inputs": 6,
+          "interactive": 293,
+          "scripts": 9,
+          "stylesheets": 2
+        },
+        "frameworks": {
+          "react": true,
+          "next": true,
+          "vue": false,
+          "nuxt": false,
+          "svelte": false,
+          "astro": false,
+          "three": false,
+          "gsap": false,
+          "lenis": false
+        },
+        "scripts": [
+          "https://theartofdocumentary.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+          "https://theartofdocumentary.com/_next/static/chunks/webpack-da74dde223d30599.js",
+          "https://theartofdocumentary.com/_next/static/chunks/framework-840cff9d6bb95703.js",
+          "https://theartofdocumentary.com/_next/static/chunks/main-2f02939e98a47ec1.js",
+          "https://theartofdocumentary.com/_next/static/chunks/pages/_app-699dc76eb830e5b2.js",
+          "https://theartofdocumentary.com/_next/static/chunks/pages/courses-740125f9aa1b2c06.js",
+          "https://theartofdocumentary.com/_next/static/PgPezkoK7SZqUdJMdpkpU/_buildManifest.js",
+          "https://theartofdocumentary.com/_next/static/PgPezkoK7SZqUdJMdpkpU/_ssgManifest.js",
+          "https://www.googletagmanager.com/gtag/js?id=G-F1DG8YBJFW"
+        ],
+        "stylesheets": [
+          "https://theartofdocumentary.com/_next/static/css/b3140100e0a39120.css",
+          "https://theartofdocumentary.com/_next/static/css/cf5a227fa3aecc67.css"
+        ],
+        "sections": [
+          {
+            "tag": "nav",
+            "id": "nav",
+            "className": "nav_nav__Eu8Uu global_padding__wOgxT",
+            "text": "MenuJOIN NOWPagesHomeCoursesCertificationFundingCompetitionEnterpriseAboutFAQContactSocialsYouTube[]Instagram[]CoursesDocumentary FoundationsAdvanced DocumentaryCreate & EarnThe Perfect CutThe Cinematic EyeCinePath ProNewProducing Foundatio",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 76
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "main",
+            "id": "",
+            "className": "",
+            "text": "CoursesThe AOD CoursesEditorialGridThe most comprehensive online filmmaking academy.Course 01Documentary FoundationsOverviewA step-by-step guide to finishing a film. From finding a story to getting into film festivals.What's Included60+ Vid",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 8021
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "header",
+            "id": "",
+            "className": "courses_header__nn113 global_padding__wOgxT",
+            "text": "CoursesThe AOD CoursesEditorialGridThe most comprehensive online filmmaking academy.",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 576
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "footer",
+            "id": "",
+            "className": "footer_footer__3kcQj global_padding__wOgxT",
+            "text": "Join the AOD community nowJOIN OUR EMAIL LISTPagesHomeCoursesCertificationFundingCompetitionEnterpriseAboutFAQContactCoursesDocumentary FoundationsAdvanced DocumentaryCreate & EarnThe Perfect CutThe Cinematic EyeCinePath ProProducing Founda",
+            "rect": {
+              "x": 0,
+              "y": 7001,
+              "width": 390,
+              "height": 1020
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          }
+        ],
+        "cssVariables": [
+          [
+            "--gfs",
+            "14.4"
+          ],
+          [
+            "--dw",
+            "1440"
+          ]
+        ],
+        "rootVariables": [
+          [
+            "--gfs",
+            "3.75"
+          ],
+          [
+            "--dw",
+            "375"
+          ]
+        ],
+        "palette": {
+          "body": {
+            "backgroundColor": "rgb(18, 18, 18)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "header": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "nav": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "main": {
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "footer": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "buttons": [
+            {
+              "text": "Manage",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.62)",
+              "borderColor": "rgba(0, 0, 0, 0.62)",
+              "fontFamily": "\"Founders Grotesk Mono\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Accept",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Menu",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Login",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Close",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Subscribe",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Reset form",
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Editorial",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk Mono\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Grid",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(179, 179, 179)",
+              "borderColor": "rgb(179, 179, 179)",
+              "fontFamily": "\"Founders Grotesk Mono\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Explore",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            }
+          ]
+        },
+        "motion": {
+          "htmlScrollBehavior": "auto",
+          "scrollSnapRules": 0,
+          "smoothScrollRules": 3,
+          "stickyOrFixedCount": 14
+        },
+        "fonts": [
+          "Founders Grotesk",
+          "Founders Grotesk",
+          "Founders Grotesk Mono"
+        ],
+        "fontFaces": [
+          {
+            "family": "Founders Grotesk",
+            "weight": "400",
+            "style": "normal",
+            "srcUrls": [
+              "/fonts/FG-R.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk\"; src: url(\"/fonts/FG-R.woff2\") format(\"woff2\"); font-weight: 400; font-style: normal; font-display: swap; }",
+            "sheetHref": "https://theartofdocumentary.com/_next/static/css/b3140100e0a39120.css"
+          },
+          {
+            "family": "Founders Grotesk",
+            "weight": "700",
+            "style": "normal",
+            "srcUrls": [
+              "/fonts/FG-B.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk\"; src: url(\"/fonts/FG-B.woff2\") format(\"woff2\"); font-weight: 700; font-style: normal; font-display: swap; }",
+            "sheetHref": "https://theartofdocumentary.com/_next/static/css/b3140100e0a39120.css"
+          },
+          {
+            "family": "Founders Grotesk Mono",
+            "weight": "",
+            "style": "normal",
+            "srcUrls": [
+              "/fonts/FGM-R.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk Mono\"; src: url(\"/fonts/FGM-R.woff2\") format(\"woff2\"); font-style: normal; font-display: swap; }",
+            "sheetHref": "https://theartofdocumentary.com/_next/static/css/b3140100e0a39120.css"
+          }
+        ],
+        "resources": {
+          "images": [
+            "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9981aed0ffc2f8b655673200a64c69387bcde883-1500x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+            "https://cdn.sanity.io/images/0v9eq93x/production/be07bfd747c0dd4dc86f85a0db747078f081119c-281x37.svg?q=75&fit=clip&auto=format",
+            "https://cdn.sanity.io/images/0v9eq93x/production/29d23aa37ba0bdae1f12e4cbbf3e5d58bb22316f-370x37.svg?q=75&fit=clip&auto=format",
+            "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F2e3e1edb20bac82c024d6dd5bc8e2244f583c996-1500x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+            "https://cdn.sanity.io/images/0v9eq93x/production/8cdb9bc322b72d2d0c822f68df008afc70441efc-198x37.svg?q=75&fit=clip&auto=format",
+            "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fe77e19f9011c0292a391f5d4e4c80d2952d9b7a4-1500x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+            "https://cdn.sanity.io/images/0v9eq93x/production/d46d7f6adea5ef00cde939d6ba905dd210adcb5f-253x37.svg?q=75&fit=clip&auto=format",
+            "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F8c98cb1aa76c7e4d2ea0f1383f7e922aa0cd36f7-1500x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+            "https://cdn.sanity.io/images/0v9eq93x/production/6095157ab57caf1469cfc397b950a238a23b2e39-225x37.svg?q=75&fit=clip&auto=format",
+            "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F731b27f41eed8ba4cc0592dabbc1f114bdb0731b-1500x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+            "https://cdn.sanity.io/images/0v9eq93x/production/3408feae389ea7d1b600f61317a2a14e29504e27-372x55.svg?q=75&fit=clip&auto=format",
+            "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F88926b953c9c1ee8ff3f2db3be28ab0e475ec085-1500x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+            "https://cdn.sanity.io/images/0v9eq93x/production/84c60e8fdca7b811a311cf1d63346adac68f2b6a-393x80.svg?q=75&fit=clip&auto=format",
+            "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fba95c0ac7b1f6839f366399710c62ab671a08656-1500x3240.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1e6.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1eb.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f1.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ff.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1e9.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f4.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1ec.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f7.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f2.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1fc.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1fa.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f9.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1ff.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f8.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ed.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e9.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e7.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1fe.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ea.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ff.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ef.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f9.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f4.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e6.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f7.svg",
+            "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f4.svg",
+            "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F29b70da6c7bbfd93aaf366376d2de33bf8f40a25-1920x1080.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80"
+          ],
+          "fonts": [
+            "https://theartofdocumentary.com/fonts/FG-R.woff2",
+            "https://theartofdocumentary.com/fonts/FGM-R.woff2",
+            "https://theartofdocumentary.com/fonts/FG-B.woff2"
+          ],
+          "media": []
+        },
+        "images": [
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fc6610c4b5f450b96dee446fa48b5744acfc2af94-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Ffdb1ba4eab241a0c1a91618438dcaaa5a9b92a1d-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F72f56a74796f726fee4ab828a7af4067e6bb86af-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F9b2c4a382cfc458f05b6b5bd48f99c255f7ae893-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fb8f1ba00148bafdb5b682ef65db0557033fb0b99-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2Fd94ef1928fd89ca2eb55dba9cd9275c4ee6d1372-1320x1840.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "https://theartofdocumentary.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80",
+            "srcset": "/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=240&q=80 240w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=480&q=80 480w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=768&q=80 768w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1024&q=80 1024w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1280&q=80 1280w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=1920&q=80 1920w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=3072&q=80 3072w, /_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F0v9eq93x%2Fproduction%2F30a171feb25a43fc64ed48a6df55e519811cc1f7-1760x2452.jpg%3Fq%3D75%26fit%3Dclip%26auto%3Dformat&w=4480&q=80 4480w",
+            "alt": "",
+            "width": 1760,
+            "height": 2452
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1fa.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f8.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ed.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ef.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ed.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 150,
+            "height": 150
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e7-1f1f6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f9-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fa.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e8-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1f0.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ef.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1e8.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f8-1f1fb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ea-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1ef.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1eb-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f5-1f1eb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1ed.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f5.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1fa.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1f0.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ed-1f1fa.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f8.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1e9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ee-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ef-1f1f2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ef-1f1f5.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ef-1f1f4.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ff.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ea.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1fd-1f1f0.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1fc.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f0-1f1ec.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1e6.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1fb.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1e7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1f8.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1f7.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1fe.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1ee.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          },
+          {
+            "src": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1f1-1f1f9.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 0,
+            "height": 17
+          }
+        ],
+        "canvases": []
+      }
+    }
+  ]
+}

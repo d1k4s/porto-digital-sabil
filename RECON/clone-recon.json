@@ -1,0 +1,3093 @@
+{
+  "label": "clone",
+  "url": "http://127.0.0.1:8099/",
+  "capturedAt": "2026-10-09T07:42:01.389Z",
+  "console": {
+    "errors": [],
+    "warnings": [],
+    "pageErrors": []
+  },
+  "navigation": [
+    {
+      "viewport": 1440,
+      "recovered": false,
+      "url": "http://127.0.0.1:8099/",
+      "readyState": "interactive"
+    },
+    {
+      "viewport": 768,
+      "recovered": false,
+      "url": "http://127.0.0.1:8099/",
+      "readyState": "interactive"
+    },
+    {
+      "viewport": 390,
+      "recovered": false,
+      "url": "http://127.0.0.1:8099/",
+      "readyState": "interactive"
+    }
+  ],
+  "captures": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "screenshot": "screenshots\\clone-1440.png",
+      "signals": {
+        "href": "http://127.0.0.1:8099/",
+        "title": "Courses | The Art of Documentary",
+        "lang": "en",
+        "bodyTextChars": 4116,
+        "scrollHeight": 9373,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "h1": [
+          "The AOD Courses"
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "The AOD Courses"
+          },
+          {
+            "tag": "h2",
+            "text": "Documentary Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Advanced Documentary"
+          },
+          {
+            "tag": "h2",
+            "text": "Create & Earn"
+          },
+          {
+            "tag": "h2",
+            "text": "The Perfect Cut"
+          },
+          {
+            "tag": "h2",
+            "text": "The Cinematic Eye"
+          },
+          {
+            "tag": "h2",
+            "text": "CinePath Pro"
+          },
+          {
+            "tag": "h2",
+            "text": "Producing Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Documentary Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Advanced Documentary"
+          },
+          {
+            "tag": "h2",
+            "text": "Create & Earn"
+          },
+          {
+            "tag": "h2",
+            "text": "The Perfect Cut"
+          },
+          {
+            "tag": "h2",
+            "text": "The Cinematic Eye"
+          },
+          {
+            "tag": "h2",
+            "text": "CinePath Pro"
+          },
+          {
+            "tag": "h2",
+            "text": "Producing Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Join the AOD community now"
+          },
+          {
+            "tag": "h3",
+            "text": "Pages"
+          },
+          {
+            "tag": "h3",
+            "text": "Courses"
+          },
+          {
+            "tag": "h3",
+            "text": "Socials"
+          }
+        ],
+        "metaDescription": "The most comprehensive online filmmaking academy. Master documentary storytelling, cinematography, and career growth.",
+        "counts": {
+          "links": 68,
+          "images": 28,
+          "video": 0,
+          "canvas": 0,
+          "sections": 21,
+          "forms": 1,
+          "buttons": 6,
+          "inputs": 1,
+          "interactive": 75,
+          "scripts": 0,
+          "stylesheets": 2
+        },
+        "frameworks": {
+          "react": false,
+          "next": false,
+          "vue": false,
+          "nuxt": false,
+          "svelte": false,
+          "astro": false,
+          "three": false,
+          "gsap": false,
+          "lenis": false
+        },
+        "scripts": [],
+        "stylesheets": [
+          "http://127.0.0.1:8099/assets/fonts/fonts.css",
+          "http://127.0.0.1:8099/assets/main.css"
+        ],
+        "sections": [
+          {
+            "tag": "aside",
+            "id": "promo-banner",
+            "className": "top_banner",
+            "text": "Get 20% off when doors open. Join VIP Waitlist → ×",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 42
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "fontSize": "12px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "nav",
+            "className": "global_padding__wOgxT",
+            "text": "MENU JOIN NOW",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 72
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgba(18, 18, 18, 0.85)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "main",
+            "id": "",
+            "className": "",
+            "text": "Courses The AOD Courses Editorial Grid The most comprehensive online filmmaking academy. Course 01 Documentary Foundations Overview A step-by-step guide to finishing a film. From finding a story to getting into film festivals. What's Includ",
+            "rect": {
+              "x": 0,
+              "y": 42,
+              "width": 1440,
+              "height": 8718
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "header",
+            "id": "",
+            "className": "courses_header__nn113 global_padding__wOgxT",
+            "text": "Courses The AOD Courses Editorial Grid The most comprehensive online filmmaking academy.",
+            "rect": {
+              "x": 0,
+              "y": 42,
+              "width": 1440,
+              "height": 648
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "editorial-view",
+            "className": "view_editorial editorial_editorial__n1sRa",
+            "text": "Course 01 Documentary Foundations Overview A step-by-step guide to finishing a film. From finding a story to getting into film festivals. What's Included 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group ",
+            "rect": {
+              "x": 0,
+              "y": 690,
+              "width": 1440,
+              "height": 6300
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 01 Documentary Foundations Overview A step-by-step guide to finishing a film. From finding a story to getting into film festivals. What's Included 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group ",
+            "rect": {
+              "x": 0,
+              "y": 690,
+              "width": 1440,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 02 Advanced Documentary Overview Get insider access to making acclaimed films and mastering filmmaking. What's Included 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group Bi-Weekly Feedback Calls Ac",
+            "rect": {
+              "x": 0,
+              "y": 1590,
+              "width": 1440,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 03 Create & Earn Overview The complete guide to building a profitable and thriving film career. What's Included 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group Access to private job postings $679",
+            "rect": {
+              "x": 0,
+              "y": 2490,
+              "width": 1440,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 04 The Perfect Cut Overview An expert’s guide to fast, flawless, and captivating editing. What's Included 50+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group Access to private job postings $679 JOIN ",
+            "rect": {
+              "x": 0,
+              "y": 3390,
+              "width": 1440,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 05 The Cinematic Eye Overview The complete guide to crafting stunning visuals and impactful stories. What's Included 80 Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group Access to private job postings ",
+            "rect": {
+              "x": 0,
+              "y": 4290,
+              "width": 1440,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 06 NEW CinePath Pro Overview Your guide to becoming a top-tier, in-demand DP/ Cinematographer. What's Included 55+ Videos Monthly Industry Calls 8 Feedback Sessions with Nik Poleki Savings On Gear & Software Cash Prize Contests Exclu",
+            "rect": {
+              "x": 0,
+              "y": 5190,
+              "width": 1440,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 07 NEW Producing Foundations Overview The complete guide to start, fund, manage, and deliver commercial, documentaries and short film projects. What's Included 45+ Videos Monthly Industry Calls 3 Two-Hour Workshops Savings On Gear & ",
+            "rect": {
+              "x": 0,
+              "y": 6090,
+              "width": 1440,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "grid-view",
+            "className": "view_grid grid_grid__4swZ5",
+            "text": "Course 01 Documentary Foundations 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $529 JOIN NOW Explore Course 02 Advanced Documentary 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclus",
+            "rect": {
+              "x": 0,
+              "y": 6990,
+              "width": 1440,
+              "height": 1770
+            },
+            "style": {
+              "display": "grid",
+              "position": "static",
+              "backgroundColor": "rgba(255, 255, 255, 0.1)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 01 Documentary Foundations 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $529 JOIN NOW Explore",
+            "rect": {
+              "x": 0,
+              "y": 6990,
+              "width": 359,
+              "height": 884
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 02 Advanced Documentary 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $779 JOIN NOW Explore",
+            "rect": {
+              "x": 360,
+              "y": 6990,
+              "width": 359,
+              "height": 884
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 03 Create & Earn 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $679 JOIN NOW Explore",
+            "rect": {
+              "x": 721,
+              "y": 6990,
+              "width": 359,
+              "height": 884
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 04 The Perfect Cut 50+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $679 JOIN NOW Explore",
+            "rect": {
+              "x": 1081,
+              "y": 6990,
+              "width": 359,
+              "height": 884
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 05 The Cinematic Eye 80 Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $779 JOIN NOW Explore",
+            "rect": {
+              "x": 0,
+              "y": 7875,
+              "width": 359,
+              "height": 884
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 06 NEW CinePath Pro 55+ Videos Monthly Industry Calls 8 Feedback Sessions with Nik Poleki Savings On Gear & Software $779 JOIN NOW Explore",
+            "rect": {
+              "x": 360,
+              "y": 7875,
+              "width": 359,
+              "height": 884
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 07 NEW Producing Foundations 45+ Videos Monthly Industry Calls 3 Two-Hour Workshops Savings On Gear & Software $679 JOIN NOW Explore",
+            "rect": {
+              "x": 721,
+              "y": 7875,
+              "width": 359,
+              "height": 884
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          },
+          {
+            "tag": "footer",
+            "id": "",
+            "className": "footer_footer__3kcQj global_padding__wOgxT",
+            "text": "Join the AOD community now JOIN OUR EMAIL LIST Pages Home Courses Certification Funding Competition Enterprise About FAQ Contact Courses Documentary Foundations Advanced Documentary Create & Earn The Perfect Cut The Cinematic Eye CinePath P",
+            "rect": {
+              "x": 0,
+              "y": 8760,
+              "width": 1440,
+              "height": 613
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgb(12, 12, 12)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1px"
+            }
+          }
+        ],
+        "cssVariables": [
+          [
+            "--gfs",
+            "14.4"
+          ],
+          [
+            "--dw",
+            "1440"
+          ],
+          [
+            "--bg",
+            "oklch(0.12 0 0)"
+          ],
+          [
+            "--surface",
+            "oklch(0.16 0 0)"
+          ],
+          [
+            "--fg",
+            "oklch(1 0 0)"
+          ],
+          [
+            "--muted",
+            "oklch(0.7 0 0)"
+          ],
+          [
+            "--border",
+            "oklch(0.28 0 0)"
+          ],
+          [
+            "--accent",
+            "oklch(0.78 0.16 70)"
+          ]
+        ],
+        "rootVariables": [
+          [
+            "--gfs",
+            "14.4"
+          ],
+          [
+            "--dw",
+            "1440"
+          ],
+          [
+            "--bg",
+            "oklch(0.12 0 0)"
+          ],
+          [
+            "--surface",
+            "oklch(0.16 0 0)"
+          ],
+          [
+            "--fg",
+            "oklch(1 0 0)"
+          ],
+          [
+            "--muted",
+            "oklch(0.7 0 0)"
+          ],
+          [
+            "--border",
+            "oklch(0.28 0 0)"
+          ],
+          [
+            "--accent",
+            "oklch(0.78 0.16 70)"
+          ]
+        ],
+        "palette": {
+          "body": {
+            "backgroundColor": "rgb(18, 18, 18)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "header": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "nav": {
+            "backgroundColor": "rgba(18, 18, 18, 0.85)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "main": {
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "footer": {
+            "backgroundColor": "rgb(12, 12, 12)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgba(255, 255, 255, 0.1)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "buttons": [
+            {
+              "text": "×",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "MENU",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "× CLOSE",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Editorial",
+              "backgroundColor": "rgba(255, 255, 255, 0.1)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Grid",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(136, 136, 136)",
+              "borderColor": "rgb(136, 136, 136)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(255, 162, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Explore",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgba(255, 255, 255, 0.3)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(255, 162, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Explore",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgba(255, 255, 255, 0.3)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(255, 162, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Explore",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgba(255, 255, 255, 0.3)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(255, 162, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            }
+          ]
+        },
+        "motion": {
+          "htmlScrollBehavior": "auto",
+          "scrollSnapRules": 0,
+          "smoothScrollRules": 3,
+          "stickyOrFixedCount": 3
+        },
+        "fonts": [
+          "Founders Grotesk",
+          "Founders Grotesk",
+          "Founders Grotesk Mono"
+        ],
+        "fontFaces": [
+          {
+            "family": "Founders Grotesk",
+            "weight": "400",
+            "style": "normal",
+            "srcUrls": [
+              "theartofdocumentary.com/FG-R-6142356b65.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk\"; src: url(\"theartofdocumentary.com/FG-R-6142356b65.woff2\") format(\"woff2\"); font-weight: 400; font-style: normal; font-display: swap; }",
+            "sheetHref": "http://127.0.0.1:8099/assets/fonts/fonts.css"
+          },
+          {
+            "family": "Founders Grotesk",
+            "weight": "700",
+            "style": "normal",
+            "srcUrls": [
+              "theartofdocumentary.com/FG-B-60d984a8fd.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk\"; src: url(\"theartofdocumentary.com/FG-B-60d984a8fd.woff2\") format(\"woff2\"); font-weight: 700; font-style: normal; font-display: swap; }",
+            "sheetHref": "http://127.0.0.1:8099/assets/fonts/fonts.css"
+          },
+          {
+            "family": "Founders Grotesk Mono",
+            "weight": "",
+            "style": "normal",
+            "srcUrls": [
+              "theartofdocumentary.com/FGM-R-cf294911cb.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk Mono\"; src: url(\"theartofdocumentary.com/FGM-R-cf294911cb.woff2\") format(\"woff2\"); font-style: normal; font-display: swap; }",
+            "sheetHref": "http://127.0.0.1:8099/assets/fonts/fonts.css"
+          }
+        ],
+        "resources": {
+          "images": [
+            "http://127.0.0.1:8099/assets/images/courses/logo-01-documentary-foundations.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-02-advanced-documentary.svg",
+            "http://127.0.0.1:8099/assets/images/theartofdocumentary.com/favicon-d8b58fb9cf.ico",
+            "http://127.0.0.1:8099/assets/images/courses/logo-03-create-and-earn.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-04-the-perfect-cut.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-05-the-cinematic-eye.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-06-cinepath-pro.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-07-producing-foundations.svg",
+            "http://127.0.0.1:8099/assets/images/courses/course-01-documentary-foundations.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-02-advanced-documentary.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-03-create-and-earn.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-04-the-perfect-cut.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-05-the-cinematic-eye.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-06-cinepath-pro.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-07-producing-foundations.jpg"
+          ],
+          "fonts": [
+            "http://127.0.0.1:8099/assets/fonts/theartofdocumentary.com/FGM-R-cf294911cb.woff2",
+            "http://127.0.0.1:8099/assets/fonts/theartofdocumentary.com/FG-R-6142356b65.woff2",
+            "http://127.0.0.1:8099/assets/fonts/theartofdocumentary.com/FG-B-60d984a8fd.woff2"
+          ],
+          "media": []
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-01-documentary-foundations.svg",
+            "srcset": "",
+            "alt": "Documentary Foundations",
+            "width": 281,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-01-documentary-foundations.jpg",
+            "srcset": "",
+            "alt": "Documentary Foundations Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-02-advanced-documentary.svg",
+            "srcset": "",
+            "alt": "Advanced Documentary",
+            "width": 253,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-02-advanced-documentary.jpg",
+            "srcset": "",
+            "alt": "Advanced Documentary Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-03-create-and-earn.svg",
+            "srcset": "",
+            "alt": "Create & Earn",
+            "width": 225,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-03-create-and-earn.jpg",
+            "srcset": "",
+            "alt": "Create & Earn Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-04-the-perfect-cut.svg",
+            "srcset": "",
+            "alt": "The Perfect Cut",
+            "width": 198,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-04-the-perfect-cut.jpg",
+            "srcset": "",
+            "alt": "The Perfect Cut Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-05-the-cinematic-eye.svg",
+            "srcset": "",
+            "alt": "The Cinematic Eye",
+            "width": 370,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-05-the-cinematic-eye.jpg",
+            "srcset": "",
+            "alt": "The Cinematic Eye Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-06-cinepath-pro.svg",
+            "srcset": "",
+            "alt": "CinePath Pro",
+            "width": 393,
+            "height": 80
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-06-cinepath-pro.jpg",
+            "srcset": "",
+            "alt": "CinePath Pro Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-07-producing-foundations.svg",
+            "srcset": "",
+            "alt": "Producing Foundations",
+            "width": 372,
+            "height": 55
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-07-producing-foundations.jpg",
+            "srcset": "",
+            "alt": "Producing Foundations Poster",
+            "width": 1760,
+            "height": 2452
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-01-documentary-foundations.svg",
+            "srcset": "",
+            "alt": "Documentary Foundations",
+            "width": 281,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-01-documentary-foundations.jpg",
+            "srcset": "",
+            "alt": "Documentary Foundations Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-02-advanced-documentary.svg",
+            "srcset": "",
+            "alt": "Advanced Documentary",
+            "width": 253,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-02-advanced-documentary.jpg",
+            "srcset": "",
+            "alt": "Advanced Documentary Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-03-create-and-earn.svg",
+            "srcset": "",
+            "alt": "Create & Earn",
+            "width": 225,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-03-create-and-earn.jpg",
+            "srcset": "",
+            "alt": "Create & Earn Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-04-the-perfect-cut.svg",
+            "srcset": "",
+            "alt": "The Perfect Cut",
+            "width": 198,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-04-the-perfect-cut.jpg",
+            "srcset": "",
+            "alt": "The Perfect Cut Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-05-the-cinematic-eye.svg",
+            "srcset": "",
+            "alt": "The Cinematic Eye",
+            "width": 370,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-05-the-cinematic-eye.jpg",
+            "srcset": "",
+            "alt": "The Cinematic Eye Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-06-cinepath-pro.svg",
+            "srcset": "",
+            "alt": "CinePath Pro",
+            "width": 393,
+            "height": 80
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-06-cinepath-pro.jpg",
+            "srcset": "",
+            "alt": "CinePath Pro Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-07-producing-foundations.svg",
+            "srcset": "",
+            "alt": "Producing Foundations",
+            "width": 372,
+            "height": 55
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-07-producing-foundations.jpg",
+            "srcset": "",
+            "alt": "Producing Foundations Poster",
+            "width": 1760,
+            "height": 2452
+          }
+        ],
+        "canvases": []
+      }
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "screenshot": "screenshots\\clone-768.png",
+      "signals": {
+        "href": "http://127.0.0.1:8099/",
+        "title": "Courses | The Art of Documentary",
+        "lang": "en",
+        "bodyTextChars": 4116,
+        "scrollHeight": 10989,
+        "viewport": {
+          "width": 768,
+          "height": 900
+        },
+        "h1": [
+          "The AOD Courses"
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "The AOD Courses"
+          },
+          {
+            "tag": "h2",
+            "text": "Documentary Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Advanced Documentary"
+          },
+          {
+            "tag": "h2",
+            "text": "Create & Earn"
+          },
+          {
+            "tag": "h2",
+            "text": "The Perfect Cut"
+          },
+          {
+            "tag": "h2",
+            "text": "The Cinematic Eye"
+          },
+          {
+            "tag": "h2",
+            "text": "CinePath Pro"
+          },
+          {
+            "tag": "h2",
+            "text": "Producing Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Documentary Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Advanced Documentary"
+          },
+          {
+            "tag": "h2",
+            "text": "Create & Earn"
+          },
+          {
+            "tag": "h2",
+            "text": "The Perfect Cut"
+          },
+          {
+            "tag": "h2",
+            "text": "The Cinematic Eye"
+          },
+          {
+            "tag": "h2",
+            "text": "CinePath Pro"
+          },
+          {
+            "tag": "h2",
+            "text": "Producing Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Join the AOD community now"
+          },
+          {
+            "tag": "h3",
+            "text": "Pages"
+          },
+          {
+            "tag": "h3",
+            "text": "Courses"
+          },
+          {
+            "tag": "h3",
+            "text": "Socials"
+          }
+        ],
+        "metaDescription": "The most comprehensive online filmmaking academy. Master documentary storytelling, cinematography, and career growth.",
+        "counts": {
+          "links": 68,
+          "images": 28,
+          "video": 0,
+          "canvas": 0,
+          "sections": 21,
+          "forms": 1,
+          "buttons": 6,
+          "inputs": 1,
+          "interactive": 75,
+          "scripts": 0,
+          "stylesheets": 2
+        },
+        "frameworks": {
+          "react": false,
+          "next": false,
+          "vue": false,
+          "nuxt": false,
+          "svelte": false,
+          "astro": false,
+          "three": false,
+          "gsap": false,
+          "lenis": false
+        },
+        "scripts": [],
+        "stylesheets": [
+          "http://127.0.0.1:8099/assets/fonts/fonts.css",
+          "http://127.0.0.1:8099/assets/main.css"
+        ],
+        "sections": [
+          {
+            "tag": "aside",
+            "id": "promo-banner",
+            "className": "top_banner",
+            "text": "Get 20% off when doors open. Join VIP Waitlist → ×",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 768,
+              "height": 42
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "fontSize": "12px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "nav",
+            "className": "global_padding__wOgxT",
+            "text": "MENU JOIN NOW",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 768,
+              "height": 72
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgba(18, 18, 18, 0.85)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "main",
+            "id": "",
+            "className": "",
+            "text": "Courses The AOD Courses Editorial Grid The most comprehensive online filmmaking academy. Course 01 Documentary Foundations Overview A step-by-step guide to finishing a film. From finding a story to getting into film festivals. What's Includ",
+            "rect": {
+              "x": 0,
+              "y": 42,
+              "width": 768,
+              "height": 10313
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "header",
+            "id": "",
+            "className": "courses_header__nn113 global_padding__wOgxT",
+            "text": "Courses The AOD Courses Editorial Grid The most comprehensive online filmmaking academy.",
+            "rect": {
+              "x": 0,
+              "y": 42,
+              "width": 768,
+              "height": 648
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "editorial-view",
+            "className": "view_editorial editorial_editorial__n1sRa",
+            "text": "Course 01 Documentary Foundations Overview A step-by-step guide to finishing a film. From finding a story to getting into film festivals. What's Included 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group ",
+            "rect": {
+              "x": 0,
+              "y": 690,
+              "width": 768,
+              "height": 6300
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 01 Documentary Foundations Overview A step-by-step guide to finishing a film. From finding a story to getting into film festivals. What's Included 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group ",
+            "rect": {
+              "x": 0,
+              "y": 690,
+              "width": 768,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 02 Advanced Documentary Overview Get insider access to making acclaimed films and mastering filmmaking. What's Included 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group Bi-Weekly Feedback Calls Ac",
+            "rect": {
+              "x": 0,
+              "y": 1590,
+              "width": 768,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 03 Create & Earn Overview The complete guide to building a profitable and thriving film career. What's Included 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group Access to private job postings $679",
+            "rect": {
+              "x": 0,
+              "y": 2490,
+              "width": 768,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 04 The Perfect Cut Overview An expert’s guide to fast, flawless, and captivating editing. What's Included 50+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group Access to private job postings $679 JOIN ",
+            "rect": {
+              "x": 0,
+              "y": 3390,
+              "width": 768,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 05 The Cinematic Eye Overview The complete guide to crafting stunning visuals and impactful stories. What's Included 80 Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group Access to private job postings ",
+            "rect": {
+              "x": 0,
+              "y": 4290,
+              "width": 768,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 06 NEW CinePath Pro Overview Your guide to becoming a top-tier, in-demand DP/ Cinematographer. What's Included 55+ Videos Monthly Industry Calls 8 Feedback Sessions with Nik Poleki Savings On Gear & Software Cash Prize Contests Exclu",
+            "rect": {
+              "x": 0,
+              "y": 5190,
+              "width": 768,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 07 NEW Producing Foundations Overview The complete guide to start, fund, manage, and deliver commercial, documentaries and short film projects. What's Included 45+ Videos Monthly Industry Calls 3 Two-Hour Workshops Savings On Gear & ",
+            "rect": {
+              "x": 0,
+              "y": 6090,
+              "width": 768,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "grid-view",
+            "className": "view_grid grid_grid__4swZ5",
+            "text": "Course 01 Documentary Foundations 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $529 JOIN NOW Explore Course 02 Advanced Documentary 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclus",
+            "rect": {
+              "x": 0,
+              "y": 6990,
+              "width": 768,
+              "height": 3365
+            },
+            "style": {
+              "display": "grid",
+              "position": "static",
+              "backgroundColor": "rgba(255, 255, 255, 0.1)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 01 Documentary Foundations 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $529 JOIN NOW Explore",
+            "rect": {
+              "x": 0,
+              "y": 6990,
+              "width": 384,
+              "height": 840
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 02 Advanced Documentary 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $779 JOIN NOW Explore",
+            "rect": {
+              "x": 385,
+              "y": 6990,
+              "width": 384,
+              "height": 840
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 03 Create & Earn 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $679 JOIN NOW Explore",
+            "rect": {
+              "x": 0,
+              "y": 7831,
+              "width": 384,
+              "height": 840
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 04 The Perfect Cut 50+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $679 JOIN NOW Explore",
+            "rect": {
+              "x": 385,
+              "y": 7831,
+              "width": 384,
+              "height": 840
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 05 The Cinematic Eye 80 Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $779 JOIN NOW Explore",
+            "rect": {
+              "x": 0,
+              "y": 8672,
+              "width": 384,
+              "height": 840
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 06 NEW CinePath Pro 55+ Videos Monthly Industry Calls 8 Feedback Sessions with Nik Poleki Savings On Gear & Software $779 JOIN NOW Explore",
+            "rect": {
+              "x": 385,
+              "y": 8672,
+              "width": 384,
+              "height": 840
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 07 NEW Producing Foundations 45+ Videos Monthly Industry Calls 3 Two-Hour Workshops Savings On Gear & Software $679 JOIN NOW Explore",
+            "rect": {
+              "x": 0,
+              "y": 9513,
+              "width": 384,
+              "height": 840
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          },
+          {
+            "tag": "footer",
+            "id": "",
+            "className": "footer_footer__3kcQj global_padding__wOgxT",
+            "text": "Join the AOD community now JOIN OUR EMAIL LIST Pages Home Courses Certification Funding Competition Enterprise About FAQ Contact Courses Documentary Foundations Advanced Documentary Create & Earn The Perfect Cut The Cinematic Eye CinePath P",
+            "rect": {
+              "x": 0,
+              "y": 10355,
+              "width": 768,
+              "height": 634
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgb(12, 12, 12)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "0.533333px"
+            }
+          }
+        ],
+        "cssVariables": [
+          [
+            "--gfs",
+            "14.4"
+          ],
+          [
+            "--dw",
+            "1440"
+          ],
+          [
+            "--bg",
+            "oklch(0.12 0 0)"
+          ],
+          [
+            "--surface",
+            "oklch(0.16 0 0)"
+          ],
+          [
+            "--fg",
+            "oklch(1 0 0)"
+          ],
+          [
+            "--muted",
+            "oklch(0.7 0 0)"
+          ],
+          [
+            "--border",
+            "oklch(0.28 0 0)"
+          ],
+          [
+            "--accent",
+            "oklch(0.78 0.16 70)"
+          ]
+        ],
+        "rootVariables": [
+          [
+            "--gfs",
+            "14.4"
+          ],
+          [
+            "--dw",
+            "1440"
+          ],
+          [
+            "--bg",
+            "oklch(0.12 0 0)"
+          ],
+          [
+            "--surface",
+            "oklch(0.16 0 0)"
+          ],
+          [
+            "--fg",
+            "oklch(1 0 0)"
+          ],
+          [
+            "--muted",
+            "oklch(0.7 0 0)"
+          ],
+          [
+            "--border",
+            "oklch(0.28 0 0)"
+          ],
+          [
+            "--accent",
+            "oklch(0.78 0.16 70)"
+          ]
+        ],
+        "palette": {
+          "body": {
+            "backgroundColor": "rgb(18, 18, 18)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "header": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "nav": {
+            "backgroundColor": "rgba(18, 18, 18, 0.85)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "main": {
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "footer": {
+            "backgroundColor": "rgb(12, 12, 12)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgba(255, 255, 255, 0.1)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "buttons": [
+            {
+              "text": "×",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "MENU",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "× CLOSE",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Editorial",
+              "backgroundColor": "rgba(255, 255, 255, 0.1)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Grid",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(136, 136, 136)",
+              "borderColor": "rgb(136, 136, 136)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(255, 162, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Explore",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgba(255, 255, 255, 0.3)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(255, 162, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Explore",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgba(255, 255, 255, 0.3)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(255, 162, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Explore",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgba(255, 255, 255, 0.3)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(255, 162, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            }
+          ]
+        },
+        "motion": {
+          "htmlScrollBehavior": "auto",
+          "scrollSnapRules": 0,
+          "smoothScrollRules": 3,
+          "stickyOrFixedCount": 3
+        },
+        "fonts": [
+          "Founders Grotesk",
+          "Founders Grotesk",
+          "Founders Grotesk Mono"
+        ],
+        "fontFaces": [
+          {
+            "family": "Founders Grotesk",
+            "weight": "400",
+            "style": "normal",
+            "srcUrls": [
+              "theartofdocumentary.com/FG-R-6142356b65.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk\"; src: url(\"theartofdocumentary.com/FG-R-6142356b65.woff2\") format(\"woff2\"); font-weight: 400; font-style: normal; font-display: swap; }",
+            "sheetHref": "http://127.0.0.1:8099/assets/fonts/fonts.css"
+          },
+          {
+            "family": "Founders Grotesk",
+            "weight": "700",
+            "style": "normal",
+            "srcUrls": [
+              "theartofdocumentary.com/FG-B-60d984a8fd.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk\"; src: url(\"theartofdocumentary.com/FG-B-60d984a8fd.woff2\") format(\"woff2\"); font-weight: 700; font-style: normal; font-display: swap; }",
+            "sheetHref": "http://127.0.0.1:8099/assets/fonts/fonts.css"
+          },
+          {
+            "family": "Founders Grotesk Mono",
+            "weight": "",
+            "style": "normal",
+            "srcUrls": [
+              "theartofdocumentary.com/FGM-R-cf294911cb.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk Mono\"; src: url(\"theartofdocumentary.com/FGM-R-cf294911cb.woff2\") format(\"woff2\"); font-style: normal; font-display: swap; }",
+            "sheetHref": "http://127.0.0.1:8099/assets/fonts/fonts.css"
+          }
+        ],
+        "resources": {
+          "images": [
+            "http://127.0.0.1:8099/assets/images/courses/logo-01-documentary-foundations.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-02-advanced-documentary.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-03-create-and-earn.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-04-the-perfect-cut.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-05-the-cinematic-eye.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-06-cinepath-pro.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-07-producing-foundations.svg",
+            "http://127.0.0.1:8099/assets/images/courses/course-01-documentary-foundations.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-02-advanced-documentary.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-03-create-and-earn.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-04-the-perfect-cut.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-05-the-cinematic-eye.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-06-cinepath-pro.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-07-producing-foundations.jpg"
+          ],
+          "fonts": [
+            "http://127.0.0.1:8099/assets/fonts/theartofdocumentary.com/FGM-R-cf294911cb.woff2",
+            "http://127.0.0.1:8099/assets/fonts/theartofdocumentary.com/FG-R-6142356b65.woff2",
+            "http://127.0.0.1:8099/assets/fonts/theartofdocumentary.com/FG-B-60d984a8fd.woff2"
+          ],
+          "media": []
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-01-documentary-foundations.svg",
+            "srcset": "",
+            "alt": "Documentary Foundations",
+            "width": 281,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-01-documentary-foundations.jpg",
+            "srcset": "",
+            "alt": "Documentary Foundations Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-02-advanced-documentary.svg",
+            "srcset": "",
+            "alt": "Advanced Documentary",
+            "width": 253,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-02-advanced-documentary.jpg",
+            "srcset": "",
+            "alt": "Advanced Documentary Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-03-create-and-earn.svg",
+            "srcset": "",
+            "alt": "Create & Earn",
+            "width": 225,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-03-create-and-earn.jpg",
+            "srcset": "",
+            "alt": "Create & Earn Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-04-the-perfect-cut.svg",
+            "srcset": "",
+            "alt": "The Perfect Cut",
+            "width": 198,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-04-the-perfect-cut.jpg",
+            "srcset": "",
+            "alt": "The Perfect Cut Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-05-the-cinematic-eye.svg",
+            "srcset": "",
+            "alt": "The Cinematic Eye",
+            "width": 370,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-05-the-cinematic-eye.jpg",
+            "srcset": "",
+            "alt": "The Cinematic Eye Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-06-cinepath-pro.svg",
+            "srcset": "",
+            "alt": "CinePath Pro",
+            "width": 393,
+            "height": 80
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-06-cinepath-pro.jpg",
+            "srcset": "",
+            "alt": "CinePath Pro Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-07-producing-foundations.svg",
+            "srcset": "",
+            "alt": "Producing Foundations",
+            "width": 372,
+            "height": 55
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-07-producing-foundations.jpg",
+            "srcset": "",
+            "alt": "Producing Foundations Poster",
+            "width": 1760,
+            "height": 2452
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-01-documentary-foundations.svg",
+            "srcset": "",
+            "alt": "Documentary Foundations",
+            "width": 281,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-01-documentary-foundations.jpg",
+            "srcset": "",
+            "alt": "Documentary Foundations Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-02-advanced-documentary.svg",
+            "srcset": "",
+            "alt": "Advanced Documentary",
+            "width": 253,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-02-advanced-documentary.jpg",
+            "srcset": "",
+            "alt": "Advanced Documentary Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-03-create-and-earn.svg",
+            "srcset": "",
+            "alt": "Create & Earn",
+            "width": 225,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-03-create-and-earn.jpg",
+            "srcset": "",
+            "alt": "Create & Earn Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-04-the-perfect-cut.svg",
+            "srcset": "",
+            "alt": "The Perfect Cut",
+            "width": 198,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-04-the-perfect-cut.jpg",
+            "srcset": "",
+            "alt": "The Perfect Cut Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-05-the-cinematic-eye.svg",
+            "srcset": "",
+            "alt": "The Cinematic Eye",
+            "width": 370,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-05-the-cinematic-eye.jpg",
+            "srcset": "",
+            "alt": "The Cinematic Eye Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-06-cinepath-pro.svg",
+            "srcset": "",
+            "alt": "CinePath Pro",
+            "width": 393,
+            "height": 80
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-06-cinepath-pro.jpg",
+            "srcset": "",
+            "alt": "CinePath Pro Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-07-producing-foundations.svg",
+            "srcset": "",
+            "alt": "Producing Foundations",
+            "width": 372,
+            "height": 55
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-07-producing-foundations.jpg",
+            "srcset": "",
+            "alt": "Producing Foundations Poster",
+            "width": 1760,
+            "height": 2452
+          }
+        ],
+        "canvases": []
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "screenshot": "screenshots\\clone-390.png",
+      "signals": {
+        "href": "http://127.0.0.1:8099/",
+        "title": "Courses | The Art of Documentary",
+        "lang": "en",
+        "bodyTextChars": 4108,
+        "scrollHeight": 14860,
+        "viewport": {
+          "width": 390,
+          "height": 900
+        },
+        "h1": [
+          "The AOD Courses"
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "The AOD Courses"
+          },
+          {
+            "tag": "h2",
+            "text": "Documentary Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Advanced Documentary"
+          },
+          {
+            "tag": "h2",
+            "text": "Create & Earn"
+          },
+          {
+            "tag": "h2",
+            "text": "The Perfect Cut"
+          },
+          {
+            "tag": "h2",
+            "text": "The Cinematic Eye"
+          },
+          {
+            "tag": "h2",
+            "text": "CinePath Pro"
+          },
+          {
+            "tag": "h2",
+            "text": "Producing Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Documentary Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Advanced Documentary"
+          },
+          {
+            "tag": "h2",
+            "text": "Create & Earn"
+          },
+          {
+            "tag": "h2",
+            "text": "The Perfect Cut"
+          },
+          {
+            "tag": "h2",
+            "text": "The Cinematic Eye"
+          },
+          {
+            "tag": "h2",
+            "text": "CinePath Pro"
+          },
+          {
+            "tag": "h2",
+            "text": "Producing Foundations"
+          },
+          {
+            "tag": "h2",
+            "text": "Join the AOD community now"
+          },
+          {
+            "tag": "h3",
+            "text": "Pages"
+          },
+          {
+            "tag": "h3",
+            "text": "Courses"
+          },
+          {
+            "tag": "h3",
+            "text": "Socials"
+          }
+        ],
+        "metaDescription": "The most comprehensive online filmmaking academy. Master documentary storytelling, cinematography, and career growth.",
+        "counts": {
+          "links": 68,
+          "images": 28,
+          "video": 0,
+          "canvas": 0,
+          "sections": 21,
+          "forms": 1,
+          "buttons": 6,
+          "inputs": 1,
+          "interactive": 75,
+          "scripts": 0,
+          "stylesheets": 2
+        },
+        "frameworks": {
+          "react": false,
+          "next": false,
+          "vue": false,
+          "nuxt": false,
+          "svelte": false,
+          "astro": false,
+          "three": false,
+          "gsap": false,
+          "lenis": false
+        },
+        "scripts": [],
+        "stylesheets": [
+          "http://127.0.0.1:8099/assets/fonts/fonts.css",
+          "http://127.0.0.1:8099/assets/main.css"
+        ],
+        "sections": [
+          {
+            "tag": "aside",
+            "id": "promo-banner",
+            "className": "top_banner",
+            "text": "Get 20% off when doors open. Join VIP Waitlist → ×",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 44
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "fontSize": "12px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "nav",
+            "className": "global_padding__wOgxT",
+            "text": "MENU JOIN NOW",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 72
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgba(18, 18, 18, 0.85)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "main",
+            "id": "",
+            "className": "",
+            "text": "Courses The AOD Courses Editorial Grid The most comprehensive online filmmaking academy. Course 01 Documentary Foundations Overview A step-by-step guide to finishing a film. From finding a story to getting into film festivals. What's Includ",
+            "rect": {
+              "x": 0,
+              "y": 44,
+              "width": 390,
+              "height": 13924
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "header",
+            "id": "",
+            "className": "courses_header__nn113 global_padding__wOgxT",
+            "text": "Courses The AOD Courses Editorial Grid The most comprehensive online filmmaking academy.",
+            "rect": {
+              "x": 0,
+              "y": 44,
+              "width": 390,
+              "height": 576
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "editorial-view",
+            "className": "view_editorial editorial_editorial__n1sRa",
+            "text": "Course 01 Documentary Foundations Overview A step-by-step guide to finishing a film. From finding a story to getting into film festivals. What's Included 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group ",
+            "rect": {
+              "x": 0,
+              "y": 620,
+              "width": 390,
+              "height": 6300
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 01 Documentary Foundations Overview A step-by-step guide to finishing a film. From finding a story to getting into film festivals. What's Included 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group ",
+            "rect": {
+              "x": 0,
+              "y": 620,
+              "width": 390,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 02 Advanced Documentary Overview Get insider access to making acclaimed films and mastering filmmaking. What's Included 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group Bi-Weekly Feedback Calls Ac",
+            "rect": {
+              "x": 0,
+              "y": 1520,
+              "width": 390,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 03 Create & Earn Overview The complete guide to building a profitable and thriving film career. What's Included 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group Access to private job postings $679",
+            "rect": {
+              "x": 0,
+              "y": 2420,
+              "width": 390,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 04 The Perfect Cut Overview An expert’s guide to fast, flawless, and captivating editing. What's Included 50+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group Access to private job postings $679 JOIN ",
+            "rect": {
+              "x": 0,
+              "y": 3320,
+              "width": 390,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 05 The Cinematic Eye Overview The complete guide to crafting stunning visuals and impactful stories. What's Included 80 Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group Access to private job postings ",
+            "rect": {
+              "x": 0,
+              "y": 4220,
+              "width": 390,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 06 NEW CinePath Pro Overview Your guide to becoming a top-tier, in-demand DP/ Cinematographer. What's Included 55+ Videos Monthly Industry Calls 8 Feedback Sessions with Nik Poleki Savings On Gear & Software Cash Prize Contests Exclu",
+            "rect": {
+              "x": 0,
+              "y": 5120,
+              "width": 390,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "editorial_course__b3oo8",
+            "text": "Course 07 NEW Producing Foundations Overview The complete guide to start, fund, manage, and deliver commercial, documentaries and short film projects. What's Included 45+ Videos Monthly Industry Calls 3 Two-Hour Workshops Savings On Gear & ",
+            "rect": {
+              "x": 0,
+              "y": 6020,
+              "width": 390,
+              "height": 900
+            },
+            "style": {
+              "display": "grid",
+              "position": "sticky",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "grid-view",
+            "className": "view_grid grid_grid__4swZ5",
+            "text": "Course 01 Documentary Foundations 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $529 JOIN NOW Explore Course 02 Advanced Documentary 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclus",
+            "rect": {
+              "x": 0,
+              "y": 7045,
+              "width": 390,
+              "height": 6923
+            },
+            "style": {
+              "display": "grid",
+              "position": "static",
+              "backgroundColor": "rgba(255, 255, 255, 0.1)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 01 Documentary Foundations 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $529 JOIN NOW Explore",
+            "rect": {
+              "x": 12,
+              "y": 7045,
+              "width": 365,
+              "height": 988
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 02 Advanced Documentary 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $779 JOIN NOW Explore",
+            "rect": {
+              "x": 12,
+              "y": 8034,
+              "width": 365,
+              "height": 988
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 03 Create & Earn 60+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $679 JOIN NOW Explore",
+            "rect": {
+              "x": 12,
+              "y": 9023,
+              "width": 365,
+              "height": 988
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 04 The Perfect Cut 50+ Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $679 JOIN NOW Explore",
+            "rect": {
+              "x": 12,
+              "y": 10012,
+              "width": 365,
+              "height": 988
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 05 The Cinematic Eye 80 Videos Monthly Industry Calls Savings On Gear & Software Exclusive Facebook Group $779 JOIN NOW Explore",
+            "rect": {
+              "x": 12,
+              "y": 11001,
+              "width": 365,
+              "height": 988
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 06 NEW CinePath Pro 55+ Videos Monthly Industry Calls 8 Feedback Sessions with Nik Poleki Savings On Gear & Software $779 JOIN NOW Explore",
+            "rect": {
+              "x": 12,
+              "y": 11990,
+              "width": 365,
+              "height": 988
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "grid_course__1_aY7",
+            "text": "Course 07 NEW Producing Foundations 45+ Videos Monthly Industry Calls 3 Two-Hour Workshops Savings On Gear & Software $679 JOIN NOW Explore",
+            "rect": {
+              "x": 12,
+              "y": 12979,
+              "width": 365,
+              "height": 988
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(18, 18, 18)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          },
+          {
+            "tag": "footer",
+            "id": "",
+            "className": "footer_footer__3kcQj global_padding__wOgxT",
+            "text": "Join the AOD community now JOIN OUR EMAIL LIST Pages Home Courses Certification Funding Competition Enterprise About FAQ Contact Courses Documentary Foundations Advanced Documentary Create & Earn The Perfect Cut The Cinematic Eye CinePath P",
+            "rect": {
+              "x": 0,
+              "y": 14030,
+              "width": 390,
+              "height": 830
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgb(12, 12, 12)",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "fontSize": "1.04px"
+            }
+          }
+        ],
+        "cssVariables": [
+          [
+            "--gfs",
+            "14.4"
+          ],
+          [
+            "--dw",
+            "1440"
+          ],
+          [
+            "--bg",
+            "oklch(0.12 0 0)"
+          ],
+          [
+            "--surface",
+            "oklch(0.16 0 0)"
+          ],
+          [
+            "--fg",
+            "oklch(1 0 0)"
+          ],
+          [
+            "--muted",
+            "oklch(0.7 0 0)"
+          ],
+          [
+            "--border",
+            "oklch(0.28 0 0)"
+          ],
+          [
+            "--accent",
+            "oklch(0.78 0.16 70)"
+          ]
+        ],
+        "rootVariables": [
+          [
+            "--gfs",
+            "3.75"
+          ],
+          [
+            "--dw",
+            "375"
+          ],
+          [
+            "--bg",
+            "oklch(0.12 0 0)"
+          ],
+          [
+            "--surface",
+            "oklch(0.16 0 0)"
+          ],
+          [
+            "--fg",
+            "oklch(1 0 0)"
+          ],
+          [
+            "--muted",
+            "oklch(0.7 0 0)"
+          ],
+          [
+            "--border",
+            "oklch(0.28 0 0)"
+          ],
+          [
+            "--accent",
+            "oklch(0.78 0.16 70)"
+          ]
+        ],
+        "palette": {
+          "body": {
+            "backgroundColor": "rgb(18, 18, 18)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "header": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "nav": {
+            "backgroundColor": "rgba(18, 18, 18, 0.85)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "main": {
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgb(255, 255, 255)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "footer": {
+            "backgroundColor": "rgb(12, 12, 12)",
+            "color": "rgb(255, 255, 255)",
+            "borderColor": "rgba(255, 255, 255, 0.1)",
+            "fontFamily": "\"Founders Grotesk\", sans-serif",
+            "backgroundImage": ""
+          },
+          "buttons": [
+            {
+              "text": "×",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "MENU",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk\", sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "× CLOSE",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Editorial",
+              "backgroundColor": "rgba(255, 255, 255, 0.1)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Grid",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(136, 136, 136)",
+              "borderColor": "rgb(136, 136, 136)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(255, 162, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Explore",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgba(255, 255, 255, 0.3)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(255, 162, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Explore",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgba(255, 255, 255, 0.3)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(255, 162, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "Explore",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgba(255, 255, 255, 0.3)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            },
+            {
+              "text": "JOIN NOW",
+              "backgroundColor": "rgb(255, 162, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(255, 162, 0)",
+              "fontFamily": "\"Founders Grotesk Mono\", monospace",
+              "backgroundImage": ""
+            }
+          ]
+        },
+        "motion": {
+          "htmlScrollBehavior": "auto",
+          "scrollSnapRules": 0,
+          "smoothScrollRules": 3,
+          "stickyOrFixedCount": 3
+        },
+        "fonts": [
+          "Founders Grotesk",
+          "Founders Grotesk",
+          "Founders Grotesk Mono"
+        ],
+        "fontFaces": [
+          {
+            "family": "Founders Grotesk",
+            "weight": "400",
+            "style": "normal",
+            "srcUrls": [
+              "theartofdocumentary.com/FG-R-6142356b65.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk\"; src: url(\"theartofdocumentary.com/FG-R-6142356b65.woff2\") format(\"woff2\"); font-weight: 400; font-style: normal; font-display: swap; }",
+            "sheetHref": "http://127.0.0.1:8099/assets/fonts/fonts.css"
+          },
+          {
+            "family": "Founders Grotesk",
+            "weight": "700",
+            "style": "normal",
+            "srcUrls": [
+              "theartofdocumentary.com/FG-B-60d984a8fd.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk\"; src: url(\"theartofdocumentary.com/FG-B-60d984a8fd.woff2\") format(\"woff2\"); font-weight: 700; font-style: normal; font-display: swap; }",
+            "sheetHref": "http://127.0.0.1:8099/assets/fonts/fonts.css"
+          },
+          {
+            "family": "Founders Grotesk Mono",
+            "weight": "",
+            "style": "normal",
+            "srcUrls": [
+              "theartofdocumentary.com/FGM-R-cf294911cb.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Founders Grotesk Mono\"; src: url(\"theartofdocumentary.com/FGM-R-cf294911cb.woff2\") format(\"woff2\"); font-style: normal; font-display: swap; }",
+            "sheetHref": "http://127.0.0.1:8099/assets/fonts/fonts.css"
+          }
+        ],
+        "resources": {
+          "images": [
+            "http://127.0.0.1:8099/assets/images/courses/logo-01-documentary-foundations.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-02-advanced-documentary.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-03-create-and-earn.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-04-the-perfect-cut.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-05-the-cinematic-eye.svg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-06-cinepath-pro.svg",
+            "http://127.0.0.1:8099/assets/images/courses/course-06-cinepath-pro.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/logo-07-producing-foundations.svg",
+            "http://127.0.0.1:8099/assets/images/courses/course-07-producing-foundations.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-01-documentary-foundations.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-02-advanced-documentary.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-03-create-and-earn.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-04-the-perfect-cut.jpg",
+            "http://127.0.0.1:8099/assets/images/courses/course-05-the-cinematic-eye.jpg"
+          ],
+          "fonts": [
+            "http://127.0.0.1:8099/assets/fonts/theartofdocumentary.com/FGM-R-cf294911cb.woff2",
+            "http://127.0.0.1:8099/assets/fonts/theartofdocumentary.com/FG-R-6142356b65.woff2",
+            "http://127.0.0.1:8099/assets/fonts/theartofdocumentary.com/FG-B-60d984a8fd.woff2"
+          ],
+          "media": []
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-01-documentary-foundations.svg",
+            "srcset": "",
+            "alt": "Documentary Foundations",
+            "width": 281,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-01-documentary-foundations.jpg",
+            "srcset": "",
+            "alt": "Documentary Foundations Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-02-advanced-documentary.svg",
+            "srcset": "",
+            "alt": "Advanced Documentary",
+            "width": 253,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-02-advanced-documentary.jpg",
+            "srcset": "",
+            "alt": "Advanced Documentary Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-03-create-and-earn.svg",
+            "srcset": "",
+            "alt": "Create & Earn",
+            "width": 225,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-03-create-and-earn.jpg",
+            "srcset": "",
+            "alt": "Create & Earn Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-04-the-perfect-cut.svg",
+            "srcset": "",
+            "alt": "The Perfect Cut",
+            "width": 198,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-04-the-perfect-cut.jpg",
+            "srcset": "",
+            "alt": "The Perfect Cut Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-05-the-cinematic-eye.svg",
+            "srcset": "",
+            "alt": "The Cinematic Eye",
+            "width": 370,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-05-the-cinematic-eye.jpg",
+            "srcset": "",
+            "alt": "The Cinematic Eye Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-06-cinepath-pro.svg",
+            "srcset": "",
+            "alt": "CinePath Pro",
+            "width": 393,
+            "height": 80
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-06-cinepath-pro.jpg",
+            "srcset": "",
+            "alt": "CinePath Pro Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-07-producing-foundations.svg",
+            "srcset": "",
+            "alt": "Producing Foundations",
+            "width": 372,
+            "height": 55
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-07-producing-foundations.jpg",
+            "srcset": "",
+            "alt": "Producing Foundations Poster",
+            "width": 1760,
+            "height": 2452
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-01-documentary-foundations.svg",
+            "srcset": "",
+            "alt": "Documentary Foundations",
+            "width": 281,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-01-documentary-foundations.jpg",
+            "srcset": "",
+            "alt": "Documentary Foundations Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-02-advanced-documentary.svg",
+            "srcset": "",
+            "alt": "Advanced Documentary",
+            "width": 253,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-02-advanced-documentary.jpg",
+            "srcset": "",
+            "alt": "Advanced Documentary Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-03-create-and-earn.svg",
+            "srcset": "",
+            "alt": "Create & Earn",
+            "width": 225,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-03-create-and-earn.jpg",
+            "srcset": "",
+            "alt": "Create & Earn Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-04-the-perfect-cut.svg",
+            "srcset": "",
+            "alt": "The Perfect Cut",
+            "width": 198,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-04-the-perfect-cut.jpg",
+            "srcset": "",
+            "alt": "The Perfect Cut Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-05-the-cinematic-eye.svg",
+            "srcset": "",
+            "alt": "The Cinematic Eye",
+            "width": 370,
+            "height": 37
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-05-the-cinematic-eye.jpg",
+            "srcset": "",
+            "alt": "The Cinematic Eye Poster",
+            "width": 1320,
+            "height": 1840
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-06-cinepath-pro.svg",
+            "srcset": "",
+            "alt": "CinePath Pro",
+            "width": 393,
+            "height": 80
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-06-cinepath-pro.jpg",
+            "srcset": "",
+            "alt": "CinePath Pro Poster",
+            "width": 1280,
+            "height": 1784
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/logo-07-producing-foundations.svg",
+            "srcset": "",
+            "alt": "Producing Foundations",
+            "width": 372,
+            "height": 55
+          },
+          {
+            "src": "http://127.0.0.1:8099/assets/images/courses/course-07-producing-foundations.jpg",
+            "srcset": "",
+            "alt": "Producing Foundations Poster",
+            "width": 1760,
+            "height": 2452
+          }
+        ],
+        "canvases": []
+      }
+    }
+  ]
+}

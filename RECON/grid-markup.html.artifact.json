@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "RECON/grid-markup.html",
+  "entry": "RECON/grid-markup.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "createdAt": "2026-10-09T07:38:47.435Z",
+  "updatedAt": "2026-10-09T07:38:47.435Z",
+  "metadata": {
+    "inferred": true,
+    "reconciled": true
+  }
+}

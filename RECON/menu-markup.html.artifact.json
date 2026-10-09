@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "RECON/menu-markup.html",
+  "entry": "RECON/menu-markup.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "createdAt": "2026-10-09T07:39:06.046Z",
+  "updatedAt": "2026-10-09T07:39:06.046Z",
+  "metadata": {
+    "inferred": true,
+    "reconciled": true
+  }
+}

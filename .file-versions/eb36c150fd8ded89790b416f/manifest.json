@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "fileName": "RECON/rendered-dom.html",
+  "currentVersionId": "7c26aafb-d1c8-4374-8f40-7ebc8df005e4",
+  "entries": [
+    {
+      "id": "7c26aafb-d1c8-4374-8f40-7ebc8df005e4",
+      "fileName": "RECON/rendered-dom.html",
+      "version": 1,
+      "label": "Version 1",
+      "createdAt": 1791531852070,
+      "source": "ai",
+      "prompt": "Website URL to clone: https://theartofdocumentary.com/courses",
+      "size": 213702,
+      "mime": "text/html; charset=utf-8",
+      "kind": "html",
+      "contentPath": "0001-7c26aafb-d1c8-4374-8f40-7ebc8df005e4.html",
+      "contentDigest": "b147fc2c4d110fd183c1580d20438a7aced258dedda8f8897e496378eacb0922",
+      "promptSource": "message"
+    }
+  ]
+}
