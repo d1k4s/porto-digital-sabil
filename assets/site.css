@@ -12,27 +12,7 @@ body.is-grid-view .view_editorial {
   display: none;
 }
 body.is-grid-view .view_grid {
-  display: grid;
-}
-.grid_grid__4swZ5 {
-  grid-template-columns: repeat(12, 1fr);
-  grid-column-gap: 24rem;
-  column-gap: 24rem;
-}
-.grid_course__1_aY7 {
-  grid-column: 1 / -1;
-}
-@media screen and (max-width: 480px) {
-  body.is-grid-view .view_grid {
-    display: flex;
-    flex-direction: column;
-  }
-  .grid_grid__4swZ5 {
-    padding: 0 12rem;
-  }
-  .grid_course__1_aY7 {
-    grid-column: auto;
-  }
+  display: block;
 }
 
 /* ---- Editorial poster fit ---- */
