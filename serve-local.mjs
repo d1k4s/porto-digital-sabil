@@ -22,7 +22,7 @@ const port = process.env.PORT || 8099;
 
 const server = http.createServer((req, res) => {
   let reqPath = decodeURI(req.url.split("?")[0]);
-  if (reqPath === "/") reqPath = "/courses.html";
+  if (reqPath === "/") reqPath = "/index.html";
   const filePath = path.join(process.cwd(), reqPath.replace(/^\//, ""));
   if (fs.existsSync(filePath) && fs.statSync(filePath).isFile()) {
     const ext = path.extname(filePath).toLowerCase();
