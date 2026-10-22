@@ -979,27 +979,44 @@
     var zoReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function updateZoom() {
       if (document.body.classList.contains('is-grid-view') || zoReduced) return;
-      var isMobile = (window.innerWidth || 0) <= 768;
-      if (isMobile) {
-        for (var j = 0; j < zoSections.length; j++) {
-          zoSections[j].classList.remove('zo_prev', 'zo_next');
-          zoSections[j].style.transform = '';
-          zoSections[j].style.opacity = '';
-        }
-        return;
-      }
       var vh = window.innerHeight || 1;
-      for (var i = 0; i < zoSections.length - 1; i++) {
-        var prev = zoSections[i], next = zoSections[i + 1];
-        var r = next.getBoundingClientRect();
-        var prog = (vh - r.top) / vh;
-        prog = prog < 0 ? 0 : (prog > 1 ? 1 : prog);
-        prev.classList.add('zo_prev');
-        prev.style.transform = 'translateY(' + (-4 * prog).toFixed(2) + 'vh) scale(' + (1 - 0.22 * prog).toFixed(3) + ')';
-        prev.style.opacity = (1 - 0.85 * prog).toFixed(3);
-        next.classList.add('zo_next');
-        next.style.transform = 'scale(' + (1.06 - 0.06 * prog).toFixed(3) + ')';
-        next.style.opacity = (0.6 + 0.4 * prog).toFixed(3);
+      var len = zoSections.length;
+      if (!len) return;
+
+      // Find the card currently entering or active in the viewport
+      for (var i = 0; i < len; i++) {
+        var card = zoSections[i];
+        var r = card.getBoundingClientRect();
+
+        if (i < len - 1) {
+          var nextCard = zoSections[i + 1];
+          var nr = nextCard.getBoundingClientRect();
+          // How far nextCard has scrolled into viewport [0 = at bottom, 1 = reached top]
+          var prog = (vh - nr.top) / vh;
+          if (prog > 0 && prog < 1) {
+            // card is being covered by nextCard: shrink and fade out smoothly
+            card.style.transform = 'translate3d(0, ' + (-3 * prog).toFixed(2) + 'vh, 0) scale(' + (1 - 0.12 * prog).toFixed(3) + ')';
+            card.style.opacity = (1 - 0.7 * prog).toFixed(3);
+            // nextCard starts slightly scaled down and fades to full brightness as it enters
+            nextCard.style.transform = 'translate3d(0, 0, 0) scale(' + (0.96 + 0.04 * prog).toFixed(3) + ')';
+            nextCard.style.opacity = (0.7 + 0.3 * prog).toFixed(3);
+            continue;
+          }
+        }
+
+        // Card is fully resting or above viewport
+        if (r.bottom <= 0) {
+          card.style.transform = 'translate3d(0, -3vh, 0) scale(0.88)';
+          card.style.opacity = '0.3';
+        } else if (r.top <= 0) {
+          // Resting active card
+          card.style.transform = 'translate3d(0, 0, 0) scale(1)';
+          card.style.opacity = '1';
+        } else {
+          // Below viewport
+          card.style.transform = 'translate3d(0, 0, 0) scale(0.96)';
+          card.style.opacity = '0.7';
+        }
       }
     }
     var zoTicking = false;
@@ -1018,34 +1035,41 @@
       if (plCount) plCount.textContent = Math.round(v) + '%';
     }
     function finishPreloader() {
+      if (plFinished) return;
+      plFinished = true;
       if (pl && pl.parentNode) pl.parentNode.removeChild(pl);
       document.body.classList.remove('nav-locked');
       document.body.classList.add('ani_ready__3q3NY');
       updateZoom();
     }
     function runPreloader() {
-      if (plFinished) return;
-      plFinished = true;
       document.body.classList.add('nav-locked');
       if (zoReduced) {
         setCount(100);
-        pl.classList.add('pl_hide');
+        if (pl) pl.classList.add('pl_hide');
         setTimeout(finishPreloader, 80);
         return;
       }
       var t0 = performance.now();
       (function step(now) {
-        var p = Math.min((now - t0) / 2000, 1);
+        var p = Math.min((now - t0) / 1800, 1);
         setCount(100 * p * p * (3 - 2 * p));
         if (p < 1) {
           requestAnimationFrame(step);
         } else {
           setTimeout(function () {
-            pl.classList.add('pl_hide');
-            setTimeout(finishPreloader, 850);
-          }, 260);
+            if (pl) pl.classList.add('pl_hide');
+            setTimeout(finishPreloader, 750);
+          }, 200);
         }
       })(t0);
+      // Hard safety timer: never lock the page for more than 2.5s even if RAF paused
+      setTimeout(function () {
+        if (!plFinished) {
+          if (pl) pl.classList.add('pl_hide');
+          finishPreloader();
+        }
+      }, 2500);
     }
 
     (function () {
@@ -1065,13 +1089,30 @@
         li.addEventListener('mouseenter', function() { setNavImg(+li.dataset.imgIdx); });
       });
 
-      // --- Page transition ---
+      // --- Page transition & BFCache cleanup ---
       var ptOverlay = document.getElementById('pt-overlay');
+      function dismissOverlay() {
+        if (!ptOverlay) return;
+        ptOverlay.classList.remove('pt_enter');
+        ptOverlay.classList.add('pt_exit');
+        document.body.classList.remove('nav-locked');
+      }
+
+      window.addEventListener('pageshow', function (e) {
+        dismissOverlay();
+        // If restored from back/forward cache, ensure ready and interactive
+        document.body.classList.remove('nav-locked');
+        document.body.classList.add('ani_ready__3q3NY');
+        updateZoom();
+      });
+
       function ptNavigate(href) {
         var nav = document.getElementById('nav');
         if (nav && nav.classList.contains('nav_open__Shjje')) toggleMenu();
-        ptOverlay.classList.remove('pt_exit');
-        ptOverlay.classList.add('pt_enter');
+        if (ptOverlay) {
+          ptOverlay.classList.remove('pt_exit');
+          ptOverlay.classList.add('pt_enter');
+        }
         setTimeout(function() { window.location.href = href; }, 560);
       }
       Array.prototype.forEach.call(document.querySelectorAll('a[data-pt]'), function(a) {
