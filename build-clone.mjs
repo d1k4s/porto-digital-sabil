@@ -259,7 +259,7 @@ const htmlContent = `<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Courses | The Art of Documentary</title>
   <meta name="description" content="The most comprehensive online filmmaking academy. Master documentary storytelling, cinematography, and career growth.">
-  <link rel="icon" href="assets/images/theartofdocumentary.com/favicon-d8b58fb9cf.ico">
+  <link rel="icon" href="assets/logo/logo.webp">
   <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="assets/main.css">
   <style>
