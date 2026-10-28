@@ -107,6 +107,144 @@
       </div>
     </header>
 
+    <!-- Project Inquiry Form Section -->
+    <section class="inquiry_section" id="inquiry" style="padding-top:0;border-top:none;">
+      <div class="inquiry_container">
+        <!-- Left: Form + Free Consultation Hook -->
+        <div class="inquiry_formCol">
+          <div class="inquiry_tag text_mono__fUGxY">KONSULTASI GRATIS</div>
+          <h2 class="inquiry_title text_L__jWvyy">Tertarik Buat Film atau Video?</h2>
+          <p class="inquiry_subtitle text_P__cHz05">
+            Konsultasikan ide film Anda tanpa biaya. Dapatkan estimasi &amp; strategi produksi yang tepat bersama Satrya Sabil.
+          </p>
+
+          <form class="inquiry_form" id="filmInquiryFormContact">
+            <div class="inquiry_field">
+              <label for="iq_c_nama" class="inquiry_label text_monoS__oNkh6">Nama Lengkap *</label>
+              <input
+                type="text"
+                id="iq_c_nama"
+                name="nama"
+                class="inquiry_input text_P__cHz05"
+                placeholder="Nama Anda atau Perusahaan"
+                required
+              />
+            </div>
+
+            <div class="inquiry_row2">
+              <div class="inquiry_field">
+                <label for="iq_c_email" class="inquiry_label text_monoS__oNkh6">Email *</label>
+                <input
+                  type="email"
+                  id="iq_c_email"
+                  name="email"
+                  class="inquiry_input text_P__cHz05"
+                  placeholder="email@domain.com"
+                  required
+                />
+              </div>
+              <div class="inquiry_field">
+                <label for="iq_c_wa" class="inquiry_label text_monoS__oNkh6">No. WhatsApp *</label>
+                <input
+                  type="tel"
+                  id="iq_c_wa"
+                  name="wa"
+                  class="inquiry_input text_P__cHz05"
+                  placeholder="08xxxxxxxxxx"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="inquiry_row2">
+              <div class="inquiry_field">
+                <label for="iq_c_project" class="inquiry_label text_monoS__oNkh6">Jenis Project *</label>
+                <select id="iq_c_project" name="project" class="inquiry_select text_P__cHz05" required>
+                  <option value="" disabled selected>Pilih jenis project</option>
+                  <option value="Film Fiksi / Pendek">Film Fiksi / Pendek</option>
+                  <option value="Music Video (MV)">Music Video (MV)</option>
+                  <option value="Iklan Layanan Masyarakat (ILM) / Komersil">Iklan Layanan Masyarakat (ILM) / Komersil</option>
+                  <option value="Dokumenter">Dokumenter</option>
+                  <option value="Konten Sosial Media">Konten Sosial Media</option>
+                  <option value="Lainnya">Lainnya</option>
+                </select>
+              </div>
+              <div class="inquiry_field">
+                <label for="iq_c_budget" class="inquiry_label text_monoS__oNkh6">Estimasi Budget *</label>
+                <input
+                  type="text"
+                  id="iq_c_budget"
+                  name="budget"
+                  class="inquiry_input text_P__cHz05"
+                  placeholder="Misal: 5 - 10 Juta"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="inquiry_field">
+              <label for="iq_c_detail" class="inquiry_label text_monoS__oNkh6">Detail Project (Opsional)</label>
+              <textarea
+                id="iq_c_detail"
+                name="detail"
+                class="inquiry_textarea text_P__cHz05"
+                rows="4"
+                placeholder="Ceritakan ide cerita, durasi, referensi, atau timeline yang direncanakan..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="button_wrap__9UfgY button_orange__poVp_ inquiry_submit">
+              <span class="text_monoS__oNkh6">Kirim via WhatsApp</span>
+              <svg
+                class="button_arrow__e89hI"
+                fill="none"
+                height="10"
+                viewBox="0 0 9 10"
+                width="9"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m4 1 4 4m0 0-4 4m4-4h-8"
+                  stroke="#fff"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Visual Project Collage (Desktop/Landscape) -->
+        <div class="inquiry_visualCol" aria-hidden="true">
+          <div class="inquiry_gridPreview">
+            <div class="inquiry_gridCard is-active" data-project="Iklan Layanan Masyarakat (ILM) / Komersil">
+              <img src="assets/images/KPUD-intern.webp" alt="ILM KPUD Jateng" loading="lazy" />
+              <div class="inquiry_cardTag text_monoS__oNkh6">ILM KPUD Jateng</div>
+            </div>
+            <div class="inquiry_gridCard" data-project="Music Video (MV)">
+              <img src="assets/images/ndarboy-intern.webp" alt="MV Nona Jelita" loading="lazy" />
+              <div class="inquiry_cardTag text_monoS__oNkh6">MV Nona Jelita</div>
+            </div>
+            <div class="inquiry_gridCard" data-project="Film Fiksi / Pendek">
+              <img src="assets/images/kado-intern.webp" alt="Film Kado Hari Jadi" loading="lazy" />
+              <div class="inquiry_cardTag text_monoS__oNkh6">Film Kado Hari Jadi</div>
+            </div>
+            <div class="inquiry_gridCard" data-project="Konten Sosial Media">
+              <img src="assets/images/sosmed.webp" alt="Konten Sosial Media" loading="lazy" />
+              <div class="inquiry_cardTag text_monoS__oNkh6">Konten Sosmed</div>
+            </div>
+            <div class="inquiry_gridCard" data-project="Film Fiksi / Pendek">
+              <img src="assets/images/tepatilah-intern.webp" alt="Film Tepatilah Janji" loading="lazy" />
+              <div class="inquiry_cardTag text_monoS__oNkh6">Film Tepatilah Janji</div>
+            </div>
+            <div class="inquiry_gridCard" data-project="Film Fiksi / Pendek">
+              <img src="assets/images/beyond-intern.webp" alt="Beyond the Drapes" loading="lazy" />
+              <div class="inquiry_cardTag text_monoS__oNkh6">Beyond the Drapes</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Contact list -->
     <section>
       <ul class="contact_list" data-animate-contact>
