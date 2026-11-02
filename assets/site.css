@@ -127,19 +127,6 @@ body.is-grid-view .view_grid {
   object-position: center center;
 }
 
-/* Handle project slide (work.png) uncropped */
-#handle-project .editorial_image__44AAZ img,
-.editorial_image__contain img {
-  object-fit: contain;
-  object-position: center center;
-  background: #0c0c0c;
-}
-
-@media (orientation: portrait), (max-width: 640px) {
-  #handle-project .editorial_image__44AAZ img {
-    object-position: center 18% !important;
-  }
-}
 
 .editorial_inner__S92BH {
   position: relative;
@@ -1230,8 +1217,8 @@ body.ani_ready__3q3NY .pd_heroVideos {
   .contact_list a { grid-template-columns: 140rem 1fr auto; gap: 20rem; }
 }
 
-/* Mobile: <= 640px */
-@media screen and (max-width: 640px) {
+/* Mobile: <= 768px atau HP dalam posisi landscape (height <= 500px) */
+@media screen and (max-width: 768px), screen and (max-height: 500px) and (orientation: landscape) {
   /* Header */
   .courses_header__nn113 {
     height: auto;
@@ -1299,13 +1286,10 @@ body.ani_ready__3q3NY .pd_heroVideos {
   }
   .editorial_image__44AAZ img {
     width: 100%;
-    height: auto;
-    max-height: 48vh;
-    object-fit: contain;
-    object-position: center 25%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
     background: transparent;
-    border-radius: 4rem;
-    box-shadow: 0 16rem 36rem rgba(0, 0, 0, 0.65);
   }
   .editorial_inner__S92BH {
     display: flex;
@@ -1765,7 +1749,7 @@ body.ani_ready__3q3NY .pd_heroVideos {
   text-overflow: ellipsis !important;
 }
 
-@media screen and (max-width: 640px) {
+@media screen and (max-width: 768px), screen and (max-height: 500px) and (orientation: landscape) {
   .footer_grid__mGC_Z {
     display: flex !important;
     flex-direction: row !important;
