@@ -2391,30 +2391,73 @@
         updateZoom();
       }
       function runPreloader() {
+        if (!pl) {
+          finishPreloader();
+          return;
+        }
         document.body.classList.add("nav-locked");
-        var t0 = performance.now();
-        var dur = 1350;
-        (function step(now) {
-          var p = Math.min((now - t0) / dur, 1);
-          setCount(100 * p * p * (3 - 2 * p));
-          if (p < 1) {
-            requestAnimationFrame(step);
-          } else {
+        var imgs = Array.prototype.slice.call(
+          document.querySelectorAll("#editorial-view .editorial_image__44AAZ img"),
+        );
+        var total = imgs.length;
+        var loaded = 0;
+        var displayProgress = 0;
+        var startTime = performance.now();
+        var minDuration = 1200;
+
+        function tick(now) {
+          var elapsed = now - startTime;
+          var timeRatio = Math.min(elapsed / minDuration, 1);
+          var imgRatio = total > 0 ? loaded / total : 1;
+          var target = Math.min(imgRatio * 100, timeRatio * 100);
+
+          if (timeRatio >= 1 && loaded >= total) {
+            target = 100;
+          }
+
+          displayProgress += (target - displayProgress) * 0.18;
+          if (target - displayProgress < 0.5 && target >= 99) {
+            displayProgress = 100;
+          }
+
+          setCount(displayProgress);
+
+          if (displayProgress >= 99.5 && elapsed >= minDuration) {
+            setCount(100);
             setTimeout(function () {
               if (pl) pl.classList.add("pl_hide");
               setTimeout(finishPreloader, 750);
-            }, 150);
+            }, 180);
+          } else {
+            requestAnimationFrame(tick);
           }
-        })(t0);
-        // Hard safety timer: never lock the page for more than 2.5s even if RAF paused
+        }
+
+        requestAnimationFrame(tick);
+
+        imgs.forEach(function (img) {
+          function onDone() {
+            loaded++;
+            if (img.decode) img.decode().catch(function () {});
+          }
+          if (img.complete && img.naturalWidth > 0) {
+            onDone();
+          } else {
+            img.addEventListener("load", onDone, { once: true });
+            img.addEventListener("error", onDone, { once: true });
+          }
+        });
+
+        // Safety fallback timer: max 3s
         setTimeout(function () {
           if (!plFinished) {
+            setCount(100);
             if (pl) pl.classList.add("pl_hide");
-            finishPreloader();
+            setTimeout(finishPreloader, 600);
           }
-        }, 2500);
+        }, 3000);
       }
-      finishPreloader();
+      runPreloader();
 
       (function () {
         var savedView = null;
@@ -2478,40 +2521,6 @@
             });
           },
         );
-        // Preloader display check: only run on fresh session or page reload
-        var isReload = false;
-        try {
-          var navEntries = performance.getEntriesByType("navigation");
-          if (navEntries.length > 0) {
-            isReload = navEntries[0].type === "reload";
-          } else if (performance.navigation) {
-            isReload = performance.navigation.type === 1;
-          }
-        } catch (e) {}
-
-        var seenSession = false;
-        try {
-          seenSession =
-            sessionStorage.getItem("portfolio_preloader_seen") === "1";
-        } catch (e) {}
-
-        if (pl && (isReload || !seenSession)) {
-          try {
-            sessionStorage.setItem("portfolio_preloader_seen", "1");
-          } catch (e) {}
-          runPreloader();
-          setTimeout(function () {
-            if (pl.parentNode && !pl.classList.contains("pl_hide")) {
-              plFinished = false;
-              runPreloader();
-            }
-          }, 4200);
-        } else {
-          if (pl && pl.parentNode) pl.parentNode.removeChild(pl);
-          document.body.classList.remove("nav-locked");
-          document.body.classList.add("ani_ready__3q3NY");
-          updateZoom();
-        }
       })();
     </script>
   </body>
