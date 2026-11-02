@@ -404,7 +404,8 @@
             ><img
               src="assets/portrait/about.JPEG"
               alt="Satrya Sabil Wicaksono"
-              loading="lazy"
+              loading="eager"
+              decoding="async"
           /></picture>
         </article>
 
@@ -470,7 +471,8 @@
             ><img
               src="assets/portrait/lkm.png"
               alt="ILM KPUD Jateng 2024"
-              loading="lazy"
+              loading="eager"
+              decoding="async"
           /></picture>
         </article>
 
@@ -535,7 +537,8 @@
             ><img
               src="assets/portrait/jelita.png"
               alt="MV Nona Jelita 2024"
-              loading="lazy"
+              loading="eager"
+              decoding="async"
           /></picture>
         </article>
 
@@ -600,7 +603,8 @@
             ><img
               src="assets/portrait/kado.png"
               alt="Film Kado Hari Jadi"
-              loading="lazy"
+              loading="eager"
+              decoding="async"
           /></picture>
         </article>
 
@@ -665,7 +669,8 @@
             ><img
               src="assets/portrait/hompimpa.png"
               alt="Konten Sosial Media"
-              loading="lazy"
+              loading="eager"
+              decoding="async"
           /></picture>
         </article>
 
@@ -730,7 +735,8 @@
             ><img
               src="assets/portrait/janji.png"
               alt="Film Tepatilah Janji"
-              loading="lazy"
+              loading="eager"
+              decoding="async"
           /></picture>
         </article>
 
@@ -740,6 +746,9 @@
           data-od-id="course-editorial-proyek-06"
         >
           <div class="editorial_inner__S92BH">
+            <div class="editorial_tag__qdZtK text_monoS__oNkh6">
+              <span>Proyek 06</span>
+            </div>
             <div class="editorial_heading__EAdXn">
               <h2 class="text_XS__ykqvH">Beyond the Drapes</h2>
             </div>
@@ -791,7 +800,8 @@
             ><img
               src="assets/portrait/drape.png"
               alt="Beyond the Drapes"
-              loading="lazy"
+              loading="eager"
+              decoding="async"
           /></picture>
         </article>
 
@@ -801,6 +811,9 @@
           data-od-id="course-editorial-proyek-07"
         >
           <div class="editorial_inner__S92BH">
+            <div class="editorial_tag__qdZtK text_monoS__oNkh6">
+              <span>Proyek 07</span>
+            </div>
             <div class="editorial_heading__EAdXn">
               <h2 class="text_XS__ykqvH">Film Pulasara</h2>
             </div>
@@ -853,7 +866,8 @@
             ><img
               src="assets/portrait/pularasa.png"
               alt="Film Pulasara"
-              loading="lazy"
+              loading="eager"
+              decoding="async"
           /></picture>
         </article>
 
@@ -916,7 +930,8 @@
             ><img
               src="assets/portrait/psht.png"
               alt="Teaser Unej Battle UKM PSHT"
-              loading="lazy"
+              loading="eager"
+              decoding="async"
           /></picture>
         </article>
 
@@ -978,7 +993,8 @@
             ><img
               src="assets/portrait/perpisahan.png"
               alt="Film &amp; Video Perpisahan"
-              loading="lazy"
+              loading="eager"
+              decoding="async"
           /></picture>
         </article>
 
@@ -1041,7 +1057,8 @@
             ><img
               src="assets/portrait/purnawiyata.png"
               alt="Dokumentasi Purnawiyata"
-              loading="lazy"
+              loading="eager"
+              decoding="async"
           /></picture>
         </article>
 
@@ -1102,7 +1119,8 @@
             ><img
               src="assets/portrait/kanvas.png"
               alt="Film Kanvas &amp; Halaman Akhir"
-              loading="lazy"
+              loading="eager"
+              decoding="async"
           /></picture>
         </article>
       </section>
@@ -2286,50 +2304,45 @@
         var len = zoSections.length;
         if (!len) return;
 
-        // Find the card currently entering or active in the viewport
         for (var i = 0; i < len; i++) {
           var card = zoSections[i];
           var r = card.getBoundingClientRect();
 
+          // Card has completely scrolled above the viewport
+          if (r.bottom <= 0) {
+            card.style.transform = "translate3d(0, -3vh, 0) scale(0.92)";
+            card.style.opacity = "0";
+            continue;
+          }
+
+          // Check if the next card is peeling over this card
           if (i < len - 1) {
             var nextCard = zoSections[i + 1];
             var nr = nextCard.getBoundingClientRect();
-            // How far nextCard has scrolled into viewport [0 = at bottom, 1 = reached top]
-            var prog = (vh - nr.top) / vh;
-            if (prog > 0 && prog <= 1) {
-              // card is being covered: smooth zoom-out, slight upward float, and fade
-              var scaleVal = (1 - 0.12 * prog).toFixed(3);
-              var transY = (-3.5 * prog).toFixed(2);
-              var opac = (1 - 0.72 * prog).toFixed(3);
+            if (nr.top < vh && nr.top > 0) {
+              var prog = (vh - nr.top) / vh;
+              var scaleVal = (1 - 0.08 * prog).toFixed(3);
+              var transY = (-2.5 * prog).toFixed(2);
               card.style.transform =
                 "translate3d(0, " + transY + "vh, 0) scale(" + scaleVal + ")";
-              card.style.opacity = opac;
-
-              // nextCard enters with subtle scale and fade
-              var nextScale = (0.95 + 0.05 * prog).toFixed(3);
-              var nextOpac = (0.7 + 0.3 * prog).toFixed(3);
-              nextCard.style.transform =
-                "translate3d(0, 0, 0) scale(" + nextScale + ")";
-              nextCard.style.opacity = nextOpac;
+              card.style.opacity = "1";
               continue;
             }
           }
 
-          // Card is fully resting or above viewport
-          if (r.bottom <= 0) {
-            card.style.transform = "translate3d(0, -3.5vh, 0) scale(0.88)";
-            card.style.opacity = "0.25";
-          } else if (r.top <= 1) {
-            // Resting active card
-            card.style.transform = "translate3d(0, 0, 0) scale(1)";
-            card.style.opacity = "1";
-          } else {
-            // Below viewport
-            card.style.transform = "translate3d(0, 0, 0) scale(0.95)";
-            card.style.opacity = "0.7";
-          }
+          // Active resting card or incoming card (stays 100% opaque, solid peel)
+          card.style.transform = "translate3d(0, 0, 0) scale(1)";
+          card.style.opacity = "1";
         }
       }
+
+      // Pre-decode editorial images for instant fast scrolling
+      (function () {
+        var imgs = document.querySelectorAll("#editorial-view .editorial_image__44AAZ img");
+        for (var j = 0; j < imgs.length; j++) {
+          if (imgs[j].decode) imgs[j].decode().catch(function () {});
+        }
+      })();
       var zoTicking = false;
       window.addEventListener(
         "scroll",
