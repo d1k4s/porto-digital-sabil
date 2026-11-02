@@ -10,8 +10,6 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
-  scroll-snap-type: y proximity;
-  scroll-padding-top: 0;
 }
 
 html, body {
@@ -103,8 +101,6 @@ body.is-grid-view .view_grid {
   width: 100%;
   min-height: 100vh;
   min-height: 100svh;
-  scroll-snap-align: start;
-  scroll-snap-stop: always;
   background: #0c0c0c;
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
@@ -157,6 +153,21 @@ body.is-grid-view .view_grid {
 .editorial_inner__S92BH {
   position: relative;
   z-index: 2;
+}
+
+#about-saya {
+  justify-content: flex-end;
+}
+
+#about-saya .editorial_inner__S92BH {
+  padding-bottom: 96rem;
+  max-width: 680rem;
+}
+
+.editorial_buttons__oLQac {
+  margin-left: auto;
+  display: flex;
+  justify-content: flex-end;
 }
 
 /* Grid view image ratio preservation */
@@ -1199,6 +1210,7 @@ body.ani_ready__3q3NY .pd_heroVideos {
     border-top: 1rem solid rgba(255, 255, 255, 0.12);
     padding-top: 16rem;
     margin-top: 8rem;
+    width: 100%;
   }
 
   /* Grid view */
@@ -1355,10 +1367,7 @@ body.ani_ready__3q3NY .pd_heroVideos {
     line-height: 1.42;
     margin-bottom: 0;
     color: rgba(255, 255, 255, 0.9);
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 3;
-    overflow: hidden;
+    overflow: visible;
   }
   .editorial_includedWrap__ywRpq { margin-top: 2rem; }
   .editorial_includedWrap__ywRpq .text_monoS__oNkh6 {
@@ -1375,16 +1384,15 @@ body.ani_ready__3q3NY .pd_heroVideos {
   }
   @media screen and (max-width: 480px) {
     .editorial_inner__S92BH {
-      gap: 5rem;
+      gap: 4rem;
       padding: 0 14rem calc(14rem + env(safe-area-inset-bottom, 0px));
     }
     .editorial_heading__EAdXn h2 {
-      font-size: 18.5rem;
+      font-size: 18rem;
     }
     .editorial_overview__Wrbuh p {
-      font-size: 12.5rem;
-      line-height: 1.38;
-      -webkit-line-clamp: 2;
+      font-size: 12rem;
+      line-height: 1.36;
     }
     .editorial_included__p7Urg {
       grid-template-columns: 1fr;
@@ -1402,6 +1410,10 @@ body.ani_ready__3q3NY .pd_heroVideos {
     word-break: break-word;
     overflow-wrap: break-word;
   }
+  #about-saya .editorial_inner__S92BH {
+    padding-bottom: calc(48rem + env(safe-area-inset-bottom, 0px));
+    max-width: 100%;
+  }
   .editorial_lower__rkAOg {
     display: flex;
     align-items: center;
@@ -1411,10 +1423,14 @@ body.ani_ready__3q3NY .pd_heroVideos {
     border-top: 1rem solid rgba(255, 255, 255, 0.12);
     position: relative;
     z-index: 5;
+    width: 100%;
   }
   .editorial_buttons__oLQac {
     position: relative;
     z-index: 6;
+    margin-left: auto;
+    display: flex;
+    justify-content: flex-end;
   }
   .editorial_buttons__oLQac .button_wrap__9UfgY {
     min-height: 42rem;

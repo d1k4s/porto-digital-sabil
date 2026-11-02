@@ -2320,7 +2320,9 @@
             var nextCard = zoSections[i + 1];
             var nr = nextCard.getBoundingClientRect();
             if (nr.top < vh && nr.top > 0) {
-              var prog = (vh - nr.top) / vh;
+              var rawProg = (vh - nr.top) / vh;
+              // Dwell threshold: stay at rest for first 15% of movement so content is fully appreciated
+              var prog = rawProg <= 0.15 ? 0 : (rawProg - 0.15) / 0.85;
               var scaleVal = (1 - 0.08 * prog).toFixed(3);
               var transY = (-2.5 * prog).toFixed(2);
               card.style.transform =
