@@ -2387,13 +2387,20 @@
       function finishPreloader() {
         if (plFinished) return;
         plFinished = true;
+        try {
+          sessionStorage.setItem("porto_loaded", "1");
+        } catch (e) {}
         if (pl && pl.parentNode) pl.parentNode.removeChild(pl);
         document.body.classList.remove("nav-locked");
         document.body.classList.add("ani_ready__3q3NY");
         updateZoom();
       }
       function runPreloader() {
-        if (!pl) {
+        var hasLoaded = false;
+        try {
+          hasLoaded = sessionStorage.getItem("porto_loaded") === "1";
+        } catch (e) {}
+        if (!pl || hasLoaded) {
           finishPreloader();
           return;
         }
@@ -2506,6 +2513,14 @@
         function ptNavigate(href) {
           var nav = document.getElementById("nav");
           if (nav && nav.classList.contains("nav_open__Shjje")) toggleMenu();
+          var currentPath = window.location.pathname.replace(/\/index\.html$/, "/");
+          var targetPath = href.split("?")[0].split("#")[0];
+          if (targetPath === "" || targetPath === "/" || targetPath === "/index.html") {
+            if (currentPath === "/" || currentPath === "" || currentPath === "/index.html") {
+              window.scrollTo({ top: 0, behavior: "smooth" });
+              return;
+            }
+          }
           if (ptOverlay) {
             ptOverlay.classList.remove("pt_exit");
             ptOverlay.classList.add("pt_enter");
