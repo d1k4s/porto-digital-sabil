@@ -192,9 +192,9 @@ Daftar logo yang ditampilkan:
 
 **Judul:** *Get in* **Touch**
 
-- **Phone:** +62 REDACTED_WA_LOCAL
-- **Email:** REDACTED_EMAIL
-- **Instagram:** @REDACTED_IG
+- **Phone:** `[configured via .env]`
+- **Email:** `[configured via .env]`
+- **Instagram:** `[configured via .env]`
 - **Nama (footer):** Satrya Sabil Wicaksono
 
 ---

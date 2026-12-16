@@ -1,4 +1,61 @@
 (function () {
+  var links = window.__SITE_LINKS || {};
+
+  function hydrateLinks() {
+    document.querySelectorAll('[data-env-mailto]').forEach(function (el) {
+      var v = links[el.getAttribute('data-env-mailto')];
+      if (v) el.setAttribute('href', 'mailto:' + v);
+    });
+    document.querySelectorAll('[data-env-wa]').forEach(function (el) {
+      var v = links[el.getAttribute('data-env-wa')];
+      if (v) el.setAttribute('href', 'https://wa.me/' + v);
+    });
+    document.querySelectorAll('[data-env-href]').forEach(function (el) {
+      var v = links[el.getAttribute('data-env-href')];
+      if (v) el.setAttribute('href', v);
+    });
+    document.querySelectorAll('[data-env-text]').forEach(function (el) {
+      var v = links[el.getAttribute('data-env-text')];
+      if (v) el.textContent = v;
+    });
+    document.querySelectorAll('[data-env-yt]').forEach(function (el) {
+      var v = links[el.getAttribute('data-env-yt')];
+      if (v) el.setAttribute('data-yt', v);
+    });
+    document.querySelectorAll('[data-env-yt-thumb]').forEach(function (el) {
+      var v = links[el.getAttribute('data-env-yt-thumb')];
+      if (v) el.setAttribute('src', 'https://i.ytimg.com/vi/' + v + '/hqdefault.jpg');
+    });
+    document.querySelectorAll('[data-env-yt-watch]').forEach(function (el) {
+      var v = links[el.getAttribute('data-env-yt-watch')];
+      if (v) el.setAttribute('href', 'https://www.youtube.com/watch?v=' + v);
+    });
+    document.querySelectorAll('[data-env-yt-shorts]').forEach(function (el) {
+      var v = links[el.getAttribute('data-env-yt-shorts')];
+      if (v) el.setAttribute('href', 'https://www.youtube.com/shorts/' + v);
+    });
+    document.querySelectorAll('[data-env-yt-shorturl]').forEach(function (el) {
+      var v = links[el.getAttribute('data-env-yt-shorturl')];
+      if (v) el.setAttribute('href', 'https://youtu.be/' + v);
+    });
+    document.querySelectorAll('[data-env-gdrive-preview]').forEach(function (el) {
+      var v = links[el.getAttribute('data-env-gdrive-preview')];
+      if (v) el.setAttribute('data-drive', 'https://drive.google.com/file/d/' + v + '/preview');
+    });
+    document.querySelectorAll('[data-env-gdrive-view]').forEach(function (el) {
+      var v = links[el.getAttribute('data-env-gdrive-view')];
+      if (v) el.setAttribute('href', 'https://drive.google.com/file/d/' + v + '/view?usp=sharing');
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', hydrateLinks);
+  } else {
+    hydrateLinks();
+  }
+})();
+
+(function () {
   if (window.__navScrollInit) return;
   window.__navScrollInit = true;
   var nav = document.getElementById('nav');
@@ -53,7 +110,9 @@
           'Estimasi Budget: ' + budget + '\n' +
           'Detail: ' + detail;
 
-        var url = 'https://wa.me/REDACTED_WA?text=' + encodeURIComponent(msg);
+        var waNumber = (window.__SITE_LINKS && window.__SITE_LINKS.CONTACT_WA_NUMBER) || '';
+        if (!waNumber) return;
+        var url = 'https://wa.me/' + waNumber + '?text=' + encodeURIComponent(msg);
         window.open(url, '_blank');
       });
 
